@@ -2,66 +2,114 @@
 
 Working notes for the group: goals, decisions, data facts and current status. This file is only for the development phase and will be removed before the final delivery.
 
-## The project
-Final project for the Visual Analytics course (4th year, Data Science bachelor, UPF).
+- **Authors:** Eric Amargant (NIA 284566), Oriol Carreras (NIA 285534)
+- **Course:** Visual Analytics, 4th year, Data Science bachelor, UPF
+- **GitHub:** https://github.com/EricAmargantGutierrez/afrobarometer-emigration
 
-**Authors:** Eric Amargant (NIA 284566), Oriol Carreras (NIA 285534).
+---
+
+## 1. The project
 
 **Topic:** What drives emigration intentions in Africa? Using Afrobarometer Round 10, we predict whether a person has considered emigrating, explain the drivers with SHAP, and communicate the results with a Tableau story and a Streamlit app.
 
 **Business questions**
 1. Which countries and regions have the highest emigration intention?
 2. What profile do people who consider emigrating have (age, education, employment, urban/rural)?
-3. Which factors weigh most: economic hardship, lived poverty, corruption or distrust in institutions?
+3. Which factors weigh most: personal profile (age, education, connectivity), economic hardship, or views on institutions and corruption?
 4. Where do people want to go, and why?
 
-**Course requirements:** at least 3 of 4 components (Tableau storytelling, Streamlit app, trained ML model, XAI). We do all 4. Deliverables: 3-page PDF report (problem, dataset and EDA, business questions, methodology, conclusions), a runnable .zip, and a 10-minute presentation with questions on course content.
+**Course requirements:** at least 3 of 4 components (Tableau storytelling, Streamlit app, trained ML model, XAI). We do all 4.
 
-## Coding guidelines
+| Deliverable | Content |
+|---|---|
+| Report | 3-page PDF: problem, dataset and EDA, business questions, methodology, conclusions |
+| Code | runnable `.zip` of the project |
+| Presentation | 10 minutes, followed by questions on course content |
+
+## 2. Project parts
+
+| # | Part | Where | Status |
+|---|---|---|---|
+| 1 | Data loading and cleaning | `01_data_and_model.ipynb`, sections 1-2 | done |
+| 2 | Feature engineering and EDA | `01_data_and_model.ipynb`, sections 3-4 | done |
+| 3 | Clean datasets for the model, SHAP, the app and Tableau | `01_data_and_model.ipynb`, section 5 | done |
+| 4 | ML model and saved model | `01_data_and_model.ipynb`, sections 6-7 | done |
+| 5 | Explainability with SHAP | `02_explainability_shap.ipynb` | to do |
+| 6 | Tableau story | `tableau/` | to do |
+| 7 | Streamlit app | `app/` | to do |
+| 8 | Report and presentation | `report/` | to do |
+
+## 3. Coding guidelines
+
 - **Use only what was taught in the course labs.** No deep learning or unusual libraries.
-  - EDA: pandas, matplotlib, seaborn, plotly.
-  - Preprocessing: `np.where`, `LabelEncoder`, `get_dummies`, `StandardScaler`, `train_test_split` (train/validation/test).
-  - Models: `LogisticRegression` (with cutoff choice, classification report, confusion matrix, precision/recall/F1, ROC-AUC), LightGBM, Random Forest.
-  - XAI: SHAP as in the class notebook (`shap.Explainer`, summary/beeswarm, bar, scatter/dependence, waterfall, force, decision plots).
-  - Streamlit: multipage app, sidebar, widgets, `st.cache_data`, `session_state`, plotly charts.
+
+| Step | Tools |
+|---|---|
+| EDA | pandas, matplotlib, seaborn, plotly |
+| Preprocessing | `np.where`, `LabelEncoder`, `get_dummies`, `StandardScaler`, `train_test_split` (train / validation / test) |
+| Models | `LogisticRegression` (cutoff choice, classification report, confusion matrix, precision / recall / F1, ROC-AUC), LightGBM, Random Forest |
+| XAI | SHAP as in the class notebook: `shap.Explainer`, summary / beeswarm, bar, scatter / dependence, waterfall, force, decision plots |
+| Streamlit | multipage app, sidebar, widgets, `st.cache_data`, `session_state`, plotly charts |
+
 - Keep explanations simple and the code readable, with markdown sections like the labs.
+- Like in the labs, every table or chart is followed by a short markdown cell with what we learn from it (with the real numbers).
+- Notebooks are designed for Colab: the user downloads the data zip from GitHub and uploads it when the notebook asks (`files.upload()`). Locally they read `data/raw/`. Notebooks are saved **with their outputs**, so they can be read on GitHub without running them.
 - Every notebook and deliverable starts with the project title and both authors with their NIAs.
-- Frame the topic around aspirations and drivers, not migration as a threat. Show diversity between countries. State that it measures intention (not actual migration) and that SHAP shows associations, not causes.
+- Frame the topic around aspirations and drivers, not migration as a threat. Show diversity between countries. State that we measure intention (not actual migration) and that the model and SHAP show associations, not causes.
 
-## Data
-- **File:** Afrobarometer Round 10 merged dataset, 38 countries. In the repo: `data/raw/AB_R10_merged_38ctry.sav.zip` (12 MB). On a computer the notebook reads `data/raw/` (the `.sav` if present, otherwise it unzips the zip, skipping `__MACOSX`); the `.sav` (68 MB) is ignored by git. In Colab (`IN_COLAB`) the notebook only installs pyreadstat and asks to upload the `.zip` or `.sav` with `files.upload()`.
-- **Codebook:** https://www.afrobarometer.org/wp-content/uploads/2026/10/Merge_Round_10_Codebook_09.09.26.pdf
-- **Structure:** 50,961 rows, 425 columns, 38 countries, interviews from Jan 2024 to Sep 2025. Most countries have 1,200 respondents; Ghana, Kenya, Tanzania and Uganda 2,400; Nigeria and South Africa 1,600; Mozambique 1,199, Chad 1,128, Guinea-Bissau 1,034. One row = one person, one column = one question. Answers are numeric codes.
-- **Target:** `Q71A` "Considered emigration to other country": 0 Not at all (28,370), 1 A little bit (5,264), 2 Somewhat (4,531), 3 A lot (12,481), 8 Don't know (138), 9 Refused (130), -1 Missing (47). Asked in all 38 countries. Binary target: 1 if Q71A in (1, 2, 3), 0 if 0; drop 8, 9, -1 (50,646 valid rows, 44.0% positive, unweighted). Unweighted range by country: Liberia 78.4% to Tanzania 10.1%.
-- **Leakage:** `Q71B` (destination: 1 most prominent country in the region 2,614, 2 another country in the region 1,152, 3 elsewhere in Africa 1,171, 4 Europe 6,951, 5 North America 6,534, 6-10 other/outside Africa; 97 not applicable 28,463, 98 refused, 99 don't know) and `Q72` (reason: 1 find work 11,252, 2 economic hardship 4,536, 4 poverty 1,947, 6 business 973, 15 education 863, 18 travel 757...; 100-400 are grouped codes; 9995 other, 9997 not applicable, 9998 refused, 9999 don't know) are only asked to people who considered emigrating. Use them in Tableau only, **never as model features**.
-- **Special codes change per variable.** Always check each variable's labels (e.g. Q71A: 8 = don't know, 9 = refused; Q94A: 8 = refused, 9 = don't know; Q96: 98 = refused, 99 = don't know; 97/9997 = not applicable; 9994 = not asked in country; -1 = missing). Turn them into NaN.
-- **Planned features:** Q1 age, Q101 gender, Q96 education (0-9), URBRUR (1 urban, 2 rural, 3 peri-urban), REGION, COUNTRY, Q94A employment, Q94B occupation, Q7A-Q7E lived poverty (the dataset already has `LivedPoverty`, the average of the 5 items, and `LivedPoverty_CAT`), Q4A/Q4B/Q5A/Q5B/Q6 economy (Q6's label in the file says "Q5b." by mistake: it is the country's economy in 12 months), Q37A-Q37M trust (13 institutions), Q38A-Q38K/Q39A/Q39B corruption, Q90F/Q90G/Q90J phone, mobile money, internet. DATEINTR is the interview date.
-- **Weights:** `withinwt_ea`/`withinwt_hh` for results within a country (Tableau percentages); `Combinwt_old_ea`/`Combinwt_new_hh` (note the capital C) for averages across countries. Not used to train the model.
-- **Optional:** Round 7 (2016-2018) only for a "then vs now" Tableau view.
+## 4. Data facts
 
-## Repo structure
-```
-data/raw/          zipped Afrobarometer file
-data/processed/    clean datasets (individual level for the model, aggregated for Tableau)
-notebooks/         01_data_and_model.ipynb (data, EDA, model), 02_explainability_shap.ipynb (SHAP)
-models/            saved model and preprocessing
-app/               Streamlit app
-tableau/           Tableau workbook
-report/            final report
-```
-GitHub: https://github.com/EricAmargantGutierrez/afrobarometer-emigration
+**File.** `data/raw/AB_R10_merged_38ctry.sav.zip` (12 MB, in git); the unzipped `.sav` (68 MB) is ignored by git. Codebook: https://www.afrobarometer.org/wp-content/uploads/2026/10/Merge_Round_10_Codebook_09.09.26.pdf
 
-## Project parts
-1. Data loading and cleaning (`01_data_and_model.ipynb`, sections 1-2).
-2. Feature engineering and EDA (`01_data_and_model.ipynb`, sections 3-4).
-3. Clean datasets: individual CSV for the model, aggregated weighted CSV for Tableau (`01_data_and_model.ipynb`, section 5).
-4. ML model: logistic regression baseline vs LightGBM/Random Forest, tuning, cutoff, evaluation also by country, saved model (`01_data_and_model.ipynb`, sections 6-7).
-5. Explainability with SHAP (`02_explainability_shap.ipynb`).
-6. Tableau story.
-7. Streamlit app.
-8. Report (problem, dataset and EDA, business questions, methodology, model results, XAI findings, Tableau insights, conclusions) and presentation.
+**Structure.** 50,961 rows (one per person), 425 columns, answers stored as numeric codes. 38 countries, 5 African regions (`COUNTRY.BY.REGION`: West 14 countries, East 7, Southern 10, North 3, Central 4). Most countries have 1,200 respondents; Ghana, Kenya, Tanzania and Uganda 2,400; Nigeria and South Africa 1,600; Mozambique 1,199, Chad 1,128, Guinea-Bissau 1,034. Each country was interviewed in a different period between January 2024 and September 2025.
 
-## Current status
-- Proposal slide approved by the tutor.
-- Repo created. Notebook `01_data_and_model.ipynb`: section 0 (setup) and section 1 (load and inspect) written and run on the real data, findings in the 1.6 notes; sections 2-7 are placeholders. `02_explainability_shap.ipynb` only has the title and authors.
-- **Next step:** write section 2 (cleaning): special codes to NaN per variable, binary target, choose the trust/corruption sub-questions.
+**Target `Q71A`.** 0 not at all 28,370; 1 a little 5,264; 2 somewhat 4,531; 3 a lot 12,481; 8/9/-1 = 315 dropped (147 in Mozambique). Binary target `considered` = 1 if 1-3. 50,646 rows, 44.0% positive (unweighted), **45.6% weighted**. A stricter target ("a lot" vs rest) gives almost the same model AUC, so we keep the simple one.
+
+**Special codes.** They change per variable; the notebook finds them from the value labels (missing, refused, don't know, not applicable, not asked, can't determine). "Not asked in country" appears as 94 or 9994. Age also needs 998/999 by hand.
+
+**Weights.** `withinwt_hh` (`weight_country`) for percentages inside a country, `Combinwt_new_hh` (`weight_all`) for percentages over several countries. They change country percentages by at most 5.6 points (Guinea-Bissau). Not used for training.
+
+**Data quality.** Strong interviewer effect (the interviewer predicts the answer better than the country, partly because each interviewer covers specific areas): mention as a limitation. LightGBM does not accept accents or symbols in column names (`safe_name()` in the notebook).
+
+## 5. Decisions
+
+| Topic | Decision |
+|---|---|
+| Leakage | `Q71B` (destination) and `Q72` (reason) only for EDA and Tableau, never as features |
+| Not asked in some countries | Drop Q37D-F, Q37K, Q38D, Q38H, Q83B, Q59D-E. Keep Q37A, Q37C, Q38A (missing in one country only, inside indexes) |
+| Excluded for being about migration itself | Q64C (moved because of climate change), Q44A (tried to get an ID document) |
+| Excluded for other reasons | Q73, Q88D (attitudes towards immigrants), interviewer and survey-process variables, `REGION` (530 categories) |
+| Indexes (mean of answered items, at least half answered) | digital use (Q90J, Q65D, Q65E; alpha 0.90), lived poverty (Q7A-E; 0.78), trust in institutions (Q37A, B, C, G, H, I, J; 0.86), corruption (Q38A, B, C, E, F, G; 0.86), government performance (Q47A-J; 0.89), social trust (Q87A-D; 0.79) |
+| Other features | age, female, education (0-9), urban, looking for work, part time, full time, student, farmer, homemaker, computer, bank account, mobile money, living conditions, living vs last year, country economy, country right direction (Q3 recoded 0/1), feels unsafe, free speech, democracy satisfaction. 26 features in total |
+| Country | One-hot (`get_dummies`) in the model; models without country reported for comparison |
+| Missing values | Median of the train set (saved in `models/model_info.json`) |
+| Split | 70% train / 15% validation / 15% test, stratified, `random_state=42` |
+| Cutoff | Maximise macro F1 on validation: **0.46** |
+
+## 6. Key results (notebook 01)
+
+- **Countries:** from 79% (Guinea-Bissau) to 9% (Tanzania). West Africa 56%, Central 49%, Southern 41%, North 37%, East 33%.
+- **Profile:** 18-24: 58%, 65+: 19%; no formal education 33%, post-secondary 57%; students 68%; looking for work 54%; urban 52% vs rural 40%; men 49% vs women 43%. Young + post-secondary: 72%.
+- **Factors within countries:** digital use (r = 0.26), age (-0.23), education (0.20) strongest; trust in institutions -0.11, corruption +0.08; hardship ≈ 0.
+- **Hardship paradox:** inside each education level, more poverty goes with more intention (e.g. post-secondary 50% to 64%), but the poorest are less educated, so overall the effect disappears. Aspirations need capabilities.
+- **Between countries:** trust r = -0.39, corruption r = 0.43, digital use 0.30, lived poverty 0.12.
+- **Where and why:** 78% outside Africa (Europe 33%, North America 28%); Southern Africa mainly to South Africa (35%); North Africa to Europe (50%). Reasons 84% economic (find work 50%).
+- **Model:** LightGBM (31 leaves, learning rate 0.03, 600 trees) test AUC **0.789**, accuracy 72%; logistic regression 0.778; Random Forest 0.777. Country only 0.678, personal only 0.741, both 0.790 (validation). Gain: country 30%, personal profile 42%, views 22%, hardship 5%. AUC by country 0.60-0.83.
+
+## 7. Files for the next steps
+
+| File | Content |
+|---|---|
+| `data/processed/emigration_individual.csv` | one row per person: ids, country, region, weights, Q71A level, target, destination, reason, 26 features, groups |
+| `data/processed/model_test_set.csv` | test set: features (filled), country columns, target, country name |
+| `data/processed/tableau_country.csv` | per country: region, n, % considered, % a little / somewhat / a lot, weighted means of the main features |
+| `data/processed/tableau_profiles.csv` | country x dimension (age group, education, gender, area, employment) x group: weighted % considered, n |
+| `data/processed/tableau_destinations_reasons.csv` | country x question (destination / reason) x answer: weighted % among people who considered emigrating |
+| `models/lightgbm_model.pkl`, `models/logistic_regression.pkl`, `models/model_info.json` | final model, baseline + scaler, feature list, country columns, medians, cutoff |
+
+## 8. Current status
+
+- Notebook 01 complete (sections 0-7), run end to end and saved with outputs.
+- Notebook 02 only has the header.
+- **Next steps:** SHAP notebook (02) using `models/lightgbm_model.pkl` and `data/processed/model_test_set.csv`; Tableau with the `tableau_*.csv` files; Streamlit app; report.
+- Check once that notebook 01 runs in Colab (upload flow, lightgbm install).

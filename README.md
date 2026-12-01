@@ -1,54 +1,131 @@
 # What drives emigration intentions in Africa?
 
-Visual Analytics final project.
+**Predicting and explaining who considers emigrating, with Afrobarometer Round 10 (38 countries, 2024-2025).**
 
-**Authors:** Eric Amargant (NIA 284566), Oriol Carreras (NIA 285534)
+| | |
+|---|---|
+| **Authors** | Eric Amargant (NIA 284566), Oriol Carreras (NIA 285534) |
+| **Course** | Visual Analytics, Data Science bachelor, Universitat Pompeu Fabra |
+| **Notebooks** | [01 - Data preparation, EDA and model](notebooks/01_data_and_model.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EricAmargantGutierrez/afrobarometer-emigration/blob/main/notebooks/01_data_and_model.ipynb) <br> [02 - Explainability with SHAP](notebooks/02_explainability_shap.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EricAmargantGutierrez/afrobarometer-emigration/blob/main/notebooks/02_explainability_shap.ipynb) |
 
-We use the Afrobarometer Round 10 survey (38 countries, 50,961 respondents, interviews 2024-2025) to understand which conditions are linked to people considering emigrating, predict emigration intention with machine learning, explain the model with SHAP, and communicate the results with a Tableau story and a Streamlit app.
+## Overview
+
+**45.6% of adults in the 38 surveyed countries have considered emigrating**, but the share goes from 79% in Guinea-Bissau to 9% in Tanzania. We want to understand which living conditions and opinions are linked to these aspirations. To do it we:
+
+1. clean and explore the Afrobarometer Round 10 survey,
+2. train a machine learning model that predicts whether a person has considered emigrating,
+3. explain the model with SHAP,
+4. communicate the results with a Tableau story and a Streamlit app.
 
 ## Business questions
 
 1. Which countries and regions have the highest emigration intention?
 2. What profile do people who consider emigrating have (age, education, employment, urban/rural)?
-3. Which factors weigh most: economic hardship, lived poverty, corruption or distrust in institutions?
+3. Which factors weigh most: personal profile (age, education, connectivity), economic hardship, or views on institutions and corruption?
 4. Where do people want to go, and why?
+
+## Main findings so far
+
+- **Countries:** West Africa has the highest intention (56%) and East Africa the lowest (33%), but countries differ a lot inside each region.
+- **Profile:** young (58% of 18-24 year olds), educated (57% with post-secondary education), students (68%), people looking for work, urban residents and men.
+- **Factors:** within a country, the personal profile weighs most (digital use, age, education), followed by low trust in institutions, perceived corruption and insecurity. **Hardship paradox:** poverty only increases intention when we compare people with the same education, because the poorest have fewer resources to consider leaving. Between countries, low trust and high corruption go with more intention.
+- **Where and why:** 78% would go outside Africa (Europe 33%, North America 28%), except in Southern Africa, where South Africa is the first destination. 84% give economic reasons, mainly finding work.
+- **Model:** LightGBM with personal features and country, **test ROC-AUC 0.789** (logistic regression 0.778). Personal features alone reach 0.741 and the country alone 0.678.
+
+## Approach
+
+```mermaid
+flowchart LR
+    A[Afrobarometer R10<br>50,961 respondents] --> B[Cleaning and<br>feature engineering]
+    B --> C[EDA]
+    B --> D[ML model<br>LogReg vs RF vs LightGBM]
+    D --> E[SHAP<br>explainability]
+    C --> F[Tableau story]
+    E --> F
+    D --> G[Streamlit app]
+    E --> G
+```
+
+- **Target:** 1 if the person considered emigrating a little, somewhat or a lot (`Q71A` = 1, 2, 3), 0 if not at all. 315 people without a valid answer are dropped.
+- **Features (26):** demographics, work, connectivity, economic hardship, views on the country, and indexes of trust in institutions, corruption, government performance and social trust (averages of related questions, Cronbach's alpha 0.78-0.90), plus the country.
+- **Not used as features:** destination (`Q71B`) and reason (`Q72`), only asked to people who considered emigrating (leakage); questions not asked in every country; questions about migration itself or attitudes towards immigrants; interviewer variables.
+- **Weights:** used for all percentages (EDA and Tableau), not for training the model.
 
 ## Data
 
-- **Afrobarometer Round 10 merged data (38 countries)** and its codebook: https://www.afrobarometer.org/data/merged-data/
-- The data is in the repo, zipped: `data/raw/AB_R10_merged_38ctry.sav.zip`. The notebook unzips it automatically. In Google Colab, the notebook asks you to upload the `.zip` (or the `.sav`).
-- Target: `Q71A` "Considered emigration to other country" (0 = not at all, 1-3 = a little / somewhat / a lot).
-- `Q71B` (destination) and `Q72` (reason) are only asked to people who considered emigrating: used in Tableau, never as model features.
+| | |
+|---|---|
+| **Source** | [Afrobarometer Round 10 merged data](https://www.afrobarometer.org/data/merged-data/), 38 countries ([codebook](https://www.afrobarometer.org/wp-content/uploads/2026/10/Merge_Round_10_Codebook_09.09.26.pdf)) |
+| **Size** | 50,961 respondents (one row per person), 425 variables, interviews from January 2024 to September 2025 |
+| **File** | `data/raw/AB_R10_merged_38ctry.sav.zip` (SPSS file, zipped). The notebook unzips it automatically. |
 
-## Project structure
+## Repository structure
 
 ```
-data/raw/          Afrobarometer Round 10 data (zipped .sav)
-data/processed/    clean datasets (individual level and aggregated)
-notebooks/         01_data_and_model (data, EDA, model), 02_explainability_shap (SHAP)
-models/            saved model and preprocessing
-app/               Streamlit app
-tableau/           Tableau workbook
-report/            final report (PDF)
+afrobarometer-emigration/
+├── data/
+│   ├── raw/                              Afrobarometer Round 10 data (zipped .sav)
+│   └── processed/
+│       ├── emigration_individual.csv     one row per person: target, features, groups, weights
+│       ├── model_test_set.csv            test set used to evaluate the model (for SHAP)
+│       ├── tableau_country.csv           one row per country (weighted)
+│       ├── tableau_profiles.csv          % considered by country and profile group (weighted)
+│       └── tableau_destinations_reasons.csv
+├── notebooks/
+│   ├── 01_data_and_model.ipynb           loading, cleaning, features, EDA, export, ML model
+│   └── 02_explainability_shap.ipynb      SHAP explanations of the model
+├── models/
+│   ├── lightgbm_model.pkl                final model
+│   ├── logistic_regression.pkl           baseline model and its scaler
+│   └── model_info.json                   features, medians for missing values, cutoff
+├── app/                                  Streamlit app
+├── tableau/                              Tableau workbook
+├── report/                               final report (PDF)
+└── requirements.txt
 ```
-
-## Workflow
-
-1. Data loading and cleaning
-2. Feature engineering and EDA
-3. Clean datasets (for the model and for Tableau)
-4. Machine learning model
-5. Explainability with SHAP
-6. Tableau story
-7. Streamlit app
-8. Report and presentation
 
 ## How to run
+
+**On your computer**
 
 ```bash
 pip install -r requirements.txt
 jupyter notebook notebooks/
+```
+
+Run the notebooks in order (`01`, then `02`). They read the data from `data/raw/` and save their outputs in `data/processed/` and `models/`.
+
+**In Google Colab**
+
+1. Download the data file: [AB_R10_merged_38ctry.sav.zip](https://github.com/EricAmargantGutierrez/afrobarometer-emigration/raw/main/data/raw/AB_R10_merged_38ctry.sav.zip) (12 MB).
+2. Open a notebook with its *Open in Colab* button and click *Runtime > Run all*.
+3. When the *Choose files* button appears (section 1.1), upload the zip. The notebook installs what it needs, unzips the file and reads it.
+
+**Streamlit app** (once it is built)
+
+```bash
 streamlit run app/Home.py
 ```
 
-Run the notebooks in order (`01`, then `02`). The Streamlit app is still being built.
+## Project status
+
+- [x] Proposal approved
+- [x] Data loading, cleaning and feature engineering
+- [x] Exploratory data analysis (4 business questions)
+- [x] Clean datasets for the model, SHAP, the app and Tableau
+- [x] Machine learning model (logistic regression, Random Forest, LightGBM)
+- [ ] Explainability with SHAP
+- [ ] Tableau story
+- [ ] Streamlit app
+- [ ] Report and presentation
+
+## How to read the results
+
+- The target measures the **intention** to emigrate (having considered it), not actual migration.
+- The model and SHAP show **associations**, not causes.
+- We look at emigration as an aspiration shaped by living conditions and opinions, and we show the differences between countries instead of a single African average.
+- Each country was interviewed at a different moment (2024-2025), and part of the variation in the answers is due to the interviewer.
+
+## Data citation
+
+Afrobarometer Data, 38 countries, Round 10, 2024-2025, available at https://www.afrobarometer.org.

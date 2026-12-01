@@ -1,0 +1,977 @@
+country,question,answer,pct
+Angola,destination,Asia,2.35
+Angola,destination,Australia,1.66
+Angola,destination,Elsewhere in Africa,3.52
+Angola,destination,Europe,41.04
+Angola,destination,Latin America,4.55
+Angola,destination,Main country in own region,11.03
+Angola,destination,Middle East,1.32
+Angola,destination,North America,22.25
+Angola,destination,Other country in own region,1.57
+Angola,destination,Outside Africa (not specified),10.71
+Benin,destination,Asia,1.05
+Benin,destination,Australia,0.19
+Benin,destination,Elsewhere in Africa,11.0
+Benin,destination,Europe,25.13
+Benin,destination,Latin America,1.44
+Benin,destination,Main country in own region,17.88
+Benin,destination,Middle East,1.23
+Benin,destination,North America,23.02
+Benin,destination,Other country in own region,14.59
+Benin,destination,Outside Africa (not specified),4.47
+Botswana,destination,Asia,3.28
+Botswana,destination,Australia,5.33
+Botswana,destination,Elsewhere in Africa,6.72
+Botswana,destination,Europe,24.4
+Botswana,destination,Latin America,2.16
+Botswana,destination,Main country in own region,26.56
+Botswana,destination,Middle East,0.64
+Botswana,destination,North America,19.43
+Botswana,destination,Other country in own region,10.07
+Botswana,destination,Outside Africa (not specified),1.43
+Cabo Verde,destination,Asia,0.33
+Cabo Verde,destination,Australia,0.29
+Cabo Verde,destination,Elsewhere in Africa,0.21
+Cabo Verde,destination,Europe,61.19
+Cabo Verde,destination,Latin America,5.69
+Cabo Verde,destination,Main country in own region,0.35
+Cabo Verde,destination,Middle East,0.29
+Cabo Verde,destination,North America,28.15
+Cabo Verde,destination,Other country in own region,0.46
+Cabo Verde,destination,Outside Africa (not specified),3.04
+Cameroon,destination,Asia,2.65
+Cameroon,destination,Australia,2.54
+Cameroon,destination,Elsewhere in Africa,5.88
+Cameroon,destination,Europe,22.63
+Cameroon,destination,Latin America,2.92
+Cameroon,destination,Main country in own region,1.8
+Cameroon,destination,Middle East,0.97
+Cameroon,destination,North America,55.28
+Cameroon,destination,Other country in own region,1.2
+Cameroon,destination,Outside Africa (not specified),4.14
+Chad,destination,Asia,2.33
+Chad,destination,Australia,0.83
+Chad,destination,Elsewhere in Africa,18.88
+Chad,destination,Europe,16.85
+Chad,destination,Latin America,3.97
+Chad,destination,Main country in own region,14.63
+Chad,destination,Middle East,3.94
+Chad,destination,North America,21.13
+Chad,destination,Other country in own region,9.82
+Chad,destination,Outside Africa (not specified),7.61
+Comoros,destination,Asia,3.47
+Comoros,destination,Australia,2.65
+Comoros,destination,Elsewhere in Africa,5.56
+Comoros,destination,Europe,43.82
+Comoros,destination,Latin America,3.7
+Comoros,destination,Main country in own region,19.94
+Comoros,destination,Middle East,3.02
+Comoros,destination,North America,11.19
+Comoros,destination,Other country in own region,3.92
+Comoros,destination,Outside Africa (not specified),2.72
+Congo-Brazzaville,destination,Asia,1.64
+Congo-Brazzaville,destination,Australia,1.3
+Congo-Brazzaville,destination,Elsewhere in Africa,4.71
+Congo-Brazzaville,destination,Europe,36.35
+Congo-Brazzaville,destination,Latin America,2.58
+Congo-Brazzaville,destination,Main country in own region,3.41
+Congo-Brazzaville,destination,Middle East,0.5
+Congo-Brazzaville,destination,North America,39.56
+Congo-Brazzaville,destination,Other country in own region,4.27
+Congo-Brazzaville,destination,Outside Africa (not specified),5.68
+Côte d'Ivoire,destination,Asia,1.75
+Côte d'Ivoire,destination,Australia,2.19
+Côte d'Ivoire,destination,Elsewhere in Africa,3.7
+Côte d'Ivoire,destination,Europe,39.66
+Côte d'Ivoire,destination,Latin America,3.7
+Côte d'Ivoire,destination,Main country in own region,1.26
+Côte d'Ivoire,destination,Middle East,1.13
+Côte d'Ivoire,destination,North America,42.44
+Côte d'Ivoire,destination,Other country in own region,2.28
+Côte d'Ivoire,destination,Outside Africa (not specified),1.89
+Eswatini,destination,Asia,7.91
+Eswatini,destination,Australia,2.01
+Eswatini,destination,Elsewhere in Africa,1.12
+Eswatini,destination,Europe,13.62
+Eswatini,destination,Latin America,0.92
+Eswatini,destination,Main country in own region,51.25
+Eswatini,destination,Middle East,1.56
+Eswatini,destination,North America,14.61
+Eswatini,destination,Other country in own region,4.47
+Eswatini,destination,Outside Africa (not specified),2.53
+Gabon,destination,Asia,2.72
+Gabon,destination,Australia,3.26
+Gabon,destination,Elsewhere in Africa,17.39
+Gabon,destination,Europe,31.03
+Gabon,destination,Latin America,3.68
+Gabon,destination,Main country in own region,3.43
+Gabon,destination,Middle East,0.68
+Gabon,destination,North America,29.42
+Gabon,destination,Other country in own region,6.55
+Gabon,destination,Outside Africa (not specified),1.85
+"Gambia, The",destination,Asia,2.77
+"Gambia, The",destination,Australia,0.57
+"Gambia, The",destination,Elsewhere in Africa,0.47
+"Gambia, The",destination,Europe,41.25
+"Gambia, The",destination,Latin America,3.46
+"Gambia, The",destination,Middle East,2.55
+"Gambia, The",destination,North America,44.94
+"Gambia, The",destination,Other country in own region,2.28
+"Gambia, The",destination,Outside Africa (not specified),1.7
+Ghana,destination,Asia,2.58
+Ghana,destination,Australia,2.36
+Ghana,destination,Elsewhere in Africa,1.79
+Ghana,destination,Europe,24.7
+Ghana,destination,Latin America,3.33
+Ghana,destination,Main country in own region,1.11
+Ghana,destination,Middle East,2.82
+Ghana,destination,North America,56.03
+Ghana,destination,Other country in own region,1.24
+Ghana,destination,Outside Africa (not specified),4.04
+Guinea,destination,Asia,0.57
+Guinea,destination,Australia,1.31
+Guinea,destination,Elsewhere in Africa,6.48
+Guinea,destination,Europe,28.52
+Guinea,destination,Latin America,2.41
+Guinea,destination,Main country in own region,13.26
+Guinea,destination,Middle East,1.17
+Guinea,destination,North America,32.19
+Guinea,destination,Other country in own region,12.98
+Guinea,destination,Outside Africa (not specified),1.12
+Guinea-Bissau,destination,Asia,4.36
+Guinea-Bissau,destination,Australia,0.09
+Guinea-Bissau,destination,Elsewhere in Africa,1.63
+Guinea-Bissau,destination,Europe,77.08
+Guinea-Bissau,destination,Latin America,4.41
+Guinea-Bissau,destination,Main country in own region,0.13
+Guinea-Bissau,destination,Middle East,0.45
+Guinea-Bissau,destination,North America,9.02
+Guinea-Bissau,destination,Other country in own region,1.89
+Guinea-Bissau,destination,Outside Africa (not specified),0.94
+Kenya,destination,Asia,4.11
+Kenya,destination,Australia,7.79
+Kenya,destination,Elsewhere in Africa,5.03
+Kenya,destination,Europe,18.68
+Kenya,destination,Latin America,2.97
+Kenya,destination,Main country in own region,6.96
+Kenya,destination,Middle East,6.53
+Kenya,destination,North America,38.06
+Kenya,destination,Other country in own region,7.28
+Kenya,destination,Outside Africa (not specified),2.6
+Lesotho,destination,Asia,1.87
+Lesotho,destination,Australia,0.87
+Lesotho,destination,Elsewhere in Africa,5.02
+Lesotho,destination,Europe,2.89
+Lesotho,destination,Latin America,1.33
+Lesotho,destination,Main country in own region,72.48
+Lesotho,destination,Middle East,0.82
+Lesotho,destination,North America,5.23
+Lesotho,destination,Other country in own region,6.81
+Lesotho,destination,Outside Africa (not specified),2.67
+Liberia,destination,Asia,2.36
+Liberia,destination,Australia,16.15
+Liberia,destination,Elsewhere in Africa,1.9
+Liberia,destination,Europe,14.38
+Liberia,destination,Latin America,4.12
+Liberia,destination,Main country in own region,3.49
+Liberia,destination,Middle East,0.16
+Liberia,destination,North America,52.21
+Liberia,destination,Other country in own region,3.84
+Liberia,destination,Outside Africa (not specified),1.39
+Madagascar,destination,Asia,2.81
+Madagascar,destination,Elsewhere in Africa,11.44
+Madagascar,destination,Europe,31.05
+Madagascar,destination,Latin America,4.11
+Madagascar,destination,Main country in own region,11.41
+Madagascar,destination,Middle East,0.39
+Madagascar,destination,North America,24.36
+Madagascar,destination,Other country in own region,1.05
+Madagascar,destination,Outside Africa (not specified),13.39
+Malawi,destination,Asia,3.38
+Malawi,destination,Australia,0.39
+Malawi,destination,Elsewhere in Africa,9.14
+Malawi,destination,Europe,5.71
+Malawi,destination,Latin America,1.7
+Malawi,destination,Main country in own region,55.53
+Malawi,destination,Middle East,0.87
+Malawi,destination,North America,7.97
+Malawi,destination,Other country in own region,13.74
+Malawi,destination,Outside Africa (not specified),1.57
+Mali,destination,Asia,1.27
+Mali,destination,Australia,0.36
+Mali,destination,Elsewhere in Africa,10.88
+Mali,destination,Europe,40.43
+Mali,destination,Latin America,1.66
+Mali,destination,Main country in own region,18.78
+Mali,destination,Middle East,3.06
+Mali,destination,North America,9.79
+Mali,destination,Other country in own region,12.42
+Mali,destination,Outside Africa (not specified),1.34
+Mauritania,destination,Asia,5.58
+Mauritania,destination,Australia,0.86
+Mauritania,destination,Elsewhere in Africa,8.17
+Mauritania,destination,Europe,26.32
+Mauritania,destination,Latin America,2.41
+Mauritania,destination,Main country in own region,9.54
+Mauritania,destination,Middle East,3.66
+Mauritania,destination,North America,32.81
+Mauritania,destination,Other country in own region,6.43
+Mauritania,destination,Outside Africa (not specified),4.22
+Mauritius,destination,Asia,1.92
+Mauritius,destination,Australia,26.29
+Mauritius,destination,Elsewhere in Africa,0.83
+Mauritius,destination,Europe,36.29
+Mauritius,destination,Latin America,1.02
+Mauritius,destination,Main country in own region,0.5
+Mauritius,destination,Middle East,1.91
+Mauritius,destination,North America,29.51
+Mauritius,destination,Outside Africa (not specified),1.74
+Morocco,destination,Asia,1.66
+Morocco,destination,Australia,0.58
+Morocco,destination,Elsewhere in Africa,1.7
+Morocco,destination,Europe,59.69
+Morocco,destination,Latin America,3.29
+Morocco,destination,Main country in own region,0.17
+Morocco,destination,Middle East,2.91
+Morocco,destination,North America,27.99
+Morocco,destination,Other country in own region,0.62
+Morocco,destination,Outside Africa (not specified),1.39
+Mozambique,destination,Asia,3.77
+Mozambique,destination,Australia,1.48
+Mozambique,destination,Elsewhere in Africa,12.73
+Mozambique,destination,Europe,22.31
+Mozambique,destination,Latin America,5.72
+Mozambique,destination,Main country in own region,32.8
+Mozambique,destination,Middle East,0.41
+Mozambique,destination,North America,7.05
+Mozambique,destination,Other country in own region,4.59
+Mozambique,destination,Outside Africa (not specified),9.14
+Namibia,destination,Asia,3.2
+Namibia,destination,Australia,5.39
+Namibia,destination,Elsewhere in Africa,6.99
+Namibia,destination,Europe,24.95
+Namibia,destination,Latin America,3.73
+Namibia,destination,Main country in own region,21.97
+Namibia,destination,Middle East,1.69
+Namibia,destination,North America,18.72
+Namibia,destination,Other country in own region,10.54
+Namibia,destination,Outside Africa (not specified),2.83
+Nigeria,destination,Asia,4.49
+Nigeria,destination,Australia,1.36
+Nigeria,destination,Elsewhere in Africa,2.46
+Nigeria,destination,Europe,28.56
+Nigeria,destination,Latin America,4.72
+Nigeria,destination,Main country in own region,3.5
+Nigeria,destination,Middle East,8.86
+Nigeria,destination,North America,38.22
+Nigeria,destination,Other country in own region,2.43
+Nigeria,destination,Outside Africa (not specified),5.38
+Senegal,destination,Asia,3.04
+Senegal,destination,Australia,2.43
+Senegal,destination,Elsewhere in Africa,0.87
+Senegal,destination,Europe,39.6
+Senegal,destination,Latin America,1.97
+Senegal,destination,Main country in own region,0.54
+Senegal,destination,Middle East,3.87
+Senegal,destination,North America,41.56
+Senegal,destination,Other country in own region,2.35
+Senegal,destination,Outside Africa (not specified),3.77
+Seychelles,destination,Asia,5.69
+Seychelles,destination,Australia,12.72
+Seychelles,destination,Elsewhere in Africa,3.79
+Seychelles,destination,Europe,32.08
+Seychelles,destination,Latin America,3.8
+Seychelles,destination,Main country in own region,3.76
+Seychelles,destination,Middle East,12.0
+Seychelles,destination,North America,10.21
+Seychelles,destination,Other country in own region,0.17
+Seychelles,destination,Outside Africa (not specified),15.77
+Sierra Leone,destination,Asia,3.78
+Sierra Leone,destination,Australia,7.62
+Sierra Leone,destination,Elsewhere in Africa,2.44
+Sierra Leone,destination,Europe,16.02
+Sierra Leone,destination,Latin America,2.58
+Sierra Leone,destination,Main country in own region,2.4
+Sierra Leone,destination,Middle East,1.03
+Sierra Leone,destination,North America,58.99
+Sierra Leone,destination,Other country in own region,3.48
+Sierra Leone,destination,Outside Africa (not specified),1.65
+South Africa,destination,Asia,9.28
+South Africa,destination,Australia,15.14
+South Africa,destination,Elsewhere in Africa,2.5
+South Africa,destination,Europe,17.07
+South Africa,destination,Latin America,3.59
+South Africa,destination,Main country in own region,5.73
+South Africa,destination,Middle East,1.81
+South Africa,destination,North America,18.33
+South Africa,destination,Other country in own region,8.87
+South Africa,destination,Outside Africa (not specified),17.68
+São Tomé and Príncipe,destination,Asia,1.94
+São Tomé and Príncipe,destination,Australia,1.43
+São Tomé and Príncipe,destination,Elsewhere in Africa,1.94
+São Tomé and Príncipe,destination,Europe,82.89
+São Tomé and Príncipe,destination,Latin America,2.38
+São Tomé and Príncipe,destination,Main country in own region,1.6
+São Tomé and Príncipe,destination,North America,2.83
+São Tomé and Príncipe,destination,Other country in own region,1.04
+São Tomé and Príncipe,destination,Outside Africa (not specified),3.96
+Tanzania,destination,Asia,3.39
+Tanzania,destination,Australia,3.13
+Tanzania,destination,Elsewhere in Africa,14.69
+Tanzania,destination,Europe,23.72
+Tanzania,destination,Latin America,3.22
+Tanzania,destination,Main country in own region,11.39
+Tanzania,destination,Middle East,0.78
+Tanzania,destination,North America,18.62
+Tanzania,destination,Other country in own region,13.21
+Tanzania,destination,Outside Africa (not specified),7.86
+Togo,destination,Asia,1.37
+Togo,destination,Elsewhere in Africa,10.23
+Togo,destination,Europe,14.12
+Togo,destination,Latin America,2.91
+Togo,destination,Main country in own region,3.83
+Togo,destination,Middle East,0.32
+Togo,destination,North America,40.91
+Togo,destination,Other country in own region,20.65
+Togo,destination,Outside Africa (not specified),5.67
+Tunisia,destination,Asia,1.89
+Tunisia,destination,Australia,1.21
+Tunisia,destination,Elsewhere in Africa,0.76
+Tunisia,destination,Europe,57.71
+Tunisia,destination,Latin America,0.62
+Tunisia,destination,Main country in own region,3.17
+Tunisia,destination,Middle East,4.56
+Tunisia,destination,North America,25.93
+Tunisia,destination,Other country in own region,0.42
+Tunisia,destination,Outside Africa (not specified),3.72
+Uganda,destination,Asia,4.62
+Uganda,destination,Australia,2.52
+Uganda,destination,Elsewhere in Africa,6.49
+Uganda,destination,Europe,15.33
+Uganda,destination,Latin America,3.47
+Uganda,destination,Main country in own region,12.42
+Uganda,destination,Middle East,18.93
+Uganda,destination,North America,26.35
+Uganda,destination,Other country in own region,4.39
+Uganda,destination,Outside Africa (not specified),5.49
+Zambia,destination,Asia,4.53
+Zambia,destination,Australia,3.76
+Zambia,destination,Elsewhere in Africa,10.89
+Zambia,destination,Europe,13.1
+Zambia,destination,Latin America,3.43
+Zambia,destination,Main country in own region,16.55
+Zambia,destination,Middle East,3.18
+Zambia,destination,North America,24.65
+Zambia,destination,Other country in own region,11.79
+Zambia,destination,Outside Africa (not specified),8.11
+Zimbabwe,destination,Asia,0.95
+Zimbabwe,destination,Australia,5.99
+Zimbabwe,destination,Elsewhere in Africa,6.94
+Zimbabwe,destination,Europe,23.56
+Zimbabwe,destination,Latin America,0.71
+Zimbabwe,destination,Main country in own region,38.3
+Zimbabwe,destination,Middle East,1.13
+Zimbabwe,destination,North America,12.26
+Zimbabwe,destination,Other country in own region,6.99
+Zimbabwe,destination,Outside Africa (not specified),3.17
+Angola,reason,Accompany family,0.37
+Angola,reason,Business prospects,4.55
+Angola,reason,Conflict / war,0.03
+Angola,reason,Crime / insecurity,1.19
+Angola,reason,Democracy / freedom,3.47
+Angola,reason,Disease outbreaks,0.08
+Angola,reason,Economic hardship,23.19
+Angola,reason,Find work,38.45
+Angola,reason,Join family abroad,0.06
+Angola,reason,Lower taxes,2.5
+Angola,reason,Medical care,1.96
+Angola,reason,Natural disasters,0.52
+Angola,reason,Political persecution,0.08
+Angola,reason,Poor services,1.15
+Angola,reason,Poverty,11.68
+Angola,reason,Religious persecution,0.11
+Angola,reason,Schools for children,2.96
+Angola,reason,Study,5.59
+Angola,reason,Travel / adventure,2.05
+Benin,reason,Business prospects,9.26
+Benin,reason,Conflict / war,0.14
+Benin,reason,Crime / insecurity,1.72
+Benin,reason,Democracy / freedom,0.11
+Benin,reason,Disease outbreaks,0.23
+Benin,reason,Economic hardship,29.72
+Benin,reason,Find work,36.83
+Benin,reason,Lower taxes,0.46
+Benin,reason,Medical care,0.55
+Benin,reason,Poor services,1.38
+Benin,reason,Poverty,13.66
+Benin,reason,Schools for children,0.16
+Benin,reason,Study,2.0
+Benin,reason,Travel / adventure,3.77
+Botswana,reason,Accompany family,0.57
+Botswana,reason,Business prospects,2.31
+Botswana,reason,Conflict / war,0.1
+Botswana,reason,Crime / insecurity,0.82
+Botswana,reason,Democracy / freedom,1.7
+Botswana,reason,Economic hardship,14.2
+Botswana,reason,Find work,66.8
+Botswana,reason,Join family abroad,0.52
+Botswana,reason,Lower taxes,0.09
+Botswana,reason,Poor services,2.09
+Botswana,reason,Poverty,3.26
+Botswana,reason,Schools for children,0.55
+Botswana,reason,Study,1.63
+Botswana,reason,Travel / adventure,5.36
+Cabo Verde,reason,Accompany family,1.58
+Cabo Verde,reason,Business prospects,0.85
+Cabo Verde,reason,Disease outbreaks,1.14
+Cabo Verde,reason,Economic hardship,15.49
+Cabo Verde,reason,Find work,70.08
+Cabo Verde,reason,Join family abroad,2.47
+Cabo Verde,reason,Medical care,0.64
+Cabo Verde,reason,Poverty,3.38
+Cabo Verde,reason,Schools for children,0.08
+Cabo Verde,reason,Study,0.42
+Cabo Verde,reason,Travel / adventure,3.86
+Cameroon,reason,Accompany family,0.25
+Cameroon,reason,Business prospects,7.79
+Cameroon,reason,Conflict / war,1.75
+Cameroon,reason,Crime / insecurity,0.49
+Cameroon,reason,Democracy / freedom,3.62
+Cameroon,reason,Economic hardship,12.82
+Cameroon,reason,Find work,45.12
+Cameroon,reason,Join family abroad,1.03
+Cameroon,reason,Lower taxes,3.43
+Cameroon,reason,Medical care,0.79
+Cameroon,reason,Natural disasters,0.48
+Cameroon,reason,Other,0.37
+Cameroon,reason,Political persecution,0.29
+Cameroon,reason,Poor services,1.21
+Cameroon,reason,Poverty,10.95
+Cameroon,reason,Religious persecution,0.29
+Cameroon,reason,Schools for children,1.38
+Cameroon,reason,Study,4.79
+Cameroon,reason,Travel / adventure,3.13
+Chad,reason,Accompany family,0.8
+Chad,reason,Business prospects,6.79
+Chad,reason,Conflict / war,0.31
+Chad,reason,Crime / insecurity,1.52
+Chad,reason,Democracy / freedom,3.74
+Chad,reason,Economic hardship,10.59
+Chad,reason,Find work,42.74
+Chad,reason,Join family abroad,0.75
+Chad,reason,Lower taxes,0.47
+Chad,reason,Medical care,0.91
+Chad,reason,Natural disasters,0.31
+Chad,reason,Other,0.28
+Chad,reason,Political persecution,0.28
+Chad,reason,Poor services,1.71
+Chad,reason,Poverty,17.54
+Chad,reason,Religious persecution,1.55
+Chad,reason,Schools for children,0.27
+Chad,reason,Study,6.03
+Chad,reason,Travel / adventure,3.43
+Comoros,reason,Accompany family,0.19
+Comoros,reason,Business prospects,1.81
+Comoros,reason,Conflict / war,0.23
+Comoros,reason,Democracy / freedom,0.69
+Comoros,reason,Disease outbreaks,1.25
+Comoros,reason,Economic hardship,26.77
+Comoros,reason,Find work,41.13
+Comoros,reason,Join family abroad,0.41
+Comoros,reason,Lower taxes,0.88
+Comoros,reason,Medical care,2.66
+Comoros,reason,Natural disasters,0.28
+Comoros,reason,Political persecution,0.51
+Comoros,reason,Poor services,0.82
+Comoros,reason,Poverty,16.22
+Comoros,reason,Religious persecution,0.09
+Comoros,reason,Schools for children,0.34
+Comoros,reason,Study,4.7
+Comoros,reason,Travel / adventure,1.01
+Congo-Brazzaville,reason,Accompany family,0.27
+Congo-Brazzaville,reason,Business prospects,8.32
+Congo-Brazzaville,reason,Conflict / war,0.7
+Congo-Brazzaville,reason,Crime / insecurity,0.56
+Congo-Brazzaville,reason,Democracy / freedom,1.69
+Congo-Brazzaville,reason,Economic hardship,20.08
+Congo-Brazzaville,reason,Find work,42.05
+Congo-Brazzaville,reason,Join family abroad,0.59
+Congo-Brazzaville,reason,Lower taxes,0.65
+Congo-Brazzaville,reason,Medical care,1.05
+Congo-Brazzaville,reason,Natural disasters,0.45
+Congo-Brazzaville,reason,Political persecution,0.05
+Congo-Brazzaville,reason,Poor services,0.73
+Congo-Brazzaville,reason,Poverty,11.25
+Congo-Brazzaville,reason,Schools for children,2.69
+Congo-Brazzaville,reason,Study,5.66
+Congo-Brazzaville,reason,Travel / adventure,3.19
+Côte d'Ivoire,reason,Accompany family,0.28
+Côte d'Ivoire,reason,Business prospects,5.85
+Côte d'Ivoire,reason,Conflict / war,3.81
+Côte d'Ivoire,reason,Crime / insecurity,0.88
+Côte d'Ivoire,reason,Democracy / freedom,1.94
+Côte d'Ivoire,reason,Disease outbreaks,0.24
+Côte d'Ivoire,reason,Economic hardship,16.6
+Côte d'Ivoire,reason,Find work,49.34
+Côte d'Ivoire,reason,Join family abroad,0.73
+Côte d'Ivoire,reason,Medical care,0.1
+Côte d'Ivoire,reason,Natural disasters,0.31
+Côte d'Ivoire,reason,Political persecution,0.49
+Côte d'Ivoire,reason,Poverty,9.87
+Côte d'Ivoire,reason,Religious persecution,0.03
+Côte d'Ivoire,reason,Schools for children,0.49
+Côte d'Ivoire,reason,Study,4.55
+Côte d'Ivoire,reason,Travel / adventure,4.5
+Eswatini,reason,Business prospects,1.29
+Eswatini,reason,Conflict / war,0.81
+Eswatini,reason,Democracy / freedom,2.87
+Eswatini,reason,Economic hardship,10.2
+Eswatini,reason,Find work,68.06
+Eswatini,reason,Join family abroad,0.08
+Eswatini,reason,Lower taxes,1.34
+Eswatini,reason,Medical care,1.05
+Eswatini,reason,Natural disasters,0.94
+Eswatini,reason,Political persecution,1.27
+Eswatini,reason,Poor services,0.1
+Eswatini,reason,Poverty,6.63
+Eswatini,reason,Schools for children,1.31
+Eswatini,reason,Study,3.51
+Eswatini,reason,Travel / adventure,0.53
+Gabon,reason,Business prospects,4.97
+Gabon,reason,Conflict / war,1.92
+Gabon,reason,Crime / insecurity,1.18
+Gabon,reason,Democracy / freedom,4.93
+Gabon,reason,Economic hardship,18.52
+Gabon,reason,Find work,33.1
+Gabon,reason,Join family abroad,0.88
+Gabon,reason,Lower taxes,1.15
+Gabon,reason,Medical care,1.38
+Gabon,reason,Natural disasters,0.1
+Gabon,reason,Political persecution,0.8
+Gabon,reason,Poor services,0.83
+Gabon,reason,Poverty,7.28
+Gabon,reason,Religious persecution,0.35
+Gabon,reason,Schools for children,1.56
+Gabon,reason,Study,9.32
+Gabon,reason,Travel / adventure,11.71
+"Gambia, The",reason,Accompany family,0.45
+"Gambia, The",reason,Business prospects,2.27
+"Gambia, The",reason,Crime / insecurity,0.03
+"Gambia, The",reason,Democracy / freedom,0.2
+"Gambia, The",reason,Disease outbreaks,0.09
+"Gambia, The",reason,Economic hardship,27.01
+"Gambia, The",reason,Find work,41.11
+"Gambia, The",reason,Join family abroad,1.41
+"Gambia, The",reason,Lower taxes,0.18
+"Gambia, The",reason,Medical care,0.26
+"Gambia, The",reason,Natural disasters,0.22
+"Gambia, The",reason,Poor services,1.6
+"Gambia, The",reason,Poverty,17.16
+"Gambia, The",reason,Religious persecution,1.25
+"Gambia, The",reason,Schools for children,0.46
+"Gambia, The",reason,Study,4.3
+"Gambia, The",reason,Travel / adventure,2.01
+Ghana,reason,Accompany family,0.13
+Ghana,reason,Business prospects,3.3
+Ghana,reason,Conflict / war,0.05
+Ghana,reason,Crime / insecurity,0.07
+Ghana,reason,Democracy / freedom,0.27
+Ghana,reason,Disease outbreaks,0.3
+Ghana,reason,Economic hardship,29.44
+Ghana,reason,Find work,55.37
+Ghana,reason,Join family abroad,0.37
+Ghana,reason,Lower taxes,0.19
+Ghana,reason,Medical care,0.33
+Ghana,reason,Political persecution,0.08
+Ghana,reason,Poor services,0.39
+Ghana,reason,Poverty,3.55
+Ghana,reason,Schools for children,0.32
+Ghana,reason,Study,2.36
+Ghana,reason,Travel / adventure,3.46
+Guinea,reason,Accompany family,0.22
+Guinea,reason,Business prospects,3.88
+Guinea,reason,Conflict / war,0.25
+Guinea,reason,Democracy / freedom,1.84
+Guinea,reason,Economic hardship,21.04
+Guinea,reason,Find work,23.91
+Guinea,reason,Join family abroad,0.28
+Guinea,reason,Lower taxes,0.04
+Guinea,reason,Medical care,0.59
+Guinea,reason,Other,0.27
+Guinea,reason,Political persecution,0.05
+Guinea,reason,Poor services,1.41
+Guinea,reason,Poverty,40.95
+Guinea,reason,Religious persecution,0.23
+Guinea,reason,Schools for children,1.09
+Guinea,reason,Study,3.34
+Guinea,reason,Travel / adventure,0.61
+Guinea-Bissau,reason,Accompany family,0.36
+Guinea-Bissau,reason,Business prospects,0.86
+Guinea-Bissau,reason,Conflict / war,0.02
+Guinea-Bissau,reason,Crime / insecurity,0.51
+Guinea-Bissau,reason,Democracy / freedom,3.51
+Guinea-Bissau,reason,Economic hardship,26.62
+Guinea-Bissau,reason,Find work,41.09
+Guinea-Bissau,reason,Join family abroad,1.12
+Guinea-Bissau,reason,Lower taxes,0.59
+Guinea-Bissau,reason,Medical care,3.44
+Guinea-Bissau,reason,Poor services,0.37
+Guinea-Bissau,reason,Poverty,6.33
+Guinea-Bissau,reason,Schools for children,0.52
+Guinea-Bissau,reason,Study,14.05
+Guinea-Bissau,reason,Travel / adventure,0.63
+Kenya,reason,Accompany family,0.14
+Kenya,reason,Business prospects,3.47
+Kenya,reason,Conflict / war,0.27
+Kenya,reason,Democracy / freedom,1.29
+Kenya,reason,Disease outbreaks,0.13
+Kenya,reason,Economic hardship,24.49
+Kenya,reason,Find work,58.77
+Kenya,reason,Join family abroad,0.05
+Kenya,reason,Lower taxes,0.47
+Kenya,reason,Natural disasters,0.4
+Kenya,reason,Political persecution,0.22
+Kenya,reason,Poor services,0.67
+Kenya,reason,Poverty,2.91
+Kenya,reason,Religious persecution,0.08
+Kenya,reason,Schools for children,0.48
+Kenya,reason,Study,3.0
+Kenya,reason,Travel / adventure,3.14
+Lesotho,reason,Accompany family,0.92
+Lesotho,reason,Business prospects,2.39
+Lesotho,reason,Conflict / war,0.51
+Lesotho,reason,Crime / insecurity,0.49
+Lesotho,reason,Democracy / freedom,3.02
+Lesotho,reason,Economic hardship,8.36
+Lesotho,reason,Find work,72.17
+Lesotho,reason,Join family abroad,0.94
+Lesotho,reason,Medical care,0.37
+Lesotho,reason,Natural disasters,0.4
+Lesotho,reason,Political persecution,0.21
+Lesotho,reason,Poor services,1.06
+Lesotho,reason,Poverty,4.09
+Lesotho,reason,Schools for children,2.17
+Lesotho,reason,Study,1.37
+Lesotho,reason,Travel / adventure,1.53
+Liberia,reason,Accompany family,4.17
+Liberia,reason,Business prospects,2.76
+Liberia,reason,Conflict / war,0.07
+Liberia,reason,Crime / insecurity,0.55
+Liberia,reason,Democracy / freedom,5.47
+Liberia,reason,Disease outbreaks,0.08
+Liberia,reason,Economic hardship,20.2
+Liberia,reason,Find work,40.35
+Liberia,reason,Join family abroad,0.74
+Liberia,reason,Lower taxes,0.53
+Liberia,reason,Medical care,1.5
+Liberia,reason,Natural disasters,0.14
+Liberia,reason,Political persecution,0.04
+Liberia,reason,Poor services,1.6
+Liberia,reason,Poverty,3.68
+Liberia,reason,Religious persecution,0.04
+Liberia,reason,Schools for children,4.38
+Liberia,reason,Study,11.71
+Liberia,reason,Travel / adventure,1.98
+Madagascar,reason,Accompany family,0.23
+Madagascar,reason,Crime / insecurity,2.07
+Madagascar,reason,Democracy / freedom,1.08
+Madagascar,reason,Economic hardship,6.07
+Madagascar,reason,Find work,61.48
+Madagascar,reason,Natural disasters,0.96
+Madagascar,reason,Poverty,19.99
+Madagascar,reason,Schools for children,1.92
+Madagascar,reason,Study,1.8
+Madagascar,reason,Travel / adventure,4.4
+Malawi,reason,Business prospects,3.48
+Malawi,reason,Conflict / war,0.71
+Malawi,reason,Crime / insecurity,0.1
+Malawi,reason,Democracy / freedom,0.71
+Malawi,reason,Economic hardship,27.66
+Malawi,reason,Find work,52.47
+Malawi,reason,Join family abroad,0.82
+Malawi,reason,Lower taxes,0.25
+Malawi,reason,Natural disasters,0.93
+Malawi,reason,Other,0.1
+Malawi,reason,Poor services,0.13
+Malawi,reason,Poverty,8.58
+Malawi,reason,Study,1.25
+Malawi,reason,Travel / adventure,2.83
+Mali,reason,Accompany family,0.87
+Mali,reason,Business prospects,2.4
+Mali,reason,Conflict / war,0.22
+Mali,reason,Crime / insecurity,1.32
+Mali,reason,Economic hardship,36.88
+Mali,reason,Find work,41.55
+Mali,reason,Join family abroad,1.42
+Mali,reason,Lower taxes,1.79
+Mali,reason,Poverty,9.8
+Mali,reason,Religious persecution,0.23
+Mali,reason,Schools for children,0.29
+Mali,reason,Study,0.53
+Mali,reason,Travel / adventure,2.69
+Mauritania,reason,Accompany family,0.94
+Mauritania,reason,Business prospects,6.73
+Mauritania,reason,Crime / insecurity,0.22
+Mauritania,reason,Democracy / freedom,1.67
+Mauritania,reason,Economic hardship,13.13
+Mauritania,reason,Find work,54.75
+Mauritania,reason,Join family abroad,0.78
+Mauritania,reason,Lower taxes,0.03
+Mauritania,reason,Medical care,0.71
+Mauritania,reason,Natural disasters,0.28
+Mauritania,reason,Political persecution,0.17
+Mauritania,reason,Poor services,0.63
+Mauritania,reason,Poverty,10.97
+Mauritania,reason,Religious persecution,2.2
+Mauritania,reason,Schools for children,0.5
+Mauritania,reason,Study,2.54
+Mauritania,reason,Travel / adventure,3.77
+Mauritius,reason,Accompany family,1.11
+Mauritius,reason,Business prospects,8.75
+Mauritius,reason,Crime / insecurity,0.32
+Mauritius,reason,Democracy / freedom,4.34
+Mauritius,reason,Disease outbreaks,0.05
+Mauritius,reason,Economic hardship,9.47
+Mauritius,reason,Find work,47.96
+Mauritius,reason,Join family abroad,3.81
+Mauritius,reason,Lower taxes,0.7
+Mauritius,reason,Medical care,0.25
+Mauritius,reason,Natural disasters,0.64
+Mauritius,reason,Other,0.63
+Mauritius,reason,Poor services,0.2
+Mauritius,reason,Poverty,9.18
+Mauritius,reason,Religious persecution,0.43
+Mauritius,reason,Schools for children,3.22
+Mauritius,reason,Study,3.99
+Mauritius,reason,Travel / adventure,4.94
+Morocco,reason,Accompany family,0.55
+Morocco,reason,Business prospects,11.98
+Morocco,reason,Democracy / freedom,1.94
+Morocco,reason,Economic hardship,5.44
+Morocco,reason,Find work,50.26
+Morocco,reason,Join family abroad,1.96
+Morocco,reason,Lower taxes,1.37
+Morocco,reason,Medical care,2.94
+Morocco,reason,Other,0.12
+Morocco,reason,Poor services,1.25
+Morocco,reason,Poverty,7.12
+Morocco,reason,Religious persecution,0.4
+Morocco,reason,Schools for children,2.04
+Morocco,reason,Study,7.98
+Morocco,reason,Travel / adventure,4.66
+Mozambique,reason,Business prospects,5.26
+Mozambique,reason,Conflict / war,5.93
+Mozambique,reason,Crime / insecurity,0.92
+Mozambique,reason,Democracy / freedom,3.63
+Mozambique,reason,Economic hardship,15.81
+Mozambique,reason,Find work,43.81
+Mozambique,reason,Join family abroad,0.63
+Mozambique,reason,Lower taxes,0.45
+Mozambique,reason,Poor services,0.67
+Mozambique,reason,Poverty,15.28
+Mozambique,reason,Schools for children,0.89
+Mozambique,reason,Study,2.54
+Mozambique,reason,Travel / adventure,4.18
+Namibia,reason,Accompany family,0.83
+Namibia,reason,Business prospects,6.09
+Namibia,reason,Crime / insecurity,0.71
+Namibia,reason,Democracy / freedom,1.25
+Namibia,reason,Economic hardship,12.87
+Namibia,reason,Find work,55.52
+Namibia,reason,Join family abroad,1.11
+Namibia,reason,Lower taxes,0.71
+Namibia,reason,Medical care,0.27
+Namibia,reason,Natural disasters,0.12
+Namibia,reason,Other,0.07
+Namibia,reason,Poor services,1.41
+Namibia,reason,Poverty,6.94
+Namibia,reason,Religious persecution,0.44
+Namibia,reason,Schools for children,2.22
+Namibia,reason,Study,6.81
+Namibia,reason,Travel / adventure,2.64
+Nigeria,reason,Accompany family,0.23
+Nigeria,reason,Business prospects,3.34
+Nigeria,reason,Conflict / war,0.25
+Nigeria,reason,Crime / insecurity,1.52
+Nigeria,reason,Democracy / freedom,1.13
+Nigeria,reason,Economic hardship,27.72
+Nigeria,reason,Find work,42.24
+Nigeria,reason,Join family abroad,0.44
+Nigeria,reason,Lower taxes,2.63
+Nigeria,reason,Medical care,0.53
+Nigeria,reason,Political persecution,0.53
+Nigeria,reason,Poor services,1.07
+Nigeria,reason,Poverty,11.73
+Nigeria,reason,Religious persecution,0.27
+Nigeria,reason,Schools for children,0.73
+Nigeria,reason,Study,3.84
+Nigeria,reason,Travel / adventure,1.79
+Senegal,reason,Accompany family,0.08
+Senegal,reason,Business prospects,6.63
+Senegal,reason,Democracy / freedom,0.45
+Senegal,reason,Economic hardship,9.57
+Senegal,reason,Find work,71.31
+Senegal,reason,Join family abroad,0.51
+Senegal,reason,Lower taxes,0.03
+Senegal,reason,Medical care,0.58
+Senegal,reason,Political persecution,0.16
+Senegal,reason,Poverty,3.35
+Senegal,reason,Religious persecution,0.09
+Senegal,reason,Schools for children,0.42
+Senegal,reason,Study,3.6
+Senegal,reason,Travel / adventure,3.22
+Seychelles,reason,Accompany family,1.97
+Seychelles,reason,Business prospects,9.74
+Seychelles,reason,Crime / insecurity,1.46
+Seychelles,reason,Democracy / freedom,4.97
+Seychelles,reason,Economic hardship,11.01
+Seychelles,reason,Find work,50.21
+Seychelles,reason,Join family abroad,7.18
+Seychelles,reason,Lower taxes,2.24
+Seychelles,reason,Medical care,0.59
+Seychelles,reason,Political persecution,1.73
+Seychelles,reason,Poverty,0.28
+Seychelles,reason,Schools for children,3.59
+Seychelles,reason,Study,1.81
+Seychelles,reason,Travel / adventure,3.22
+Sierra Leone,reason,Accompany family,0.45
+Sierra Leone,reason,Business prospects,3.59
+Sierra Leone,reason,Democracy / freedom,0.38
+Sierra Leone,reason,Economic hardship,30.8
+Sierra Leone,reason,Find work,55.19
+Sierra Leone,reason,Join family abroad,0.54
+Sierra Leone,reason,Medical care,0.53
+Sierra Leone,reason,Poor services,0.13
+Sierra Leone,reason,Poverty,2.91
+Sierra Leone,reason,Religious persecution,0.22
+Sierra Leone,reason,Schools for children,0.55
+Sierra Leone,reason,Study,3.41
+Sierra Leone,reason,Travel / adventure,1.31
+South Africa,reason,Accompany family,0.61
+South Africa,reason,Business prospects,3.48
+South Africa,reason,Crime / insecurity,2.96
+South Africa,reason,Democracy / freedom,6.5
+South Africa,reason,Economic hardship,10.21
+South Africa,reason,Find work,55.25
+South Africa,reason,Join family abroad,1.33
+South Africa,reason,Lower taxes,1.25
+South Africa,reason,Medical care,0.22
+South Africa,reason,Political persecution,0.63
+South Africa,reason,Poor services,1.46
+South Africa,reason,Poverty,7.27
+South Africa,reason,Religious persecution,0.05
+South Africa,reason,Schools for children,1.1
+South Africa,reason,Study,1.74
+South Africa,reason,Travel / adventure,5.93
+São Tomé and Príncipe,reason,Accompany family,0.6
+São Tomé and Príncipe,reason,Business prospects,1.05
+São Tomé and Príncipe,reason,Conflict / war,0.17
+São Tomé and Príncipe,reason,Democracy / freedom,0.51
+São Tomé and Príncipe,reason,Disease outbreaks,0.68
+São Tomé and Príncipe,reason,Economic hardship,17.12
+São Tomé and Príncipe,reason,Find work,68.0
+São Tomé and Príncipe,reason,Join family abroad,0.8
+São Tomé and Príncipe,reason,Lower taxes,0.73
+São Tomé and Príncipe,reason,Medical care,1.05
+São Tomé and Príncipe,reason,Natural disasters,0.1
+São Tomé and Príncipe,reason,Poor services,0.1
+São Tomé and Príncipe,reason,Poverty,3.15
+São Tomé and Príncipe,reason,Schools for children,0.51
+São Tomé and Príncipe,reason,Study,2.18
+São Tomé and Príncipe,reason,Travel / adventure,3.25
+Tanzania,reason,Accompany family,0.57
+Tanzania,reason,Business prospects,6.76
+Tanzania,reason,Conflict / war,0.29
+Tanzania,reason,Crime / insecurity,0.46
+Tanzania,reason,Democracy / freedom,1.19
+Tanzania,reason,Disease outbreaks,0.59
+Tanzania,reason,Economic hardship,24.69
+Tanzania,reason,Find work,42.48
+Tanzania,reason,Join family abroad,0.2
+Tanzania,reason,Lower taxes,0.36
+Tanzania,reason,Natural disasters,0.34
+Tanzania,reason,Political persecution,0.44
+Tanzania,reason,Poor services,3.49
+Tanzania,reason,Poverty,4.56
+Tanzania,reason,Schools for children,0.62
+Tanzania,reason,Study,1.9
+Tanzania,reason,Travel / adventure,11.07
+Togo,reason,Accompany family,0.2
+Togo,reason,Business prospects,6.81
+Togo,reason,Conflict / war,0.63
+Togo,reason,Crime / insecurity,0.5
+Togo,reason,Democracy / freedom,0.49
+Togo,reason,Disease outbreaks,0.08
+Togo,reason,Economic hardship,25.82
+Togo,reason,Find work,42.68
+Togo,reason,Join family abroad,0.44
+Togo,reason,Lower taxes,0.76
+Togo,reason,Natural disasters,0.1
+Togo,reason,Political persecution,0.17
+Togo,reason,Poor services,0.2
+Togo,reason,Poverty,17.93
+Togo,reason,Schools for children,0.24
+Togo,reason,Study,1.64
+Togo,reason,Travel / adventure,1.31
+Tunisia,reason,Accompany family,0.86
+Tunisia,reason,Business prospects,12.75
+Tunisia,reason,Crime / insecurity,0.16
+Tunisia,reason,Democracy / freedom,1.99
+Tunisia,reason,Disease outbreaks,0.4
+Tunisia,reason,Economic hardship,13.52
+Tunisia,reason,Find work,53.99
+Tunisia,reason,Join family abroad,0.89
+Tunisia,reason,Lower taxes,0.29
+Tunisia,reason,Medical care,0.94
+Tunisia,reason,Natural disasters,0.19
+Tunisia,reason,Other,1.84
+Tunisia,reason,Political persecution,0.4
+Tunisia,reason,Poverty,5.94
+Tunisia,reason,Religious persecution,0.16
+Tunisia,reason,Schools for children,1.17
+Tunisia,reason,Study,2.15
+Tunisia,reason,Travel / adventure,2.35
+Uganda,reason,Accompany family,0.31
+Uganda,reason,Business prospects,4.35
+Uganda,reason,Conflict / war,0.18
+Uganda,reason,Crime / insecurity,0.33
+Uganda,reason,Democracy / freedom,1.78
+Uganda,reason,Disease outbreaks,0.33
+Uganda,reason,Economic hardship,18.57
+Uganda,reason,Find work,56.45
+Uganda,reason,Join family abroad,0.55
+Uganda,reason,Lower taxes,0.07
+Uganda,reason,Medical care,1.03
+Uganda,reason,Natural disasters,0.21
+Uganda,reason,Political persecution,0.26
+Uganda,reason,Poor services,0.39
+Uganda,reason,Poverty,6.19
+Uganda,reason,Religious persecution,0.38
+Uganda,reason,Schools for children,0.42
+Uganda,reason,Study,2.23
+Uganda,reason,Travel / adventure,5.97
+Zambia,reason,Accompany family,0.22
+Zambia,reason,Business prospects,5.83
+Zambia,reason,Democracy / freedom,0.79
+Zambia,reason,Economic hardship,19.16
+Zambia,reason,Find work,50.22
+Zambia,reason,Join family abroad,0.91
+Zambia,reason,Medical care,0.11
+Zambia,reason,Natural disasters,1.15
+Zambia,reason,Poverty,5.56
+Zambia,reason,Study,3.29
+Zambia,reason,Travel / adventure,12.75
+Zimbabwe,reason,Accompany family,0.25
+Zimbabwe,reason,Business prospects,1.59
+Zimbabwe,reason,Crime / insecurity,0.22
+Zimbabwe,reason,Democracy / freedom,0.52
+Zimbabwe,reason,Economic hardship,22.76
+Zimbabwe,reason,Find work,58.03
+Zimbabwe,reason,Join family abroad,1.48
+Zimbabwe,reason,Medical care,0.67
+Zimbabwe,reason,Natural disasters,0.16
+Zimbabwe,reason,Political persecution,0.2
+Zimbabwe,reason,Poverty,9.79
+Zimbabwe,reason,Schools for children,0.34
+Zimbabwe,reason,Study,1.68
+Zimbabwe,reason,Travel / adventure,2.32

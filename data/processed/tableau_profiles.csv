@@ -1,0 +1,684 @@
+country,dimension,group,pct_considered,respondents
+Angola,age_group,18-24,66.88,416
+Angola,age_group,25-34,66.57,367
+Angola,age_group,35-44,51.04,191
+Angola,age_group,45-54,35.29,116
+Angola,age_group,55-64,38.38,54
+Angola,age_group,65+,28.68,32
+Benin,age_group,18-24,54.11,246
+Benin,age_group,25-34,54.73,368
+Benin,age_group,35-44,44.65,277
+Benin,age_group,45-54,27.98,182
+Benin,age_group,55-64,40.6,86
+Benin,age_group,65+,18.72,41
+Botswana,age_group,18-24,53.68,219
+Botswana,age_group,25-34,49.11,272
+Botswana,age_group,35-44,39.55,254
+Botswana,age_group,45-54,22.89,190
+Botswana,age_group,55-64,15.27,144
+Botswana,age_group,65+,11.61,120
+Cabo Verde,age_group,18-24,79.29,168
+Cabo Verde,age_group,25-34,76.99,235
+Cabo Verde,age_group,35-44,73.26,296
+Cabo Verde,age_group,45-54,55.43,154
+Cabo Verde,age_group,55-64,40.17,166
+Cabo Verde,age_group,65+,37.21,169
+Cameroon,age_group,18-24,67.81,306
+Cameroon,age_group,25-34,56.89,464
+Cameroon,age_group,35-44,54.49,236
+Cameroon,age_group,45-54,34.72,123
+Cameroon,age_group,55-64,36.38,45
+Cameroon,age_group,65+,11.35,23
+Chad,age_group,18-24,41.56,262
+Chad,age_group,25-34,46.09,375
+Chad,age_group,35-44,35.67,238
+Chad,age_group,45-54,25.49,157
+Chad,age_group,55-64,29.45,61
+Chad,age_group,65+,20.35,28
+Comoros,age_group,18-24,76.04,296
+Comoros,age_group,25-34,67.39,359
+Comoros,age_group,35-44,55.2,240
+Comoros,age_group,45-54,46.48,153
+Comoros,age_group,55-64,31.08,86
+Comoros,age_group,65+,27.77,52
+Congo-Brazzaville,age_group,18-24,66.53,241
+Congo-Brazzaville,age_group,25-34,60.27,355
+Congo-Brazzaville,age_group,35-44,54.19,260
+Congo-Brazzaville,age_group,45-54,49.82,176
+Congo-Brazzaville,age_group,55-64,41.6,92
+Congo-Brazzaville,age_group,65+,31.03,75
+Côte d'Ivoire,age_group,18-24,47.95,247
+Côte d'Ivoire,age_group,25-34,40.59,328
+Côte d'Ivoire,age_group,35-44,37.92,288
+Côte d'Ivoire,age_group,45-54,28.04,207
+Côte d'Ivoire,age_group,55-64,31.41,83
+Côte d'Ivoire,age_group,65+,21.37,47
+Eswatini,age_group,18-24,57.58,200
+Eswatini,age_group,25-34,45.78,297
+Eswatini,age_group,35-44,34.73,337
+Eswatini,age_group,45-54,25.73,161
+Eswatini,age_group,55-64,15.79,105
+Eswatini,age_group,65+,24.54,97
+Gabon,age_group,18-24,65.8,203
+Gabon,age_group,25-34,53.8,405
+Gabon,age_group,35-44,42.07,258
+Gabon,age_group,45-54,31.29,176
+Gabon,age_group,55-64,18.54,102
+Gabon,age_group,65+,14.69,55
+"Gambia, The",age_group,18-24,77.43,269
+"Gambia, The",age_group,25-34,72.18,358
+"Gambia, The",age_group,35-44,70.32,266
+"Gambia, The",age_group,45-54,66.01,163
+"Gambia, The",age_group,55-64,45.01,90
+"Gambia, The",age_group,65+,26.34,52
+Ghana,age_group,18-24,73.29,435
+Ghana,age_group,25-34,71.7,682
+Ghana,age_group,35-44,62.64,553
+Ghana,age_group,45-54,51.17,366
+Ghana,age_group,55-64,35.13,181
+Ghana,age_group,65+,26.28,176
+Guinea,age_group,18-24,66.07,151
+Guinea,age_group,25-34,52.01,252
+Guinea,age_group,35-44,46.33,252
+Guinea,age_group,45-54,33.97,213
+Guinea,age_group,55-64,37.53,173
+Guinea,age_group,65+,21.79,159
+Guinea-Bissau,age_group,18-24,86.18,241
+Guinea-Bissau,age_group,25-34,82.08,324
+Guinea-Bissau,age_group,35-44,77.46,258
+Guinea-Bissau,age_group,45-54,71.03,104
+Guinea-Bissau,age_group,55-64,73.76,48
+Guinea-Bissau,age_group,65+,53.96,38
+Kenya,age_group,18-24,46.34,611
+Kenya,age_group,25-34,39.95,720
+Kenya,age_group,35-44,32.74,457
+Kenya,age_group,45-54,22.09,292
+Kenya,age_group,55-64,15.87,173
+Kenya,age_group,65+,7.93,146
+Lesotho,age_group,18-24,60.02,173
+Lesotho,age_group,25-34,56.33,231
+Lesotho,age_group,35-44,50.74,228
+Lesotho,age_group,45-54,50.0,203
+Lesotho,age_group,55-64,30.21,162
+Lesotho,age_group,65+,25.6,202
+Liberia,age_group,18-24,81.79,217
+Liberia,age_group,25-34,85.41,426
+Liberia,age_group,35-44,75.6,311
+Liberia,age_group,45-54,71.13,152
+Liberia,age_group,55-64,49.03,60
+Liberia,age_group,65+,47.29,31
+Madagascar,age_group,18-24,19.04,197
+Madagascar,age_group,25-34,15.93,310
+Madagascar,age_group,35-44,18.33,245
+Madagascar,age_group,45-54,9.36,206
+Madagascar,age_group,55-64,9.57,150
+Madagascar,age_group,65+,3.38,91
+Malawi,age_group,18-24,52.9,353
+Malawi,age_group,25-34,50.26,308
+Malawi,age_group,35-44,43.74,220
+Malawi,age_group,45-54,37.25,152
+Malawi,age_group,55-64,29.47,95
+Malawi,age_group,65+,17.85,71
+Mali,age_group,18-24,35.72,189
+Mali,age_group,25-34,30.66,303
+Mali,age_group,35-44,32.61,286
+Mali,age_group,45-54,18.32,192
+Mali,age_group,55-64,13.15,134
+Mali,age_group,65+,7.39,94
+Mauritania,age_group,18-24,42.56,210
+Mauritania,age_group,25-34,31.25,332
+Mauritania,age_group,35-44,25.65,296
+Mauritania,age_group,45-54,24.5,190
+Mauritania,age_group,55-64,18.07,112
+Mauritania,age_group,65+,15.99,57
+Mauritius,age_group,18-24,77.59,112
+Mauritius,age_group,25-34,73.59,229
+Mauritius,age_group,35-44,60.9,285
+Mauritius,age_group,45-54,53.52,220
+Mauritius,age_group,55-64,31.31,188
+Mauritius,age_group,65+,10.18,151
+Morocco,age_group,18-24,70.44,243
+Morocco,age_group,25-34,57.1,270
+Morocco,age_group,35-44,37.08,235
+Morocco,age_group,45-54,34.76,215
+Morocco,age_group,55-64,21.66,149
+Morocco,age_group,65+,13.38,86
+Mozambique,age_group,18-24,53.17,316
+Mozambique,age_group,25-34,42.98,348
+Mozambique,age_group,35-44,42.12,202
+Mozambique,age_group,45-54,40.44,104
+Mozambique,age_group,55-64,31.68,53
+Mozambique,age_group,65+,7.48,27
+Namibia,age_group,18-24,49.06,226
+Namibia,age_group,25-34,44.29,364
+Namibia,age_group,35-44,30.43,264
+Namibia,age_group,45-54,21.46,154
+Namibia,age_group,55-64,19.52,97
+Namibia,age_group,65+,7.97,84
+Nigeria,age_group,18-24,62.51,311
+Nigeria,age_group,25-34,60.63,529
+Nigeria,age_group,35-44,58.93,414
+Nigeria,age_group,45-54,48.61,207
+Nigeria,age_group,55-64,31.7,85
+Nigeria,age_group,65+,33.04,49
+Senegal,age_group,18-24,65.55,231
+Senegal,age_group,25-34,57.3,289
+Senegal,age_group,35-44,48.74,251
+Senegal,age_group,45-54,38.99,197
+Senegal,age_group,55-64,28.57,129
+Senegal,age_group,65+,24.58,98
+Seychelles,age_group,18-24,26.19,81
+Seychelles,age_group,25-34,23.42,147
+Seychelles,age_group,35-44,21.87,209
+Seychelles,age_group,45-54,13.47,235
+Seychelles,age_group,55-64,13.53,258
+Seychelles,age_group,65+,6.49,259
+Sierra Leone,age_group,18-24,61.67,228
+Sierra Leone,age_group,25-34,67.02,363
+Sierra Leone,age_group,35-44,61.76,285
+Sierra Leone,age_group,45-54,42.07,190
+Sierra Leone,age_group,55-64,34.11,82
+Sierra Leone,age_group,65+,36.23,52
+South Africa,age_group,18-24,30.23,219
+South Africa,age_group,25-34,30.22,378
+South Africa,age_group,35-44,36.64,426
+South Africa,age_group,45-54,16.13,255
+South Africa,age_group,55-64,10.87,187
+South Africa,age_group,65+,14.1,135
+São Tomé and Príncipe,age_group,18-24,76.91,253
+São Tomé and Príncipe,age_group,25-34,74.89,268
+São Tomé and Príncipe,age_group,35-44,69.45,284
+São Tomé and Príncipe,age_group,45-54,63.65,188
+São Tomé and Príncipe,age_group,55-64,50.95,118
+São Tomé and Príncipe,age_group,65+,51.92,80
+Tanzania,age_group,18-24,15.35,414
+Tanzania,age_group,25-34,9.25,612
+Tanzania,age_group,35-44,8.93,520
+Tanzania,age_group,45-54,8.6,392
+Tanzania,age_group,55-64,4.03,276
+Tanzania,age_group,65+,5.37,185
+Togo,age_group,18-24,60.57,290
+Togo,age_group,25-34,57.56,362
+Togo,age_group,35-44,53.36,278
+Togo,age_group,45-54,32.95,134
+Togo,age_group,55-64,34.19,86
+Togo,age_group,65+,24.05,48
+Tunisia,age_group,18-24,69.96,140
+Tunisia,age_group,25-34,63.01,232
+Tunisia,age_group,35-44,36.35,231
+Tunisia,age_group,45-54,26.09,207
+Tunisia,age_group,55-64,15.01,195
+Tunisia,age_group,65+,8.1,194
+Uganda,age_group,18-24,52.77,642
+Uganda,age_group,25-34,50.05,643
+Uganda,age_group,35-44,42.35,464
+Uganda,age_group,45-54,26.78,314
+Uganda,age_group,55-64,26.3,196
+Uganda,age_group,65+,16.67,134
+Zambia,age_group,18-24,34.06,306
+Zambia,age_group,25-34,33.9,334
+Zambia,age_group,35-44,24.51,217
+Zambia,age_group,45-54,19.9,174
+Zambia,age_group,55-64,14.93,82
+Zambia,age_group,65+,8.69,83
+Zimbabwe,age_group,18-24,70.81,198
+Zimbabwe,age_group,25-34,66.64,356
+Zimbabwe,age_group,35-44,64.92,280
+Zimbabwe,age_group,45-54,47.72,164
+Zimbabwe,age_group,55-64,32.81,100
+Zimbabwe,age_group,65+,24.86,102
+Angola,education_level,No formal,29.41,182
+Angola,education_level,Primary,43.66,301
+Angola,education_level,Secondary,74.88,496
+Angola,education_level,Post-secondary,72.06,149
+Benin,education_level,No formal,39.16,355
+Benin,education_level,Primary,36.51,303
+Benin,education_level,Secondary,52.87,429
+Benin,education_level,Post-secondary,63.97,113
+Botswana,education_level,No formal,4.26,88
+Botswana,education_level,Primary,12.59,181
+Botswana,education_level,Secondary,39.79,668
+Botswana,education_level,Post-secondary,55.19,258
+Cabo Verde,education_level,No formal,46.37,111
+Cabo Verde,education_level,Primary,53.79,453
+Cabo Verde,education_level,Secondary,76.06,505
+Cabo Verde,education_level,Post-secondary,65.05,122
+Cameroon,education_level,No formal,33.77,87
+Cameroon,education_level,Primary,40.49,186
+Cameroon,education_level,Secondary,56.11,637
+Cameroon,education_level,Post-secondary,69.62,284
+Chad,education_level,No formal,25.09,370
+Chad,education_level,Primary,37.59,206
+Chad,education_level,Secondary,40.48,325
+Chad,education_level,Post-secondary,56.74,220
+Comoros,education_level,No formal,42.06,287
+Comoros,education_level,Primary,63.98,160
+Comoros,education_level,Secondary,64.52,358
+Comoros,education_level,Post-secondary,68.25,376
+Congo-Brazzaville,education_level,No formal,45.33,32
+Congo-Brazzaville,education_level,Primary,48.18,175
+Congo-Brazzaville,education_level,Secondary,56.13,727
+Congo-Brazzaville,education_level,Post-secondary,60.9,251
+Côte d'Ivoire,education_level,No formal,20.75,216
+Côte d'Ivoire,education_level,Primary,37.6,354
+Côte d'Ivoire,education_level,Secondary,41.84,424
+Côte d'Ivoire,education_level,Post-secondary,48.43,205
+Eswatini,education_level,No formal,21.81,57
+Eswatini,education_level,Primary,24.1,196
+Eswatini,education_level,Secondary,38.58,690
+Eswatini,education_level,Post-secondary,49.26,253
+Gabon,education_level,No formal,39.17,24
+Gabon,education_level,Primary,28.4,116
+Gabon,education_level,Secondary,48.14,650
+Gabon,education_level,Post-secondary,48.15,404
+"Gambia, The",education_level,No formal,59.68,502
+"Gambia, The",education_level,Primary,74.95,167
+"Gambia, The",education_level,Secondary,71.21,374
+"Gambia, The",education_level,Post-secondary,81.18,155
+Ghana,education_level,No formal,35.48,338
+Ghana,education_level,Primary,55.93,491
+Ghana,education_level,Secondary,63.07,1091
+Ghana,education_level,Post-secondary,78.43,470
+Guinea,education_level,No formal,33.55,583
+Guinea,education_level,Primary,55.29,201
+Guinea,education_level,Secondary,56.98,274
+Guinea,education_level,Post-secondary,42.54,140
+Guinea-Bissau,education_level,No formal,65.36,230
+Guinea-Bissau,education_level,Primary,79.65,398
+Guinea-Bissau,education_level,Secondary,89.59,241
+Guinea-Bissau,education_level,Post-secondary,86.24,118
+Kenya,education_level,No formal,8.01,109
+Kenya,education_level,Primary,16.75,639
+Kenya,education_level,Secondary,35.64,977
+Kenya,education_level,Post-secondary,54.01,666
+Lesotho,education_level,No formal,28.83,87
+Lesotho,education_level,Primary,35.77,529
+Lesotho,education_level,Secondary,55.63,436
+Lesotho,education_level,Post-secondary,62.64,147
+Liberia,education_level,No formal,62.56,203
+Liberia,education_level,Primary,74.17,209
+Liberia,education_level,Secondary,81.77,559
+Liberia,education_level,Post-secondary,83.29,224
+Madagascar,education_level,No formal,9.31,93
+Madagascar,education_level,Primary,7.71,569
+Madagascar,education_level,Secondary,19.6,477
+Madagascar,education_level,Post-secondary,33.17,61
+Malawi,education_level,No formal,16.77,104
+Malawi,education_level,Primary,41.47,692
+Malawi,education_level,Secondary,57.44,348
+Malawi,education_level,Post-secondary,61.94,56
+Mali,education_level,No formal,20.05,605
+Mali,education_level,Primary,31.77,325
+Mali,education_level,Secondary,32.81,170
+Mali,education_level,Post-secondary,34.57,97
+Mauritania,education_level,No formal,25.48,448
+Mauritania,education_level,Primary,28.82,297
+Mauritania,education_level,Secondary,32.66,342
+Mauritania,education_level,Post-secondary,31.57,109
+Mauritius,education_level,No formal,9.71,14
+Mauritius,education_level,Primary,18.48,190
+Mauritius,education_level,Secondary,50.36,559
+Mauritius,education_level,Post-secondary,70.56,418
+Morocco,education_level,No formal,18.35,193
+Morocco,education_level,Primary,29.87,311
+Morocco,education_level,Secondary,54.53,262
+Morocco,education_level,Post-secondary,60.85,432
+Mozambique,education_level,No formal,38.13,128
+Mozambique,education_level,Primary,32.24,491
+Mozambique,education_level,Secondary,57.67,382
+Mozambique,education_level,Post-secondary,68.31,46
+Namibia,education_level,No formal,20.88,74
+Namibia,education_level,Primary,23.91,223
+Namibia,education_level,Secondary,38.76,640
+Namibia,education_level,Post-secondary,39.53,247
+Nigeria,education_level,No formal,48.39,269
+Nigeria,education_level,Primary,38.77,293
+Nigeria,education_level,Secondary,57.7,610
+Nigeria,education_level,Post-secondary,71.03,422
+Senegal,education_level,No formal,34.41,476
+Senegal,education_level,Primary,50.13,247
+Senegal,education_level,Secondary,60.6,308
+Senegal,education_level,Post-secondary,59.05,162
+Seychelles,education_level,No formal,6.56,24
+Seychelles,education_level,Primary,10.46,156
+Seychelles,education_level,Secondary,12.18,434
+Seychelles,education_level,Post-secondary,20.39,569
+Sierra Leone,education_level,No formal,42.35,457
+Sierra Leone,education_level,Primary,58.3,160
+Sierra Leone,education_level,Secondary,66.74,443
+Sierra Leone,education_level,Post-secondary,72.57,140
+South Africa,education_level,No formal,5.19,53
+South Africa,education_level,Primary,8.93,155
+South Africa,education_level,Secondary,25.27,872
+South Africa,education_level,Post-secondary,34.11,515
+São Tomé and Príncipe,education_level,No formal,57.32,56
+São Tomé and Príncipe,education_level,Primary,56.79,444
+São Tomé and Príncipe,education_level,Secondary,76.45,539
+São Tomé and Príncipe,education_level,Post-secondary,86.39,105
+Tanzania,education_level,No formal,2.62,241
+Tanzania,education_level,Primary,7.67,1433
+Tanzania,education_level,Secondary,14.72,568
+Tanzania,education_level,Post-secondary,18.48,157
+Togo,education_level,No formal,36.13,144
+Togo,education_level,Primary,39.19,320
+Togo,education_level,Secondary,56.5,548
+Togo,education_level,Post-secondary,70.28,179
+Tunisia,education_level,No formal,5.83,130
+Tunisia,education_level,Primary,27.28,418
+Tunisia,education_level,Secondary,42.85,409
+Tunisia,education_level,Post-secondary,56.79,241
+Uganda,education_level,No formal,17.8,239
+Uganda,education_level,Primary,36.67,1128
+Uganda,education_level,Secondary,51.8,798
+Uganda,education_level,Post-secondary,58.78,228
+Zambia,education_level,No formal,9.23,101
+Zambia,education_level,Primary,16.48,490
+Zambia,education_level,Secondary,33.06,498
+Zambia,education_level,Post-secondary,57.31,107
+Zimbabwe,education_level,No formal,35.57,24
+Zimbabwe,education_level,Primary,34.9,245
+Zimbabwe,education_level,Secondary,60.72,676
+Zimbabwe,education_level,Post-secondary,74.68,255
+Angola,gender,Man,60.36,601
+Angola,gender,Woman,56.15,578
+Benin,gender,Man,47.6,602
+Benin,gender,Woman,43.99,598
+Botswana,gender,Man,40.53,600
+Botswana,gender,Woman,31.85,599
+Cabo Verde,gender,Man,69.99,598
+Cabo Verde,gender,Woman,59.31,593
+Cameroon,gender,Man,58.73,603
+Cameroon,gender,Woman,51.41,594
+Chad,gender,Man,40.88,566
+Chad,gender,Woman,35.85,556
+Comoros,gender,Man,62.59,596
+Comoros,gender,Woman,57.73,590
+Congo-Brazzaville,gender,Man,57.55,600
+Congo-Brazzaville,gender,Woman,54.22,599
+Côte d'Ivoire,gender,Man,36.99,600
+Côte d'Ivoire,gender,Woman,38.76,600
+Eswatini,gender,Man,40.13,599
+Eswatini,gender,Woman,35.91,598
+Gabon,gender,Man,43.87,602
+Gabon,gender,Woman,48.17,597
+"Gambia, The",gender,Man,66.76,601
+"Gambia, The",gender,Woman,69.36,597
+Ghana,gender,Man,66.27,1197
+Ghana,gender,Woman,55.43,1196
+Guinea,gender,Man,44.34,600
+Guinea,gender,Woman,42.78,600
+Guinea-Bissau,gender,Man,82.28,506
+Guinea-Bissau,gender,Woman,76.07,508
+Kenya,gender,Man,38.48,1200
+Kenya,gender,Woman,28.85,1199
+Lesotho,gender,Man,51.08,599
+Lesotho,gender,Woman,41.5,600
+Liberia,gender,Man,75.82,598
+Liberia,gender,Woman,79.27,599
+Madagascar,gender,Man,15.93,600
+Madagascar,gender,Woman,12.33,600
+Malawi,gender,Man,55.66,599
+Malawi,gender,Woman,33.2,601
+Mali,gender,Man,32.2,600
+Mali,gender,Woman,19.2,598
+Mauritania,gender,Man,33.68,600
+Mauritania,gender,Woman,23.96,597
+Mauritius,gender,Man,53.93,595
+Mauritius,gender,Woman,52.67,590
+Morocco,gender,Man,51.6,599
+Morocco,gender,Woman,37.3,599
+Mozambique,gender,Man,46.7,533
+Mozambique,gender,Woman,41.62,519
+Namibia,gender,Man,34.52,590
+Namibia,gender,Woman,35.45,599
+Nigeria,gender,Man,59.85,803
+Nigeria,gender,Woman,52.74,792
+Senegal,gender,Man,52.28,597
+Senegal,gender,Woman,44.36,598
+Seychelles,gender,Man,16.4,594
+Seychelles,gender,Woman,15.12,597
+Sierra Leone,gender,Man,58.96,600
+Sierra Leone,gender,Woman,55.59,600
+South Africa,gender,Man,28.58,800
+South Africa,gender,Woman,24.48,800
+São Tomé and Príncipe,gender,Man,69.01,596
+São Tomé and Príncipe,gender,Woman,68.09,595
+Tanzania,gender,Man,12.54,1197
+Tanzania,gender,Woman,6.3,1202
+Togo,gender,Man,55.16,601
+Togo,gender,Woman,48.02,597
+Tunisia,gender,Man,42.07,598
+Tunisia,gender,Woman,29.75,601
+Uganda,gender,Man,46.19,1197
+Uganda,gender,Woman,38.29,1196
+Zambia,gender,Man,31.65,598
+Zambia,gender,Woman,21.62,599
+Zimbabwe,gender,Man,62.72,600
+Zimbabwe,gender,Woman,53.45,600
+Angola,area,Rural / peri-urban,35.6,399
+Angola,area,Urban,70.02,780
+Benin,area,Rural / peri-urban,43.22,528
+Benin,area,Urban,47.86,672
+Botswana,area,Rural / peri-urban,31.45,951
+Botswana,area,Urban,56.94,248
+Cabo Verde,area,Rural / peri-urban,60.43,320
+Cabo Verde,area,Urban,65.7,871
+Cameroon,area,Rural / peri-urban,46.96,590
+Cameroon,area,Urban,62.63,607
+Chad,area,Rural / peri-urban,34.45,810
+Chad,area,Urban,49.0,312
+Comoros,area,Rural / peri-urban,57.42,794
+Comoros,area,Urban,65.85,392
+Congo-Brazzaville,area,Rural / peri-urban,56.03,320
+Congo-Brazzaville,area,Urban,55.86,879
+Côte d'Ivoire,area,Rural / peri-urban,30.35,520
+Côte d'Ivoire,area,Urban,43.75,680
+Eswatini,area,Rural / peri-urban,33.76,903
+Eswatini,area,Urban,49.82,294
+Gabon,area,Rural / peri-urban,30.54,160
+Gabon,area,Urban,48.4,1039
+"Gambia, The",area,Rural / peri-urban,69.75,487
+"Gambia, The",area,Urban,66.82,711
+Ghana,area,Rural / peri-urban,53.33,924
+Ghana,area,Urban,65.5,1469
+Guinea,area,Rural / peri-urban,38.32,760
+Guinea,area,Urban,53.04,440
+Guinea-Bissau,area,Rural / peri-urban,75.8,547
+Guinea-Bissau,area,Urban,83.84,467
+Kenya,area,Rural / peri-urban,25.65,1368
+Kenya,area,Urban,49.54,1031
+Lesotho,area,Rural / peri-urban,40.97,696
+Lesotho,area,Urban,53.27,503
+Liberia,area,Rural / peri-urban,71.18,525
+Liberia,area,Urban,82.73,672
+Madagascar,area,Rural / peri-urban,13.29,936
+Madagascar,area,Urban,17.45,264
+Malawi,area,Rural / peri-urban,42.37,1032
+Malawi,area,Urban,60.3,168
+Mali,area,Rural / peri-urban,21.88,783
+Mali,area,Urban,33.96,415
+Mauritania,area,Rural / peri-urban,27.89,518
+Mauritania,area,Urban,29.65,679
+Mauritius,area,Rural / peri-urban,48.53,745
+Mauritius,area,Urban,60.51,440
+Morocco,area,Rural / peri-urban,39.92,392
+Morocco,area,Urban,46.69,806
+Mozambique,area,Rural / peri-urban,36.18,700
+Mozambique,area,Urban,60.34,352
+Namibia,area,Rural / peri-urban,29.23,551
+Namibia,area,Urban,40.0,638
+Nigeria,area,Rural / peri-urban,51.2,892
+Nigeria,area,Urban,63.29,703
+Senegal,area,Rural / peri-urban,42.11,487
+Senegal,area,Urban,52.63,708
+Seychelles,area,Urban,15.73,1191
+Sierra Leone,area,Rural / peri-urban,52.72,672
+Sierra Leone,area,Urban,63.22,528
+South Africa,area,Rural / peri-urban,23.32,528
+South Africa,area,Urban,27.75,1072
+São Tomé and Príncipe,area,Rural / peri-urban,61.34,391
+São Tomé and Príncipe,area,Urban,72.04,800
+Tanzania,area,Rural / peri-urban,6.75,1439
+Tanzania,area,Urban,13.51,960
+Togo,area,Rural / peri-urban,46.92,638
+Togo,area,Urban,56.89,560
+Tunisia,area,Rural / peri-urban,30.84,384
+Tunisia,area,Urban,38.6,815
+Uganda,area,Rural / peri-urban,39.03,1683
+Uganda,area,Urban,50.05,710
+Zambia,area,Rural / peri-urban,17.34,719
+Zambia,area,Urban,40.91,478
+Zimbabwe,area,Rural / peri-urban,52.76,688
+Zimbabwe,area,Urban,65.47,512
+Angola,employment,"Not working, not looking",44.29,255
+Angola,employment,Looking for work,60.85,663
+Angola,employment,Part time,67.68,114
+Angola,employment,Full time,65.83,146
+Benin,employment,"Not working, not looking",35.83,619
+Benin,employment,Looking for work,58.22,474
+Benin,employment,Part time,44.86,33
+Benin,employment,Full time,44.85,74
+Botswana,employment,"Not working, not looking",29.42,286
+Botswana,employment,Looking for work,37.27,579
+Botswana,employment,Part time,44.88,91
+Botswana,employment,Full time,38.68,243
+Cabo Verde,employment,"Not working, not looking",50.97,449
+Cabo Verde,employment,Looking for work,82.79,221
+Cabo Verde,employment,Part time,75.6,182
+Cabo Verde,employment,Full time,61.81,339
+Cameroon,employment,"Not working, not looking",40.34,366
+Cameroon,employment,Looking for work,64.48,366
+Cameroon,employment,Part time,65.44,184
+Cameroon,employment,Full time,54.33,280
+Chad,employment,"Not working, not looking",27.63,599
+Chad,employment,Looking for work,50.55,362
+Chad,employment,Part time,51.66,52
+Chad,employment,Full time,51.63,108
+Comoros,employment,"Not working, not looking",52.23,507
+Comoros,employment,Looking for work,71.04,450
+Comoros,employment,Part time,57.68,91
+Comoros,employment,Full time,55.26,136
+Congo-Brazzaville,employment,"Not working, not looking",50.62,416
+Congo-Brazzaville,employment,Looking for work,62.19,523
+Congo-Brazzaville,employment,Part time,46.31,143
+Congo-Brazzaville,employment,Full time,56.64,117
+Côte d'Ivoire,employment,"Not working, not looking",32.86,504
+Côte d'Ivoire,employment,Looking for work,43.72,410
+Côte d'Ivoire,employment,Part time,39.61,77
+Côte d'Ivoire,employment,Full time,38.07,209
+Eswatini,employment,"Not working, not looking",27.8,335
+Eswatini,employment,Looking for work,39.38,520
+Eswatini,employment,Part time,40.51,124
+Eswatini,employment,Full time,48.0,217
+Gabon,employment,"Not working, not looking",38.32,324
+Gabon,employment,Looking for work,53.93,491
+Gabon,employment,Part time,49.7,118
+Gabon,employment,Full time,40.59,265
+"Gambia, The",employment,"Not working, not looking",51.6,456
+"Gambia, The",employment,Looking for work,79.66,212
+"Gambia, The",employment,Part time,82.72,170
+"Gambia, The",employment,Full time,74.17,360
+Ghana,employment,"Not working, not looking",43.5,468
+Ghana,employment,Looking for work,68.09,613
+Ghana,employment,Part time,66.02,318
+Ghana,employment,Full time,63.19,991
+Guinea,employment,"Not working, not looking",36.26,688
+Guinea,employment,Looking for work,55.99,341
+Guinea,employment,Part time,60.03,53
+Guinea,employment,Full time,43.06,118
+Guinea-Bissau,employment,"Not working, not looking",71.98,400
+Guinea-Bissau,employment,Looking for work,84.65,325
+Guinea-Bissau,employment,Part time,86.47,144
+Guinea-Bissau,employment,Full time,78.35,142
+Kenya,employment,"Not working, not looking",19.82,600
+Kenya,employment,Looking for work,36.61,844
+Kenya,employment,Part time,38.64,369
+Kenya,employment,Full time,42.11,582
+Lesotho,employment,"Not working, not looking",32.65,376
+Lesotho,employment,Looking for work,50.64,563
+Lesotho,employment,Part time,66.57,100
+Lesotho,employment,Full time,49.65,160
+Liberia,employment,"Not working, not looking",67.08,336
+Liberia,employment,Looking for work,80.1,599
+Liberia,employment,Part time,75.94,93
+Liberia,employment,Full time,89.01,169
+Madagascar,employment,"Not working, not looking",5.59,516
+Madagascar,employment,Looking for work,19.69,378
+Madagascar,employment,Part time,22.3,164
+Madagascar,employment,Full time,19.74,142
+Malawi,employment,"Not working, not looking",33.4,562
+Malawi,employment,Looking for work,54.16,527
+Malawi,employment,Part time,48.9,62
+Malawi,employment,Full time,67.54,49
+Mali,employment,"Not working, not looking",17.72,721
+Mali,employment,Looking for work,41.2,347
+Mali,employment,Part time,39.96,49
+Mali,employment,Full time,29.01,81
+Mauritania,employment,"Not working, not looking",32.08,380
+Mauritania,employment,Looking for work,27.41,483
+Mauritania,employment,Part time,26.5,194
+Mauritania,employment,Full time,28.44,140
+Mauritius,employment,"Not working, not looking",29.48,329
+Mauritius,employment,Looking for work,73.49,65
+Mauritius,employment,Part time,62.17,70
+Mauritius,employment,Full time,60.95,721
+Morocco,employment,"Not working, not looking",33.77,556
+Morocco,employment,Looking for work,68.37,139
+Morocco,employment,Part time,53.18,167
+Morocco,employment,Full time,48.43,332
+Mozambique,employment,"Not working, not looking",31.95,254
+Mozambique,employment,Looking for work,46.46,636
+Mozambique,employment,Part time,58.04,74
+Mozambique,employment,Full time,51.08,85
+Namibia,employment,"Not working, not looking",25.21,318
+Namibia,employment,Looking for work,41.12,501
+Namibia,employment,Part time,40.11,100
+Namibia,employment,Full time,32.44,269
+Nigeria,employment,"Not working, not looking",47.42,508
+Nigeria,employment,Looking for work,66.13,332
+Nigeria,employment,Part time,56.36,138
+Nigeria,employment,Full time,58.5,616
+Senegal,employment,"Not working, not looking",38.75,596
+Senegal,employment,Looking for work,62.76,377
+Senegal,employment,Part time,52.58,67
+Senegal,employment,Full time,48.88,155
+Seychelles,employment,"Not working, not looking",10.44,328
+Seychelles,employment,Looking for work,8.27,42
+Seychelles,employment,Part time,12.5,105
+Seychelles,employment,Full time,18.98,714
+Sierra Leone,employment,"Not working, not looking",50.43,342
+Sierra Leone,employment,Looking for work,71.6,409
+Sierra Leone,employment,Part time,66.75,113
+Sierra Leone,employment,Full time,44.55,336
+South Africa,employment,"Not working, not looking",16.18,413
+South Africa,employment,Looking for work,25.38,561
+South Africa,employment,Part time,27.13,158
+South Africa,employment,Full time,36.18,465
+São Tomé and Príncipe,employment,"Not working, not looking",58.19,258
+São Tomé and Príncipe,employment,Looking for work,73.03,470
+São Tomé and Príncipe,employment,Part time,70.54,171
+São Tomé and Príncipe,employment,Full time,69.25,290
+Tanzania,employment,"Not working, not looking",6.23,565
+Tanzania,employment,Looking for work,11.96,444
+Tanzania,employment,Part time,10.62,530
+Tanzania,employment,Full time,9.4,860
+Togo,employment,"Not working, not looking",37.8,537
+Togo,employment,Looking for work,64.87,460
+Togo,employment,Part time,67.66,55
+Togo,employment,Full time,52.14,145
+Tunisia,employment,"Not working, not looking",21.5,530
+Tunisia,employment,Looking for work,53.2,215
+Tunisia,employment,Part time,42.23,115
+Tunisia,employment,Full time,46.24,339
+Uganda,employment,"Not working, not looking",27.46,645
+Uganda,employment,Looking for work,50.38,677
+Uganda,employment,Part time,49.0,423
+Uganda,employment,Full time,44.61,648
+Zambia,employment,"Not working, not looking",17.55,412
+Zambia,employment,Looking for work,29.89,519
+Zambia,employment,Part time,33.07,117
+Zambia,employment,Full time,37.15,149
+Zimbabwe,employment,"Not working, not looking",35.33,384
+Zimbabwe,employment,Looking for work,69.39,440
+Zimbabwe,employment,Part time,67.05,220
+Zimbabwe,employment,Full time,69.97,156
