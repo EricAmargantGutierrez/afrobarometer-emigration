@@ -145,7 +145,7 @@ streamlit run app/Home.py
 - **Then vs now:** compare with Afrobarometer Round 7 (2016-2018) to see how emigration intention has changed in the countries surveyed in both rounds.
 - **Country context:** add country-level data (GDP, unemployment, size of the diaspora, remittances, distance to Europe) to explain why some countries have much higher intention than others.
 - **Intensity of the intention:** model the four answers (not at all, a little, somewhat, a lot) instead of a yes/no target.
-- **Destination model:** predict *where* people want to go (Europe, North America, Africa...) among the people who considered emigrating.
+- **Who chooses each destination:** we describe where people want to go and why (business question 4), but our model only predicts *whether* someone has considered emigrating. A second model could explain *which* destination each person chooses from their profile (for example, whether young graduates aim more for North America and other groups for a neighbouring African country).
 - **Interviewer effect:** use models that separate the effect of the interviewer and of the area from the effect of the person (for example multilevel models).
 - **From intention to action:** link intentions with data on actual migration, since considering emigrating does not mean leaving.
 
