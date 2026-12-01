@@ -22,9 +22,9 @@ Working notes for the group: goals, decisions, data facts and current status. Th
 
 | Deliverable | Content |
 |---|---|
-| Report | 3-page PDF: problem, dataset and EDA, business questions, methodology, conclusions |
-| Code | runnable `.zip` of the project |
-| Presentation | 10 minutes, followed by questions on course content |
+| Report | 3-page PDF with these 5 sections (official guidelines): **Problem statement** (the problem we explore), **Dataset overview** (dataset, source and basic exploratory analysis), **Business questions and objectives**, **Methodology** (e.g. ML model with explainability, results presented with Streamlit or Tableau), **Conclusions** (findings and key insights). Model results go inside Methodology and Conclusions (no separate section) |
+| Executable project | `.zip` with all the files needed to run the work: the main analysis and the tools that answer the business questions (at least 3 of: Tableau storytelling, Streamlit app, trained ML model, XAI) |
+| Presentation | online, in a session a few days after submitting the files (links and time slots shared after submission). 10 minutes per group, with supporting material (slides, Tableau dashboards, Streamlit app...). A couple of questions about course content |
 
 ## 2. Project parts
 
