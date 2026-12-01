@@ -13,7 +13,7 @@ Working notes for the group: goals, decisions, data facts and current status. Th
 **Topic:** What drives emigration intentions in Africa? Using Afrobarometer Round 10, we predict whether a person has considered emigrating, explain the drivers with SHAP, and communicate the results with a Tableau story and a Streamlit app.
 
 **Business questions**
-1. Which countries and regions have the highest emigration intention?
+1. Which countries and African regions (West, Central, East, North, Southern) have the highest emigration intention?
 2. What profile do people who consider emigrating have (age, education, employment, urban/rural)?
 3. Which factors weigh most: personal profile (age, education, connectivity), economic hardship, or views on institutions and corruption?
 4. Where do people want to go, and why?
@@ -102,7 +102,7 @@ Working notes for the group: goals, decisions, data facts and current status. Th
 |---|---|
 | `data/processed/emigration_individual.csv` | one row per person: ids, country, region, weights, Q71A level, target, destination, reason, 26 features, groups |
 | `data/processed/model_test_set.csv` | test set: features (filled), country columns, target, country name |
-| `data/processed/tableau_country.csv` | per country: region, n, % considered, % a little / somewhat / a lot, weighted means of the main features |
+| `data/processed/tableau_country.csv` | per country: ISO3 code (all `tableau_*.csv` files have it, for maps), region, n, % considered, % a little / somewhat / a lot, weighted means of the main features |
 | `data/processed/tableau_profiles.csv` | country x dimension (age group, education, gender, area, employment) x group: weighted % considered, n |
 | `data/processed/tableau_destinations_reasons.csv` | country x question (destination / reason) x answer: weighted % among people who considered emigrating |
 | `models/lightgbm_model.pkl`, `models/logistic_regression.pkl`, `models/model_info.json` | final model, baseline + scaler, feature list, country columns, medians, cutoff |
@@ -110,6 +110,9 @@ Working notes for the group: goals, decisions, data facts and current status. Th
 ## 8. Current status
 
 - Notebook 01 complete (sections 0-7), run end to end and saved with outputs.
+- Documentation for the next steps: `data/README.md` (data dictionary of every exported file) and `models/README.md` (tested code to load the model for SHAP and to prepare a new person for the app). `model_info.json` includes `country_to_column` and `library_versions`.
 - Notebook 02 only has the header.
 - **Next steps:** SHAP notebook (02) using `models/lightgbm_model.pkl` and `data/processed/model_test_set.csv`; Tableau with the `tableau_*.csv` files; Streamlit app; report.
-- Check once that notebook 01 runs in Colab (upload flow, lightgbm install).
+- Notebook 01 tested in Colab: it works.
+- `NEXT_STEPS.md`: guide to continue with SHAP, Tableau, the app and the report.
+- **Before the final delivery:** delete `PROJECT_NOTES.md` and `NEXT_STEPS.md`; update the README status and findings (see `NEXT_STEPS.md`, section 8).

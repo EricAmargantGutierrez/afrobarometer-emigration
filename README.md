@@ -19,7 +19,7 @@
 
 ## Business questions
 
-1. Which countries and regions have the highest emigration intention?
+1. Which countries and African regions (West, Central, East, North, Southern) have the highest emigration intention?
 2. What profile do people who consider emigrating have (age, education, employment, urban/rural)?
 3. Which factors weigh most: personal profile (age, education, connectivity), economic hardship, or views on institutions and corruption?
 4. Where do people want to go, and why?
@@ -51,6 +51,23 @@ flowchart LR
 - **Not used as features:** destination (`Q71B`) and reason (`Q72`), only asked to people who considered emigrating (leakage); questions not asked in every country; questions about migration itself or attitudes towards immigrants; interviewer variables.
 - **Weights:** used for all percentages (EDA and Tableau), not for training the model.
 
+The reasons behind every decision (which questions we keep, how we clean them, why each index, how we choose the model and the cutoff) are explained step by step in [notebook 01](notebooks/01_data_and_model.ipynb), next to the code and the charts that support them.
+
+## How the steps connect
+
+Each step saves its results in files that the next steps read, so every part can be run on its own.
+
+| Step | Where | Reads | Produces |
+|---|---|---|---|
+| 1. Cleaning, features, EDA, model | `notebooks/01_data_and_model.ipynb` | `data/raw/AB_R10_merged_38ctry.sav.zip` | the 5 files in `data/processed/` and the 3 files in `models/` |
+| 2. Explainability (SHAP) | `notebooks/02_explainability_shap.ipynb` | `models/lightgbm_model.pkl`, `models/model_info.json`, `data/processed/model_test_set.csv` | SHAP charts and findings |
+| 3. Tableau story | `tableau/` | `data/processed/tableau_*.csv` | Tableau workbook |
+| 4. Streamlit app | `app/` | `data/processed/emigration_individual.csv`, `models/` | interactive app |
+| 5. Report | `report/` | results of all the steps | final PDF |
+
+- What every column of the data files means: [`data/README.md`](data/README.md)
+- How to load the model and prepare new data for it: [`models/README.md`](models/README.md)
+
 ## Data
 
 | | |
@@ -64,6 +81,7 @@ flowchart LR
 ```
 afrobarometer-emigration/
 ├── data/
+│   ├── README.md                         data dictionary: every file and column explained
 │   ├── raw/                              Afrobarometer Round 10 data (zipped .sav)
 │   └── processed/
 │       ├── emigration_individual.csv     one row per person: target, features, groups, weights
@@ -75,9 +93,10 @@ afrobarometer-emigration/
 │   ├── 01_data_and_model.ipynb           loading, cleaning, features, EDA, export, ML model
 │   └── 02_explainability_shap.ipynb      SHAP explanations of the model
 ├── models/
+│   ├── README.md                         how to load the model and use it (SHAP, app)
 │   ├── lightgbm_model.pkl                final model
 │   ├── logistic_regression.pkl           baseline model and its scaler
-│   └── model_info.json                   features, medians for missing values, cutoff
+│   └── model_info.json                   features, country columns, medians, cutoff, versions
 ├── app/                                  Streamlit app
 ├── tableau/                              Tableau workbook
 ├── report/                               final report (PDF)
