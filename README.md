@@ -73,7 +73,9 @@ Each step saves its results in files that the next steps read, so every part can
 | | |
 |---|---|
 | **Source** | [Afrobarometer Round 10 merged data](https://www.afrobarometer.org/data/merged-data/), 38 countries ([codebook](https://www.afrobarometer.org/wp-content/uploads/2026/10/Merge_Round_10_Codebook_09.09.26.pdf)) |
+| **What it is** | Face-to-face survey of nationally representative random samples of adults (18+) in each country, with the same questionnaire everywhere: economy, living conditions, democracy, trust, corruption, services, migration... |
 | **Size** | 50,961 respondents (one row per person), 425 variables, interviews from January 2024 to September 2025 |
+| **Details** | How the sample was drawn, what the 425 columns contain and every column of our clean files: [`data/README.md`](data/README.md) |
 | **File** | `data/raw/AB_R10_merged_38ctry.sav.zip` (SPSS file, zipped). The notebook unzips it automatically. |
 
 ## Repository structure

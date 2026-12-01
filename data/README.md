@@ -1,5 +1,35 @@
 # Data
 
+## About the dataset
+
+**Afrobarometer** is an independent, non-partisan research network that measures what Africans think about democracy, governance, the economy and society. Every few years it runs a survey in many African countries with the same questionnaire. We use **Round 10** (2024-2025), the most recent one, in its merged version with the 38 countries together.
+
+**How the data was collected**
+- **Face-to-face interviews** at the respondent's home, in the language the respondent chooses (112 languages in this round).
+- **Nationally representative samples** of adult citizens (18 years or older): usually 1,200 people per country, and 1,600 or 2,400 in some larger countries. With 1,200 people the margin of error of a percentage is about ±3 points (95% confidence).
+- **Random sample in several stages:** the country is divided by region and urban/rural area; areas are drawn at random (larger areas have more chance), then households in each area, then one adult in each household. Interviewers alternate between men and women, so the sample is half men, half women.
+- Because some groups end up over- or under-represented, the data includes **weights** that correct the sample so that it matches the adult population of each country (and, for the multi-country weight, the relative population of the countries).
+
+**What one row and one column are**
+
+One row is one person interviewed. The 425 columns are:
+
+| Group | Columns | Examples |
+|---|---|---|
+| Survey questions (Q1-Q101) | 281 | age, living conditions, trust, corruption, democracy, health, climate change, migration (Q71-Q73), employment, education |
+| Interview context and interviewer | 39 | language of interview, others present, interviewer's age, gender and comments |
+| Visit records | 40 | why a household could not be interviewed |
+| Observations of the sampled area (`EA_*`) | 21 | electricity grid, piped water, school, clinic, road condition, police in the area |
+| Derived variables | 23 | lived poverty index, education and religion groups, age groups, demand for democracy |
+| Identification, location and time | 17 | respondent id, country, African region, urban/rural, province, date and length of the interview |
+| Weights | 4 | within-country and multi-country weights |
+
+Answers are stored as **numeric codes** (for example 0 = *not at all* ... 3 = *a lot*), and the meaning of each code is in the value labels of the SPSS file and in the codebook. Special answers (*don't know*, *refused*, *not applicable*, *not asked in this country*, *missing*) also have codes, which change from one question to another.
+
+**What we use from it:** the target (Q71A, considered emigrating), destination and reason (Q71B, Q72), 51 questions turned into 26 features, the country and African region, and the weights. The reasons for each choice are in `notebooks/01_data_and_model.ipynb` (sections 1.6 and 2).
+
+**Citation:** Afrobarometer Data, 38 countries, Round 10, 2024-2025, available at https://www.afrobarometer.org.
+
 ## Raw data
 
 | File | Content |
