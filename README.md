@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Authors** | Eric Amargant (NIA 284566), Oriol Carreras (NIA 285534) |
-| **Course** | Visual Analytics, Data Science bachelor, Universitat Pompeu Fabra |
+| **Course** | Visual Analytics, Universitat Pompeu Fabra (UPF) |
 | **Notebooks** | [01 - Data preparation, EDA and model](notebooks/01_data_and_model.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EricAmargantGutierrez/afrobarometer-emigration/blob/main/notebooks/01_data_and_model.ipynb) <br> [02 - Explainability with SHAP](notebooks/02_explainability_shap.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EricAmargantGutierrez/afrobarometer-emigration/blob/main/notebooks/02_explainability_shap.ipynb) |
 
 ## Overview

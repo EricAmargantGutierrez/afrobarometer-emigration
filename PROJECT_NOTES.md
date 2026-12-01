@@ -3,7 +3,7 @@
 Working notes for the group: goals, decisions, data facts and current status. This file is only for the development phase and will be removed before the final delivery.
 
 - **Authors:** Eric Amargant (NIA 284566), Oriol Carreras (NIA 285534)
-- **Course:** Visual Analytics, 4th year, Data Science bachelor, UPF
+- **Course:** Visual Analytics, Universitat Pompeu Fabra (UPF)
 - **GitHub:** https://github.com/EricAmargantGutierrez/afrobarometer-emigration
 
 ---
