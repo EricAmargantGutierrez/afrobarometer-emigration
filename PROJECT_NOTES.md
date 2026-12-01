@@ -93,7 +93,7 @@ Working notes for the group: goals, decisions, data facts and current status. Th
 - **Factors within countries:** digital use (r = 0.26), age (-0.23), education (0.20) strongest; trust in institutions -0.11, corruption +0.08; hardship ≈ 0.
 - **Hardship paradox:** inside each education level, more poverty goes with more intention (e.g. post-secondary 50% to 64%), but the poorest are less educated, so overall the effect disappears. Aspirations need capabilities.
 - **Between countries:** trust r = -0.39, corruption r = 0.43, digital use 0.30, lived poverty 0.12.
-- **Where and why:** 78% outside Africa (Europe 33%, North America 28%); Southern Africa mainly to South Africa (35%); North Africa to Europe (50%). Reasons 84% economic (find work 50%).
+- **Where and why:** 78% outside Africa (Europe 33%, North America 28%); Southern Africa mainly to South Africa (35%); North Africa to Europe (50%). Reasons 84% economic (find work 50%). By education: post-secondary 36% North America / 11% Africa, primary 19% / 31%; hardship is 44% of reasons with no formal education vs 22% post-secondary; study 11% of reasons for 18-24.
 - **Model:** LightGBM (31 leaves, learning rate 0.03, 600 trees) test AUC **0.789**, accuracy 72%; logistic regression 0.778; Random Forest 0.777. Country only 0.678, personal only 0.741, both 0.790 (validation). Gain: country 30%, personal profile 42%, views 22%, hardship 5%. AUC by country 0.60-0.83.
 
 ## 7. Files for the next steps

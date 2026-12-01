@@ -29,7 +29,7 @@
 - **Countries:** West Africa has the highest intention (56%) and East Africa the lowest (33%), but countries differ a lot inside each region.
 - **Profile:** young (58% of 18-24 year olds), educated (57% with post-secondary education), students (68%), people looking for work, urban residents and men.
 - **Factors:** within a country, the personal profile weighs most (digital use, age, education), followed by low trust in institutions, perceived corruption and insecurity. **Hardship paradox:** poverty only increases intention when we compare people with the same education, because the poorest have fewer resources to consider leaving. Between countries, low trust and high corruption go with more intention.
-- **Where and why:** 78% would go outside Africa (Europe 33%, North America 28%), except in Southern Africa, where South Africa is the first destination. 84% give economic reasons, mainly finding work.
+- **Where and why:** 78% would go outside Africa (Europe 33%, North America 28%), except in Southern Africa, where South Africa is the first destination. 84% give economic reasons, mainly finding work. The more educated aim further (North America) and for opportunities; the less educated more often for a nearby African country and to escape hardship.
 - **Model:** LightGBM with personal features and country, **test ROC-AUC 0.789** (logistic regression 0.778). Personal features alone reach 0.741 and the country alone 0.678.
 
 ## Approach

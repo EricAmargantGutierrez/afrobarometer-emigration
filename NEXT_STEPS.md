@@ -25,7 +25,7 @@ Your results should confirm, deepen or nuance these findings, not start from zer
 3. **The hardship paradox:** poverty alone looks unrelated to intention, but inside each education level the poorest consider emigrating more. The poorest have fewer resources (education, connection) to consider leaving: aspirations need capabilities.
 4. **Between countries, institutions matter:** countries with lower trust in institutions (r = -0.39) and more perceived corruption (r = 0.43) have more intention.
 5. **Country and person both matter:** model AUC 0.678 with the country only, 0.741 with personal features only, **0.789** with both (final LightGBM, test set).
-6. **Where and why:** 78% would go outside Africa (Europe 33%, North America 28%), except Southern Africa, where South Africa is the first destination (35%). 84% give economic reasons, mainly finding work (50%).
+6. **Where and why:** 78% would go outside Africa (Europe 33%, North America 28%), except Southern Africa, where South Africa is the first destination (35%). 84% give economic reasons, mainly finding work (50%). **Who goes where:** the more educated aim further and for opportunities (post-secondary: 36% North America, 11% Africa); the less educated more often stay in Africa and leave to escape hardship (no formal education: hardship 44% of the reasons). Same aspirations-capabilities story as the paradox (notebook section 4.4).
 
 ## 3. Things to be careful with
 
@@ -87,7 +87,7 @@ One story point per business question, with the files already prepared:
 | 1. Where intention is highest | `tableau_country.csv` | **map** (give `iso3` the geographic role *Country/Region*), ranking coloured by `african_region`, stacked bars of `pct_a_little_bit` / `pct_somewhat` / `pct_a_lot` |
 | 2. Who considers emigrating | `tableau_profiles.csv` | bars by age group, education, employment, gender and area, with a **country filter** |
 | 3. What drives it | `tableau_country.csv` + SHAP results | scatter of `mean_trust_institutions` or `mean_corruption` vs `pct_considered` (one point per country); the SHAP bar and the hardship paradox chart |
-| 4. Where and why | `tableau_destinations_reasons.csv` | destinations and reasons by country (filter `question`); destination by African region (join with `tableau_country.csv` on `iso3` for the region) |
+| 4. Where and why | `tableau_destinations_reasons.csv` | destinations and reasons by country (filter `question`); destination by African region (join with `tableau_country.csv` on `iso3` for the region); destination and reason by education level from `emigration_individual.csv` (weighted with `weight_all`) |
 
 ## 6. Streamlit app
 
