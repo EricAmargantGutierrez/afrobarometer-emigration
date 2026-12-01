@@ -1,6 +1,10 @@
 # What drives emigration intentions in Africa?
 
-Visual Analytics final project. We use the Afrobarometer Round 10 survey (38 countries, 45,600 respondents, 2024-2025) to understand which conditions are linked to people considering emigrating, predict emigration intention with machine learning, explain the model with SHAP, and communicate the results with a Tableau story and a Streamlit app.
+Visual Analytics final project.
+
+**Authors:** Eric Amargant (NIA 284566), Oriol Carreras (NIA 285534)
+
+We use the Afrobarometer Round 10 survey (38 countries, 50,961 respondents, interviews 2024-2025) to understand which conditions are linked to people considering emigrating, predict emigration intention with machine learning, explain the model with SHAP, and communicate the results with a Tableau story and a Streamlit app.
 
 ## Business questions
 
@@ -12,16 +16,16 @@ Visual Analytics final project. We use the Afrobarometer Round 10 survey (38 cou
 ## Data
 
 - **Afrobarometer Round 10 merged data (38 countries)** and its codebook: https://www.afrobarometer.org/data/merged-data/
-- Download the `.sav` file and put it in `data/raw/`.
+- The data is in the repo, zipped: `data/raw/AB_R10_merged_38ctry.sav.zip`. The notebook unzips it automatically. In Google Colab, the notebook asks you to upload the `.zip` (or the `.sav`).
 - Target: `Q71A` "Considered emigration to other country" (0 = not at all, 1-3 = a little / somewhat / a lot).
 - `Q71B` (destination) and `Q72` (reason) are only asked to people who considered emigrating: used in Tableau, never as model features.
 
 ## Project structure
 
 ```
-data/raw/          original Afrobarometer files (.sav)
+data/raw/          Afrobarometer Round 10 data (zipped .sav)
 data/processed/    clean datasets (individual level and aggregated)
-notebooks/         01 load and inspect, 02 cleaning, 03 EDA, 04 model, 05 SHAP
+notebooks/         01_data_and_model (data, EDA, model), 02_explainability_shap (SHAP)
 models/            saved model and preprocessing
 app/               Streamlit app
 tableau/           Tableau workbook
@@ -30,10 +34,14 @@ report/            final report (PDF)
 
 ## Workflow
 
-| Part | Tasks |
-|---|---|
-| Part 1 | Loading, cleaning, feature engineering, EDA, clean datasets, ML model, saved model |
-| Part 2 | SHAP, Tableau story, Streamlit app |
+1. Data loading and cleaning
+2. Feature engineering and EDA
+3. Clean datasets (for the model and for Tableau)
+4. Machine learning model
+5. Explainability with SHAP
+6. Tableau story
+7. Streamlit app
+8. Report and presentation
 
 ## How to run
 
@@ -42,3 +50,5 @@ pip install -r requirements.txt
 jupyter notebook notebooks/
 streamlit run app/Home.py
 ```
+
+Run the notebooks in order (`01`, then `02`). The Streamlit app is still being built.

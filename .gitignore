@@ -6,12 +6,12 @@ __pycache__/
 venv/
 .env
 
-# Large data files (download them from Afrobarometer, see README)
+# The .sav is unzipped from data/raw/*.zip (only the zip is committed)
 data/raw/*.sav
-data/raw/*.zip
 
 # OS / editors
 .DS_Store
+__MACOSX/
 Thumbs.db
 .vscode/
 .idea/
