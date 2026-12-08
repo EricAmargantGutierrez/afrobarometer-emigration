@@ -15,3 +15,6 @@ __MACOSX/
 Thumbs.db
 .vscode/
 .idea/
+
+# Tableau recovery / lock files
+*.twbr

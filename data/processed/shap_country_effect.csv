@@ -1,0 +1,39 @@
+country,iso3,african_region,mean_country_shap,pct_considered
+Angola,AGO,Southern Africa,0.2925,58.3
+Benin,BEN,West Africa,0.0704,45.82
+Botswana,BWA,Southern Africa,-0.3763,36.23
+Cabo Verde,CPV,West Africa,0.9541,64.29
+Cameroon,CMR,Central Africa,-0.008,54.98
+Chad,TCD,Central Africa,-0.1156,38.42
+Comoros,COM,East Africa,0.2801,60.17
+Congo-Brazzaville,COG,Central Africa,0.1382,55.91
+Côte d'Ivoire,CIV,West Africa,-0.1505,37.89
+Eswatini,SWZ,Southern Africa,-0.412,38.11
+Gabon,GAB,Central Africa,-0.2524,46.07
+"Gambia, The",GMB,West Africa,0.9556,68.02
+Ghana,GHA,West Africa,0.6629,60.8
+Guinea,GIN,West Africa,0.429,43.57
+Guinea-Bissau,GNB,West Africa,1.4488,79.22
+Kenya,KEN,East Africa,-0.6227,33.67
+Lesotho,LSO,Southern Africa,0.2394,46.19
+Liberia,LBR,West Africa,1.5439,77.51
+Madagascar,MDG,East Africa,-1.2402,14.16
+Malawi,MWI,Southern Africa,0.1588,44.82
+Mali,MLI,West Africa,-0.4644,25.98
+Mauritania,MRT,North Africa,-0.6614,28.91
+Mauritius,MUS,East Africa,0.1734,53.31
+Morocco,MAR,North Africa,-0.0238,44.49
+Mozambique,MOZ,Southern Africa,-0.0248,44.22
+Namibia,NAM,Southern Africa,-0.4559,34.98
+Nigeria,NGA,West Africa,0.2271,56.41
+Senegal,SEN,West Africa,0.3359,48.35
+Seychelles,SYC,East Africa,-1.1647,15.73
+Sierra Leone,SLE,West Africa,0.8741,57.33
+South Africa,ZAF,Southern Africa,-0.9314,26.47
+São Tomé and Príncipe,STP,West Africa,0.9774,68.55
+Tanzania,TZA,East Africa,-1.3052,9.38
+Togo,TGO,West Africa,0.2505,51.55
+Tunisia,TUN,North Africa,-0.065,36.14
+Uganda,UGA,East Africa,0.1627,42.3
+Zambia,ZMB,Southern Africa,-0.462,26.76
+Zimbabwe,ZWE,Southern Africa,0.5674,58.18

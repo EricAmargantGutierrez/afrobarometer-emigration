@@ -1,0 +1,702 @@
+country,iso3,african_region,dimension,group,group_order,pct_considered,respondents
+Angola,AGO,Southern Africa,Age group,18-24,1,66.88,416
+Angola,AGO,Southern Africa,Age group,25-34,2,66.57,367
+Angola,AGO,Southern Africa,Age group,35-44,3,51.04,191
+Angola,AGO,Southern Africa,Age group,45-54,4,35.29,116
+Angola,AGO,Southern Africa,Age group,55-64,5,38.38,54
+Angola,AGO,Southern Africa,Age group,65+,6,28.68,32
+Benin,BEN,West Africa,Age group,18-24,1,54.11,246
+Benin,BEN,West Africa,Age group,25-34,2,54.73,368
+Benin,BEN,West Africa,Age group,35-44,3,44.65,277
+Benin,BEN,West Africa,Age group,45-54,4,27.98,182
+Benin,BEN,West Africa,Age group,55-64,5,40.6,86
+Benin,BEN,West Africa,Age group,65+,6,18.72,41
+Botswana,BWA,Southern Africa,Age group,18-24,1,53.68,219
+Botswana,BWA,Southern Africa,Age group,25-34,2,49.11,272
+Botswana,BWA,Southern Africa,Age group,35-44,3,39.55,254
+Botswana,BWA,Southern Africa,Age group,45-54,4,22.89,190
+Botswana,BWA,Southern Africa,Age group,55-64,5,15.27,144
+Botswana,BWA,Southern Africa,Age group,65+,6,11.61,120
+Cabo Verde,CPV,West Africa,Age group,18-24,1,79.29,168
+Cabo Verde,CPV,West Africa,Age group,25-34,2,76.99,235
+Cabo Verde,CPV,West Africa,Age group,35-44,3,73.26,296
+Cabo Verde,CPV,West Africa,Age group,45-54,4,55.43,154
+Cabo Verde,CPV,West Africa,Age group,55-64,5,40.17,166
+Cabo Verde,CPV,West Africa,Age group,65+,6,37.21,169
+Cameroon,CMR,Central Africa,Age group,18-24,1,67.81,306
+Cameroon,CMR,Central Africa,Age group,25-34,2,56.89,464
+Cameroon,CMR,Central Africa,Age group,35-44,3,54.49,236
+Cameroon,CMR,Central Africa,Age group,45-54,4,34.72,123
+Cameroon,CMR,Central Africa,Age group,55-64,5,36.38,45
+Cameroon,CMR,Central Africa,Age group,65+,6,11.35,23
+Chad,TCD,Central Africa,Age group,18-24,1,41.56,262
+Chad,TCD,Central Africa,Age group,25-34,2,46.09,375
+Chad,TCD,Central Africa,Age group,35-44,3,35.67,238
+Chad,TCD,Central Africa,Age group,45-54,4,25.49,157
+Chad,TCD,Central Africa,Age group,55-64,5,29.45,61
+Chad,TCD,Central Africa,Age group,65+,6,20.35,28
+Comoros,COM,East Africa,Age group,18-24,1,76.04,296
+Comoros,COM,East Africa,Age group,25-34,2,67.39,359
+Comoros,COM,East Africa,Age group,35-44,3,55.2,240
+Comoros,COM,East Africa,Age group,45-54,4,46.48,153
+Comoros,COM,East Africa,Age group,55-64,5,31.08,86
+Comoros,COM,East Africa,Age group,65+,6,27.77,52
+Congo-Brazzaville,COG,Central Africa,Age group,18-24,1,66.53,241
+Congo-Brazzaville,COG,Central Africa,Age group,25-34,2,60.27,355
+Congo-Brazzaville,COG,Central Africa,Age group,35-44,3,54.19,260
+Congo-Brazzaville,COG,Central Africa,Age group,45-54,4,49.82,176
+Congo-Brazzaville,COG,Central Africa,Age group,55-64,5,41.6,92
+Congo-Brazzaville,COG,Central Africa,Age group,65+,6,31.03,75
+Côte d'Ivoire,CIV,West Africa,Age group,18-24,1,47.95,247
+Côte d'Ivoire,CIV,West Africa,Age group,25-34,2,40.59,328
+Côte d'Ivoire,CIV,West Africa,Age group,35-44,3,37.92,288
+Côte d'Ivoire,CIV,West Africa,Age group,45-54,4,28.04,207
+Côte d'Ivoire,CIV,West Africa,Age group,55-64,5,31.41,83
+Côte d'Ivoire,CIV,West Africa,Age group,65+,6,21.37,47
+Eswatini,SWZ,Southern Africa,Age group,18-24,1,57.58,200
+Eswatini,SWZ,Southern Africa,Age group,25-34,2,45.78,297
+Eswatini,SWZ,Southern Africa,Age group,35-44,3,34.73,337
+Eswatini,SWZ,Southern Africa,Age group,45-54,4,25.73,161
+Eswatini,SWZ,Southern Africa,Age group,55-64,5,15.79,105
+Eswatini,SWZ,Southern Africa,Age group,65+,6,24.54,97
+Gabon,GAB,Central Africa,Age group,18-24,1,65.8,203
+Gabon,GAB,Central Africa,Age group,25-34,2,53.8,405
+Gabon,GAB,Central Africa,Age group,35-44,3,42.07,258
+Gabon,GAB,Central Africa,Age group,45-54,4,31.29,176
+Gabon,GAB,Central Africa,Age group,55-64,5,18.54,102
+Gabon,GAB,Central Africa,Age group,65+,6,14.69,55
+"Gambia, The",GMB,West Africa,Age group,18-24,1,77.43,269
+"Gambia, The",GMB,West Africa,Age group,25-34,2,72.18,358
+"Gambia, The",GMB,West Africa,Age group,35-44,3,70.32,266
+"Gambia, The",GMB,West Africa,Age group,45-54,4,66.01,163
+"Gambia, The",GMB,West Africa,Age group,55-64,5,45.01,90
+"Gambia, The",GMB,West Africa,Age group,65+,6,26.34,52
+Ghana,GHA,West Africa,Age group,18-24,1,73.29,435
+Ghana,GHA,West Africa,Age group,25-34,2,71.7,682
+Ghana,GHA,West Africa,Age group,35-44,3,62.64,553
+Ghana,GHA,West Africa,Age group,45-54,4,51.17,366
+Ghana,GHA,West Africa,Age group,55-64,5,35.13,181
+Ghana,GHA,West Africa,Age group,65+,6,26.28,176
+Guinea,GIN,West Africa,Age group,18-24,1,66.07,151
+Guinea,GIN,West Africa,Age group,25-34,2,52.01,252
+Guinea,GIN,West Africa,Age group,35-44,3,46.33,252
+Guinea,GIN,West Africa,Age group,45-54,4,33.97,213
+Guinea,GIN,West Africa,Age group,55-64,5,37.53,173
+Guinea,GIN,West Africa,Age group,65+,6,21.79,159
+Guinea-Bissau,GNB,West Africa,Age group,18-24,1,86.18,241
+Guinea-Bissau,GNB,West Africa,Age group,25-34,2,82.08,324
+Guinea-Bissau,GNB,West Africa,Age group,35-44,3,77.46,258
+Guinea-Bissau,GNB,West Africa,Age group,45-54,4,71.03,104
+Guinea-Bissau,GNB,West Africa,Age group,55-64,5,73.76,48
+Guinea-Bissau,GNB,West Africa,Age group,65+,6,53.96,38
+Kenya,KEN,East Africa,Age group,18-24,1,46.34,611
+Kenya,KEN,East Africa,Age group,25-34,2,39.95,720
+Kenya,KEN,East Africa,Age group,35-44,3,32.74,457
+Kenya,KEN,East Africa,Age group,45-54,4,22.09,292
+Kenya,KEN,East Africa,Age group,55-64,5,15.87,173
+Kenya,KEN,East Africa,Age group,65+,6,7.93,146
+Lesotho,LSO,Southern Africa,Age group,18-24,1,60.02,173
+Lesotho,LSO,Southern Africa,Age group,25-34,2,56.33,231
+Lesotho,LSO,Southern Africa,Age group,35-44,3,50.74,228
+Lesotho,LSO,Southern Africa,Age group,45-54,4,50.0,203
+Lesotho,LSO,Southern Africa,Age group,55-64,5,30.21,162
+Lesotho,LSO,Southern Africa,Age group,65+,6,25.6,202
+Liberia,LBR,West Africa,Age group,18-24,1,81.79,217
+Liberia,LBR,West Africa,Age group,25-34,2,85.41,426
+Liberia,LBR,West Africa,Age group,35-44,3,75.6,311
+Liberia,LBR,West Africa,Age group,45-54,4,71.13,152
+Liberia,LBR,West Africa,Age group,55-64,5,49.03,60
+Liberia,LBR,West Africa,Age group,65+,6,47.29,31
+Madagascar,MDG,East Africa,Age group,18-24,1,19.04,197
+Madagascar,MDG,East Africa,Age group,25-34,2,15.93,310
+Madagascar,MDG,East Africa,Age group,35-44,3,18.33,245
+Madagascar,MDG,East Africa,Age group,45-54,4,9.36,206
+Madagascar,MDG,East Africa,Age group,55-64,5,9.57,150
+Madagascar,MDG,East Africa,Age group,65+,6,3.38,91
+Malawi,MWI,Southern Africa,Age group,18-24,1,52.9,353
+Malawi,MWI,Southern Africa,Age group,25-34,2,50.26,308
+Malawi,MWI,Southern Africa,Age group,35-44,3,43.74,220
+Malawi,MWI,Southern Africa,Age group,45-54,4,37.25,152
+Malawi,MWI,Southern Africa,Age group,55-64,5,29.47,95
+Malawi,MWI,Southern Africa,Age group,65+,6,17.85,71
+Mali,MLI,West Africa,Age group,18-24,1,35.72,189
+Mali,MLI,West Africa,Age group,25-34,2,30.66,303
+Mali,MLI,West Africa,Age group,35-44,3,32.61,286
+Mali,MLI,West Africa,Age group,45-54,4,18.32,192
+Mali,MLI,West Africa,Age group,55-64,5,13.15,134
+Mali,MLI,West Africa,Age group,65+,6,7.39,94
+Mauritania,MRT,North Africa,Age group,18-24,1,42.56,210
+Mauritania,MRT,North Africa,Age group,25-34,2,31.25,332
+Mauritania,MRT,North Africa,Age group,35-44,3,25.65,296
+Mauritania,MRT,North Africa,Age group,45-54,4,24.5,190
+Mauritania,MRT,North Africa,Age group,55-64,5,18.07,112
+Mauritania,MRT,North Africa,Age group,65+,6,15.99,57
+Mauritius,MUS,East Africa,Age group,18-24,1,77.59,112
+Mauritius,MUS,East Africa,Age group,25-34,2,73.59,229
+Mauritius,MUS,East Africa,Age group,35-44,3,60.9,285
+Mauritius,MUS,East Africa,Age group,45-54,4,53.52,220
+Mauritius,MUS,East Africa,Age group,55-64,5,31.31,188
+Mauritius,MUS,East Africa,Age group,65+,6,10.18,151
+Morocco,MAR,North Africa,Age group,18-24,1,70.44,243
+Morocco,MAR,North Africa,Age group,25-34,2,57.1,270
+Morocco,MAR,North Africa,Age group,35-44,3,37.08,235
+Morocco,MAR,North Africa,Age group,45-54,4,34.76,215
+Morocco,MAR,North Africa,Age group,55-64,5,21.66,149
+Morocco,MAR,North Africa,Age group,65+,6,13.38,86
+Mozambique,MOZ,Southern Africa,Age group,18-24,1,53.17,316
+Mozambique,MOZ,Southern Africa,Age group,25-34,2,42.98,348
+Mozambique,MOZ,Southern Africa,Age group,35-44,3,42.12,202
+Mozambique,MOZ,Southern Africa,Age group,45-54,4,40.44,104
+Mozambique,MOZ,Southern Africa,Age group,55-64,5,31.68,53
+Mozambique,MOZ,Southern Africa,Age group,65+,6,7.48,27
+Namibia,NAM,Southern Africa,Age group,18-24,1,49.06,226
+Namibia,NAM,Southern Africa,Age group,25-34,2,44.29,364
+Namibia,NAM,Southern Africa,Age group,35-44,3,30.43,264
+Namibia,NAM,Southern Africa,Age group,45-54,4,21.46,154
+Namibia,NAM,Southern Africa,Age group,55-64,5,19.52,97
+Namibia,NAM,Southern Africa,Age group,65+,6,7.97,84
+Nigeria,NGA,West Africa,Age group,18-24,1,62.51,311
+Nigeria,NGA,West Africa,Age group,25-34,2,60.63,529
+Nigeria,NGA,West Africa,Age group,35-44,3,58.93,414
+Nigeria,NGA,West Africa,Age group,45-54,4,48.61,207
+Nigeria,NGA,West Africa,Age group,55-64,5,31.7,85
+Nigeria,NGA,West Africa,Age group,65+,6,33.04,49
+Senegal,SEN,West Africa,Age group,18-24,1,65.55,231
+Senegal,SEN,West Africa,Age group,25-34,2,57.3,289
+Senegal,SEN,West Africa,Age group,35-44,3,48.74,251
+Senegal,SEN,West Africa,Age group,45-54,4,38.99,197
+Senegal,SEN,West Africa,Age group,55-64,5,28.57,129
+Senegal,SEN,West Africa,Age group,65+,6,24.58,98
+Seychelles,SYC,East Africa,Age group,18-24,1,26.19,81
+Seychelles,SYC,East Africa,Age group,25-34,2,23.42,147
+Seychelles,SYC,East Africa,Age group,35-44,3,21.87,209
+Seychelles,SYC,East Africa,Age group,45-54,4,13.47,235
+Seychelles,SYC,East Africa,Age group,55-64,5,13.53,258
+Seychelles,SYC,East Africa,Age group,65+,6,6.49,259
+Sierra Leone,SLE,West Africa,Age group,18-24,1,61.67,228
+Sierra Leone,SLE,West Africa,Age group,25-34,2,67.02,363
+Sierra Leone,SLE,West Africa,Age group,35-44,3,61.76,285
+Sierra Leone,SLE,West Africa,Age group,45-54,4,42.07,190
+Sierra Leone,SLE,West Africa,Age group,55-64,5,34.11,82
+Sierra Leone,SLE,West Africa,Age group,65+,6,36.23,52
+South Africa,ZAF,Southern Africa,Age group,18-24,1,30.23,219
+South Africa,ZAF,Southern Africa,Age group,25-34,2,30.22,378
+South Africa,ZAF,Southern Africa,Age group,35-44,3,36.64,426
+South Africa,ZAF,Southern Africa,Age group,45-54,4,16.13,255
+South Africa,ZAF,Southern Africa,Age group,55-64,5,10.87,187
+South Africa,ZAF,Southern Africa,Age group,65+,6,14.1,135
+São Tomé and Príncipe,STP,West Africa,Age group,18-24,1,76.91,253
+São Tomé and Príncipe,STP,West Africa,Age group,25-34,2,74.89,268
+São Tomé and Príncipe,STP,West Africa,Age group,35-44,3,69.45,284
+São Tomé and Príncipe,STP,West Africa,Age group,45-54,4,63.65,188
+São Tomé and Príncipe,STP,West Africa,Age group,55-64,5,50.95,118
+São Tomé and Príncipe,STP,West Africa,Age group,65+,6,51.92,80
+Tanzania,TZA,East Africa,Age group,18-24,1,15.35,414
+Tanzania,TZA,East Africa,Age group,25-34,2,9.25,612
+Tanzania,TZA,East Africa,Age group,35-44,3,8.93,520
+Tanzania,TZA,East Africa,Age group,45-54,4,8.6,392
+Tanzania,TZA,East Africa,Age group,55-64,5,4.03,276
+Tanzania,TZA,East Africa,Age group,65+,6,5.37,185
+Togo,TGO,West Africa,Age group,18-24,1,60.57,290
+Togo,TGO,West Africa,Age group,25-34,2,57.56,362
+Togo,TGO,West Africa,Age group,35-44,3,53.36,278
+Togo,TGO,West Africa,Age group,45-54,4,32.95,134
+Togo,TGO,West Africa,Age group,55-64,5,34.19,86
+Togo,TGO,West Africa,Age group,65+,6,24.05,48
+Tunisia,TUN,North Africa,Age group,18-24,1,69.96,140
+Tunisia,TUN,North Africa,Age group,25-34,2,63.01,232
+Tunisia,TUN,North Africa,Age group,35-44,3,36.35,231
+Tunisia,TUN,North Africa,Age group,45-54,4,26.09,207
+Tunisia,TUN,North Africa,Age group,55-64,5,15.01,195
+Tunisia,TUN,North Africa,Age group,65+,6,8.1,194
+Uganda,UGA,East Africa,Age group,18-24,1,52.77,642
+Uganda,UGA,East Africa,Age group,25-34,2,50.05,643
+Uganda,UGA,East Africa,Age group,35-44,3,42.35,464
+Uganda,UGA,East Africa,Age group,45-54,4,26.78,314
+Uganda,UGA,East Africa,Age group,55-64,5,26.3,196
+Uganda,UGA,East Africa,Age group,65+,6,16.67,134
+Zambia,ZMB,Southern Africa,Age group,18-24,1,34.06,306
+Zambia,ZMB,Southern Africa,Age group,25-34,2,33.9,334
+Zambia,ZMB,Southern Africa,Age group,35-44,3,24.51,217
+Zambia,ZMB,Southern Africa,Age group,45-54,4,19.9,174
+Zambia,ZMB,Southern Africa,Age group,55-64,5,14.93,82
+Zambia,ZMB,Southern Africa,Age group,65+,6,8.69,83
+Zimbabwe,ZWE,Southern Africa,Age group,18-24,1,70.81,198
+Zimbabwe,ZWE,Southern Africa,Age group,25-34,2,66.64,356
+Zimbabwe,ZWE,Southern Africa,Age group,35-44,3,64.92,280
+Zimbabwe,ZWE,Southern Africa,Age group,45-54,4,47.72,164
+Zimbabwe,ZWE,Southern Africa,Age group,55-64,5,32.81,100
+Zimbabwe,ZWE,Southern Africa,Age group,65+,6,24.86,102
+All countries,,All countries,Age group,18-24,1,58.1,10060
+All countries,,All countries,Age group,25-34,2,54.14,13795
+All countries,,All countries,Age group,35-44,3,47.02,11092
+All countries,,All countries,Age group,45-54,4,34.98,7378
+All countries,,All countries,Age group,55-64,5,26.92,4683
+All countries,,All countries,Age group,65+,6,18.7,3623
+Angola,AGO,Southern Africa,Education,No formal,1,29.41,182
+Angola,AGO,Southern Africa,Education,Post-secondary,4,72.06,149
+Angola,AGO,Southern Africa,Education,Primary,2,43.66,301
+Angola,AGO,Southern Africa,Education,Secondary,3,74.88,496
+Benin,BEN,West Africa,Education,No formal,1,39.16,355
+Benin,BEN,West Africa,Education,Post-secondary,4,63.97,113
+Benin,BEN,West Africa,Education,Primary,2,36.51,303
+Benin,BEN,West Africa,Education,Secondary,3,52.87,429
+Botswana,BWA,Southern Africa,Education,No formal,1,4.26,88
+Botswana,BWA,Southern Africa,Education,Post-secondary,4,55.19,258
+Botswana,BWA,Southern Africa,Education,Primary,2,12.59,181
+Botswana,BWA,Southern Africa,Education,Secondary,3,39.79,668
+Cabo Verde,CPV,West Africa,Education,No formal,1,46.37,111
+Cabo Verde,CPV,West Africa,Education,Post-secondary,4,65.05,122
+Cabo Verde,CPV,West Africa,Education,Primary,2,53.79,453
+Cabo Verde,CPV,West Africa,Education,Secondary,3,76.06,505
+Cameroon,CMR,Central Africa,Education,No formal,1,33.77,87
+Cameroon,CMR,Central Africa,Education,Post-secondary,4,69.62,284
+Cameroon,CMR,Central Africa,Education,Primary,2,40.49,186
+Cameroon,CMR,Central Africa,Education,Secondary,3,56.11,637
+Chad,TCD,Central Africa,Education,No formal,1,25.09,370
+Chad,TCD,Central Africa,Education,Post-secondary,4,56.74,220
+Chad,TCD,Central Africa,Education,Primary,2,37.59,206
+Chad,TCD,Central Africa,Education,Secondary,3,40.48,325
+Comoros,COM,East Africa,Education,No formal,1,42.06,287
+Comoros,COM,East Africa,Education,Post-secondary,4,68.25,376
+Comoros,COM,East Africa,Education,Primary,2,63.98,160
+Comoros,COM,East Africa,Education,Secondary,3,64.52,358
+Congo-Brazzaville,COG,Central Africa,Education,No formal,1,45.33,32
+Congo-Brazzaville,COG,Central Africa,Education,Post-secondary,4,60.9,251
+Congo-Brazzaville,COG,Central Africa,Education,Primary,2,48.18,175
+Congo-Brazzaville,COG,Central Africa,Education,Secondary,3,56.13,727
+Côte d'Ivoire,CIV,West Africa,Education,No formal,1,20.75,216
+Côte d'Ivoire,CIV,West Africa,Education,Post-secondary,4,48.43,205
+Côte d'Ivoire,CIV,West Africa,Education,Primary,2,37.6,354
+Côte d'Ivoire,CIV,West Africa,Education,Secondary,3,41.84,424
+Eswatini,SWZ,Southern Africa,Education,No formal,1,21.81,57
+Eswatini,SWZ,Southern Africa,Education,Post-secondary,4,49.26,253
+Eswatini,SWZ,Southern Africa,Education,Primary,2,24.1,196
+Eswatini,SWZ,Southern Africa,Education,Secondary,3,38.58,690
+Gabon,GAB,Central Africa,Education,No formal,1,39.17,24
+Gabon,GAB,Central Africa,Education,Post-secondary,4,48.15,404
+Gabon,GAB,Central Africa,Education,Primary,2,28.4,116
+Gabon,GAB,Central Africa,Education,Secondary,3,48.14,650
+"Gambia, The",GMB,West Africa,Education,No formal,1,59.68,502
+"Gambia, The",GMB,West Africa,Education,Post-secondary,4,81.18,155
+"Gambia, The",GMB,West Africa,Education,Primary,2,74.95,167
+"Gambia, The",GMB,West Africa,Education,Secondary,3,71.21,374
+Ghana,GHA,West Africa,Education,No formal,1,35.48,338
+Ghana,GHA,West Africa,Education,Post-secondary,4,78.43,470
+Ghana,GHA,West Africa,Education,Primary,2,55.93,491
+Ghana,GHA,West Africa,Education,Secondary,3,63.07,1091
+Guinea,GIN,West Africa,Education,No formal,1,33.55,583
+Guinea,GIN,West Africa,Education,Post-secondary,4,42.54,140
+Guinea,GIN,West Africa,Education,Primary,2,55.29,201
+Guinea,GIN,West Africa,Education,Secondary,3,56.98,274
+Guinea-Bissau,GNB,West Africa,Education,No formal,1,65.36,230
+Guinea-Bissau,GNB,West Africa,Education,Post-secondary,4,86.24,118
+Guinea-Bissau,GNB,West Africa,Education,Primary,2,79.65,398
+Guinea-Bissau,GNB,West Africa,Education,Secondary,3,89.59,241
+Kenya,KEN,East Africa,Education,No formal,1,8.01,109
+Kenya,KEN,East Africa,Education,Post-secondary,4,54.01,666
+Kenya,KEN,East Africa,Education,Primary,2,16.75,639
+Kenya,KEN,East Africa,Education,Secondary,3,35.64,977
+Lesotho,LSO,Southern Africa,Education,No formal,1,28.83,87
+Lesotho,LSO,Southern Africa,Education,Post-secondary,4,62.64,147
+Lesotho,LSO,Southern Africa,Education,Primary,2,35.77,529
+Lesotho,LSO,Southern Africa,Education,Secondary,3,55.63,436
+Liberia,LBR,West Africa,Education,No formal,1,62.56,203
+Liberia,LBR,West Africa,Education,Post-secondary,4,83.29,224
+Liberia,LBR,West Africa,Education,Primary,2,74.17,209
+Liberia,LBR,West Africa,Education,Secondary,3,81.77,559
+Madagascar,MDG,East Africa,Education,No formal,1,9.31,93
+Madagascar,MDG,East Africa,Education,Post-secondary,4,33.17,61
+Madagascar,MDG,East Africa,Education,Primary,2,7.71,569
+Madagascar,MDG,East Africa,Education,Secondary,3,19.6,477
+Malawi,MWI,Southern Africa,Education,No formal,1,16.77,104
+Malawi,MWI,Southern Africa,Education,Post-secondary,4,61.94,56
+Malawi,MWI,Southern Africa,Education,Primary,2,41.47,692
+Malawi,MWI,Southern Africa,Education,Secondary,3,57.44,348
+Mali,MLI,West Africa,Education,No formal,1,20.05,605
+Mali,MLI,West Africa,Education,Post-secondary,4,34.57,97
+Mali,MLI,West Africa,Education,Primary,2,31.77,325
+Mali,MLI,West Africa,Education,Secondary,3,32.81,170
+Mauritania,MRT,North Africa,Education,No formal,1,25.48,448
+Mauritania,MRT,North Africa,Education,Post-secondary,4,31.57,109
+Mauritania,MRT,North Africa,Education,Primary,2,28.82,297
+Mauritania,MRT,North Africa,Education,Secondary,3,32.66,342
+Mauritius,MUS,East Africa,Education,No formal,1,9.71,14
+Mauritius,MUS,East Africa,Education,Post-secondary,4,70.56,418
+Mauritius,MUS,East Africa,Education,Primary,2,18.48,190
+Mauritius,MUS,East Africa,Education,Secondary,3,50.36,559
+Morocco,MAR,North Africa,Education,No formal,1,18.35,193
+Morocco,MAR,North Africa,Education,Post-secondary,4,60.85,432
+Morocco,MAR,North Africa,Education,Primary,2,29.87,311
+Morocco,MAR,North Africa,Education,Secondary,3,54.53,262
+Mozambique,MOZ,Southern Africa,Education,No formal,1,38.13,128
+Mozambique,MOZ,Southern Africa,Education,Post-secondary,4,68.31,46
+Mozambique,MOZ,Southern Africa,Education,Primary,2,32.24,491
+Mozambique,MOZ,Southern Africa,Education,Secondary,3,57.67,382
+Namibia,NAM,Southern Africa,Education,No formal,1,20.88,74
+Namibia,NAM,Southern Africa,Education,Post-secondary,4,39.53,247
+Namibia,NAM,Southern Africa,Education,Primary,2,23.91,223
+Namibia,NAM,Southern Africa,Education,Secondary,3,38.76,640
+Nigeria,NGA,West Africa,Education,No formal,1,48.39,269
+Nigeria,NGA,West Africa,Education,Post-secondary,4,71.03,422
+Nigeria,NGA,West Africa,Education,Primary,2,38.77,293
+Nigeria,NGA,West Africa,Education,Secondary,3,57.7,610
+Senegal,SEN,West Africa,Education,No formal,1,34.41,476
+Senegal,SEN,West Africa,Education,Post-secondary,4,59.05,162
+Senegal,SEN,West Africa,Education,Primary,2,50.13,247
+Senegal,SEN,West Africa,Education,Secondary,3,60.6,308
+Seychelles,SYC,East Africa,Education,No formal,1,6.56,24
+Seychelles,SYC,East Africa,Education,Post-secondary,4,20.39,569
+Seychelles,SYC,East Africa,Education,Primary,2,10.46,156
+Seychelles,SYC,East Africa,Education,Secondary,3,12.18,434
+Sierra Leone,SLE,West Africa,Education,No formal,1,42.35,457
+Sierra Leone,SLE,West Africa,Education,Post-secondary,4,72.57,140
+Sierra Leone,SLE,West Africa,Education,Primary,2,58.3,160
+Sierra Leone,SLE,West Africa,Education,Secondary,3,66.74,443
+South Africa,ZAF,Southern Africa,Education,No formal,1,5.19,53
+South Africa,ZAF,Southern Africa,Education,Post-secondary,4,34.11,515
+South Africa,ZAF,Southern Africa,Education,Primary,2,8.93,155
+South Africa,ZAF,Southern Africa,Education,Secondary,3,25.27,872
+São Tomé and Príncipe,STP,West Africa,Education,No formal,1,57.32,56
+São Tomé and Príncipe,STP,West Africa,Education,Post-secondary,4,86.39,105
+São Tomé and Príncipe,STP,West Africa,Education,Primary,2,56.79,444
+São Tomé and Príncipe,STP,West Africa,Education,Secondary,3,76.45,539
+Tanzania,TZA,East Africa,Education,No formal,1,2.62,241
+Tanzania,TZA,East Africa,Education,Post-secondary,4,18.48,157
+Tanzania,TZA,East Africa,Education,Primary,2,7.67,1433
+Tanzania,TZA,East Africa,Education,Secondary,3,14.72,568
+Togo,TGO,West Africa,Education,No formal,1,36.13,144
+Togo,TGO,West Africa,Education,Post-secondary,4,70.28,179
+Togo,TGO,West Africa,Education,Primary,2,39.19,320
+Togo,TGO,West Africa,Education,Secondary,3,56.5,548
+Tunisia,TUN,North Africa,Education,No formal,1,5.83,130
+Tunisia,TUN,North Africa,Education,Post-secondary,4,56.79,241
+Tunisia,TUN,North Africa,Education,Primary,2,27.28,418
+Tunisia,TUN,North Africa,Education,Secondary,3,42.85,409
+Uganda,UGA,East Africa,Education,No formal,1,17.8,239
+Uganda,UGA,East Africa,Education,Post-secondary,4,58.78,228
+Uganda,UGA,East Africa,Education,Primary,2,36.67,1128
+Uganda,UGA,East Africa,Education,Secondary,3,51.8,798
+Zambia,ZMB,Southern Africa,Education,No formal,1,9.23,101
+Zambia,ZMB,Southern Africa,Education,Post-secondary,4,57.31,107
+Zambia,ZMB,Southern Africa,Education,Primary,2,16.48,490
+Zambia,ZMB,Southern Africa,Education,Secondary,3,33.06,498
+Zimbabwe,ZWE,Southern Africa,Education,No formal,1,35.57,24
+Zimbabwe,ZWE,Southern Africa,Education,Post-secondary,4,74.68,255
+Zimbabwe,ZWE,Southern Africa,Education,Primary,2,34.9,245
+Zimbabwe,ZWE,Southern Africa,Education,Secondary,3,60.72,676
+All countries,,All countries,Education,No formal,1,33.43,7734
+All countries,,All countries,Education,Post-secondary,4,57.27,9101
+All countries,,All countries,Education,Primary,2,36.06,13852
+All countries,,All countries,Education,Secondary,3,51.28,19744
+Angola,AGO,Southern Africa,Gender,Man,1,60.36,601
+Angola,AGO,Southern Africa,Gender,Woman,2,56.15,578
+Benin,BEN,West Africa,Gender,Man,1,47.6,602
+Benin,BEN,West Africa,Gender,Woman,2,43.99,598
+Botswana,BWA,Southern Africa,Gender,Man,1,40.53,600
+Botswana,BWA,Southern Africa,Gender,Woman,2,31.85,599
+Cabo Verde,CPV,West Africa,Gender,Man,1,69.99,598
+Cabo Verde,CPV,West Africa,Gender,Woman,2,59.31,593
+Cameroon,CMR,Central Africa,Gender,Man,1,58.73,603
+Cameroon,CMR,Central Africa,Gender,Woman,2,51.41,594
+Chad,TCD,Central Africa,Gender,Man,1,40.88,566
+Chad,TCD,Central Africa,Gender,Woman,2,35.85,556
+Comoros,COM,East Africa,Gender,Man,1,62.59,596
+Comoros,COM,East Africa,Gender,Woman,2,57.73,590
+Congo-Brazzaville,COG,Central Africa,Gender,Man,1,57.55,600
+Congo-Brazzaville,COG,Central Africa,Gender,Woman,2,54.22,599
+Côte d'Ivoire,CIV,West Africa,Gender,Man,1,36.99,600
+Côte d'Ivoire,CIV,West Africa,Gender,Woman,2,38.76,600
+Eswatini,SWZ,Southern Africa,Gender,Man,1,40.13,599
+Eswatini,SWZ,Southern Africa,Gender,Woman,2,35.91,598
+Gabon,GAB,Central Africa,Gender,Man,1,43.87,602
+Gabon,GAB,Central Africa,Gender,Woman,2,48.17,597
+"Gambia, The",GMB,West Africa,Gender,Man,1,66.76,601
+"Gambia, The",GMB,West Africa,Gender,Woman,2,69.36,597
+Ghana,GHA,West Africa,Gender,Man,1,66.27,1197
+Ghana,GHA,West Africa,Gender,Woman,2,55.43,1196
+Guinea,GIN,West Africa,Gender,Man,1,44.34,600
+Guinea,GIN,West Africa,Gender,Woman,2,42.78,600
+Guinea-Bissau,GNB,West Africa,Gender,Man,1,82.28,506
+Guinea-Bissau,GNB,West Africa,Gender,Woman,2,76.07,508
+Kenya,KEN,East Africa,Gender,Man,1,38.48,1200
+Kenya,KEN,East Africa,Gender,Woman,2,28.85,1199
+Lesotho,LSO,Southern Africa,Gender,Man,1,51.08,599
+Lesotho,LSO,Southern Africa,Gender,Woman,2,41.5,600
+Liberia,LBR,West Africa,Gender,Man,1,75.82,598
+Liberia,LBR,West Africa,Gender,Woman,2,79.27,599
+Madagascar,MDG,East Africa,Gender,Man,1,15.93,600
+Madagascar,MDG,East Africa,Gender,Woman,2,12.33,600
+Malawi,MWI,Southern Africa,Gender,Man,1,55.66,599
+Malawi,MWI,Southern Africa,Gender,Woman,2,33.2,601
+Mali,MLI,West Africa,Gender,Man,1,32.2,600
+Mali,MLI,West Africa,Gender,Woman,2,19.2,598
+Mauritania,MRT,North Africa,Gender,Man,1,33.68,600
+Mauritania,MRT,North Africa,Gender,Woman,2,23.96,597
+Mauritius,MUS,East Africa,Gender,Man,1,53.93,595
+Mauritius,MUS,East Africa,Gender,Woman,2,52.67,590
+Morocco,MAR,North Africa,Gender,Man,1,51.6,599
+Morocco,MAR,North Africa,Gender,Woman,2,37.3,599
+Mozambique,MOZ,Southern Africa,Gender,Man,1,46.7,533
+Mozambique,MOZ,Southern Africa,Gender,Woman,2,41.62,519
+Namibia,NAM,Southern Africa,Gender,Man,1,34.52,590
+Namibia,NAM,Southern Africa,Gender,Woman,2,35.45,599
+Nigeria,NGA,West Africa,Gender,Man,1,59.85,803
+Nigeria,NGA,West Africa,Gender,Woman,2,52.74,792
+Senegal,SEN,West Africa,Gender,Man,1,52.28,597
+Senegal,SEN,West Africa,Gender,Woman,2,44.36,598
+Seychelles,SYC,East Africa,Gender,Man,1,16.4,594
+Seychelles,SYC,East Africa,Gender,Woman,2,15.12,597
+Sierra Leone,SLE,West Africa,Gender,Man,1,58.96,600
+Sierra Leone,SLE,West Africa,Gender,Woman,2,55.59,600
+South Africa,ZAF,Southern Africa,Gender,Man,1,28.58,800
+South Africa,ZAF,Southern Africa,Gender,Woman,2,24.48,800
+São Tomé and Príncipe,STP,West Africa,Gender,Man,1,69.01,596
+São Tomé and Príncipe,STP,West Africa,Gender,Woman,2,68.09,595
+Tanzania,TZA,East Africa,Gender,Man,1,12.54,1197
+Tanzania,TZA,East Africa,Gender,Woman,2,6.3,1202
+Togo,TGO,West Africa,Gender,Man,1,55.16,601
+Togo,TGO,West Africa,Gender,Woman,2,48.02,597
+Tunisia,TUN,North Africa,Gender,Man,1,42.07,598
+Tunisia,TUN,North Africa,Gender,Woman,2,29.75,601
+Uganda,UGA,East Africa,Gender,Man,1,46.19,1197
+Uganda,UGA,East Africa,Gender,Woman,2,38.29,1196
+Zambia,ZMB,Southern Africa,Gender,Man,1,31.65,598
+Zambia,ZMB,Southern Africa,Gender,Woman,2,21.62,599
+Zimbabwe,ZWE,Southern Africa,Gender,Man,1,62.72,600
+Zimbabwe,ZWE,Southern Africa,Gender,Woman,2,53.45,600
+All countries,,All countries,Gender,Man,1,48.52,25365
+All countries,,All countries,Gender,Woman,2,42.59,25281
+Angola,AGO,Southern Africa,Area,Rural / peri-urban,2,35.6,399
+Angola,AGO,Southern Africa,Area,Urban,1,70.02,780
+Benin,BEN,West Africa,Area,Rural / peri-urban,2,43.22,528
+Benin,BEN,West Africa,Area,Urban,1,47.86,672
+Botswana,BWA,Southern Africa,Area,Rural / peri-urban,2,31.45,951
+Botswana,BWA,Southern Africa,Area,Urban,1,56.94,248
+Cabo Verde,CPV,West Africa,Area,Rural / peri-urban,2,60.43,320
+Cabo Verde,CPV,West Africa,Area,Urban,1,65.7,871
+Cameroon,CMR,Central Africa,Area,Rural / peri-urban,2,46.96,590
+Cameroon,CMR,Central Africa,Area,Urban,1,62.63,607
+Chad,TCD,Central Africa,Area,Rural / peri-urban,2,34.45,810
+Chad,TCD,Central Africa,Area,Urban,1,49.0,312
+Comoros,COM,East Africa,Area,Rural / peri-urban,2,57.42,794
+Comoros,COM,East Africa,Area,Urban,1,65.85,392
+Congo-Brazzaville,COG,Central Africa,Area,Rural / peri-urban,2,56.03,320
+Congo-Brazzaville,COG,Central Africa,Area,Urban,1,55.86,879
+Côte d'Ivoire,CIV,West Africa,Area,Rural / peri-urban,2,30.35,520
+Côte d'Ivoire,CIV,West Africa,Area,Urban,1,43.75,680
+Eswatini,SWZ,Southern Africa,Area,Rural / peri-urban,2,33.76,903
+Eswatini,SWZ,Southern Africa,Area,Urban,1,49.82,294
+Gabon,GAB,Central Africa,Area,Rural / peri-urban,2,30.54,160
+Gabon,GAB,Central Africa,Area,Urban,1,48.4,1039
+"Gambia, The",GMB,West Africa,Area,Rural / peri-urban,2,69.75,487
+"Gambia, The",GMB,West Africa,Area,Urban,1,66.82,711
+Ghana,GHA,West Africa,Area,Rural / peri-urban,2,53.33,924
+Ghana,GHA,West Africa,Area,Urban,1,65.5,1469
+Guinea,GIN,West Africa,Area,Rural / peri-urban,2,38.32,760
+Guinea,GIN,West Africa,Area,Urban,1,53.04,440
+Guinea-Bissau,GNB,West Africa,Area,Rural / peri-urban,2,75.8,547
+Guinea-Bissau,GNB,West Africa,Area,Urban,1,83.84,467
+Kenya,KEN,East Africa,Area,Rural / peri-urban,2,25.65,1368
+Kenya,KEN,East Africa,Area,Urban,1,49.54,1031
+Lesotho,LSO,Southern Africa,Area,Rural / peri-urban,2,40.97,696
+Lesotho,LSO,Southern Africa,Area,Urban,1,53.27,503
+Liberia,LBR,West Africa,Area,Rural / peri-urban,2,71.18,525
+Liberia,LBR,West Africa,Area,Urban,1,82.73,672
+Madagascar,MDG,East Africa,Area,Rural / peri-urban,2,13.29,936
+Madagascar,MDG,East Africa,Area,Urban,1,17.45,264
+Malawi,MWI,Southern Africa,Area,Rural / peri-urban,2,42.37,1032
+Malawi,MWI,Southern Africa,Area,Urban,1,60.3,168
+Mali,MLI,West Africa,Area,Rural / peri-urban,2,21.88,783
+Mali,MLI,West Africa,Area,Urban,1,33.96,415
+Mauritania,MRT,North Africa,Area,Rural / peri-urban,2,27.89,518
+Mauritania,MRT,North Africa,Area,Urban,1,29.65,679
+Mauritius,MUS,East Africa,Area,Rural / peri-urban,2,48.53,745
+Mauritius,MUS,East Africa,Area,Urban,1,60.51,440
+Morocco,MAR,North Africa,Area,Rural / peri-urban,2,39.92,392
+Morocco,MAR,North Africa,Area,Urban,1,46.69,806
+Mozambique,MOZ,Southern Africa,Area,Rural / peri-urban,2,36.18,700
+Mozambique,MOZ,Southern Africa,Area,Urban,1,60.34,352
+Namibia,NAM,Southern Africa,Area,Rural / peri-urban,2,29.23,551
+Namibia,NAM,Southern Africa,Area,Urban,1,40.0,638
+Nigeria,NGA,West Africa,Area,Rural / peri-urban,2,51.2,892
+Nigeria,NGA,West Africa,Area,Urban,1,63.29,703
+Senegal,SEN,West Africa,Area,Rural / peri-urban,2,42.11,487
+Senegal,SEN,West Africa,Area,Urban,1,52.63,708
+Seychelles,SYC,East Africa,Area,Urban,1,15.73,1191
+Sierra Leone,SLE,West Africa,Area,Rural / peri-urban,2,52.72,672
+Sierra Leone,SLE,West Africa,Area,Urban,1,63.22,528
+South Africa,ZAF,Southern Africa,Area,Rural / peri-urban,2,23.32,528
+South Africa,ZAF,Southern Africa,Area,Urban,1,27.75,1072
+São Tomé and Príncipe,STP,West Africa,Area,Rural / peri-urban,2,61.34,391
+São Tomé and Príncipe,STP,West Africa,Area,Urban,1,72.04,800
+Tanzania,TZA,East Africa,Area,Rural / peri-urban,2,6.75,1439
+Tanzania,TZA,East Africa,Area,Urban,1,13.51,960
+Togo,TGO,West Africa,Area,Rural / peri-urban,2,46.92,638
+Togo,TGO,West Africa,Area,Urban,1,56.89,560
+Tunisia,TUN,North Africa,Area,Rural / peri-urban,2,30.84,384
+Tunisia,TUN,North Africa,Area,Urban,1,38.6,815
+Uganda,UGA,East Africa,Area,Rural / peri-urban,2,39.03,1683
+Uganda,UGA,East Africa,Area,Urban,1,50.05,710
+Zambia,ZMB,Southern Africa,Area,Rural / peri-urban,2,17.34,719
+Zambia,ZMB,Southern Africa,Area,Urban,1,40.91,478
+Zimbabwe,ZWE,Southern Africa,Area,Rural / peri-urban,2,52.76,688
+Zimbabwe,ZWE,Southern Africa,Area,Urban,1,65.47,512
+All countries,,All countries,Area,Rural / peri-urban,2,39.83,25780
+All countries,,All countries,Area,Urban,1,51.5,24866
+Angola,AGO,Southern Africa,Employment,Full time,4,65.83,146
+Angola,AGO,Southern Africa,Employment,Looking for work,2,60.85,663
+Angola,AGO,Southern Africa,Employment,"Not working, not looking",1,44.29,255
+Angola,AGO,Southern Africa,Employment,Part time,3,67.68,114
+Benin,BEN,West Africa,Employment,Full time,4,44.85,74
+Benin,BEN,West Africa,Employment,Looking for work,2,58.22,474
+Benin,BEN,West Africa,Employment,"Not working, not looking",1,35.83,619
+Benin,BEN,West Africa,Employment,Part time,3,44.86,33
+Botswana,BWA,Southern Africa,Employment,Full time,4,38.68,243
+Botswana,BWA,Southern Africa,Employment,Looking for work,2,37.27,579
+Botswana,BWA,Southern Africa,Employment,"Not working, not looking",1,29.42,286
+Botswana,BWA,Southern Africa,Employment,Part time,3,44.88,91
+Cabo Verde,CPV,West Africa,Employment,Full time,4,61.81,339
+Cabo Verde,CPV,West Africa,Employment,Looking for work,2,82.79,221
+Cabo Verde,CPV,West Africa,Employment,"Not working, not looking",1,50.97,449
+Cabo Verde,CPV,West Africa,Employment,Part time,3,75.6,182
+Cameroon,CMR,Central Africa,Employment,Full time,4,54.33,280
+Cameroon,CMR,Central Africa,Employment,Looking for work,2,64.48,366
+Cameroon,CMR,Central Africa,Employment,"Not working, not looking",1,40.34,366
+Cameroon,CMR,Central Africa,Employment,Part time,3,65.44,184
+Chad,TCD,Central Africa,Employment,Full time,4,51.63,108
+Chad,TCD,Central Africa,Employment,Looking for work,2,50.55,362
+Chad,TCD,Central Africa,Employment,"Not working, not looking",1,27.63,599
+Chad,TCD,Central Africa,Employment,Part time,3,51.66,52
+Comoros,COM,East Africa,Employment,Full time,4,55.26,136
+Comoros,COM,East Africa,Employment,Looking for work,2,71.04,450
+Comoros,COM,East Africa,Employment,"Not working, not looking",1,52.23,507
+Comoros,COM,East Africa,Employment,Part time,3,57.68,91
+Congo-Brazzaville,COG,Central Africa,Employment,Full time,4,56.64,117
+Congo-Brazzaville,COG,Central Africa,Employment,Looking for work,2,62.19,523
+Congo-Brazzaville,COG,Central Africa,Employment,"Not working, not looking",1,50.62,416
+Congo-Brazzaville,COG,Central Africa,Employment,Part time,3,46.31,143
+Côte d'Ivoire,CIV,West Africa,Employment,Full time,4,38.07,209
+Côte d'Ivoire,CIV,West Africa,Employment,Looking for work,2,43.72,410
+Côte d'Ivoire,CIV,West Africa,Employment,"Not working, not looking",1,32.86,504
+Côte d'Ivoire,CIV,West Africa,Employment,Part time,3,39.61,77
+Eswatini,SWZ,Southern Africa,Employment,Full time,4,48.0,217
+Eswatini,SWZ,Southern Africa,Employment,Looking for work,2,39.38,520
+Eswatini,SWZ,Southern Africa,Employment,"Not working, not looking",1,27.8,335
+Eswatini,SWZ,Southern Africa,Employment,Part time,3,40.51,124
+Gabon,GAB,Central Africa,Employment,Full time,4,40.59,265
+Gabon,GAB,Central Africa,Employment,Looking for work,2,53.93,491
+Gabon,GAB,Central Africa,Employment,"Not working, not looking",1,38.32,324
+Gabon,GAB,Central Africa,Employment,Part time,3,49.7,118
+"Gambia, The",GMB,West Africa,Employment,Full time,4,74.17,360
+"Gambia, The",GMB,West Africa,Employment,Looking for work,2,79.66,212
+"Gambia, The",GMB,West Africa,Employment,"Not working, not looking",1,51.6,456
+"Gambia, The",GMB,West Africa,Employment,Part time,3,82.72,170
+Ghana,GHA,West Africa,Employment,Full time,4,63.19,991
+Ghana,GHA,West Africa,Employment,Looking for work,2,68.09,613
+Ghana,GHA,West Africa,Employment,"Not working, not looking",1,43.5,468
+Ghana,GHA,West Africa,Employment,Part time,3,66.02,318
+Guinea,GIN,West Africa,Employment,Full time,4,43.06,118
+Guinea,GIN,West Africa,Employment,Looking for work,2,55.99,341
+Guinea,GIN,West Africa,Employment,"Not working, not looking",1,36.26,688
+Guinea,GIN,West Africa,Employment,Part time,3,60.03,53
+Guinea-Bissau,GNB,West Africa,Employment,Full time,4,78.35,142
+Guinea-Bissau,GNB,West Africa,Employment,Looking for work,2,84.65,325
+Guinea-Bissau,GNB,West Africa,Employment,"Not working, not looking",1,71.98,400
+Guinea-Bissau,GNB,West Africa,Employment,Part time,3,86.47,144
+Kenya,KEN,East Africa,Employment,Full time,4,42.11,582
+Kenya,KEN,East Africa,Employment,Looking for work,2,36.61,844
+Kenya,KEN,East Africa,Employment,"Not working, not looking",1,19.82,600
+Kenya,KEN,East Africa,Employment,Part time,3,38.64,369
+Lesotho,LSO,Southern Africa,Employment,Full time,4,49.65,160
+Lesotho,LSO,Southern Africa,Employment,Looking for work,2,50.64,563
+Lesotho,LSO,Southern Africa,Employment,"Not working, not looking",1,32.65,376
+Lesotho,LSO,Southern Africa,Employment,Part time,3,66.57,100
+Liberia,LBR,West Africa,Employment,Full time,4,89.01,169
+Liberia,LBR,West Africa,Employment,Looking for work,2,80.1,599
+Liberia,LBR,West Africa,Employment,"Not working, not looking",1,67.08,336
+Liberia,LBR,West Africa,Employment,Part time,3,75.94,93
+Madagascar,MDG,East Africa,Employment,Full time,4,19.74,142
+Madagascar,MDG,East Africa,Employment,Looking for work,2,19.69,378
+Madagascar,MDG,East Africa,Employment,"Not working, not looking",1,5.59,516
+Madagascar,MDG,East Africa,Employment,Part time,3,22.3,164
+Malawi,MWI,Southern Africa,Employment,Full time,4,67.54,49
+Malawi,MWI,Southern Africa,Employment,Looking for work,2,54.16,527
+Malawi,MWI,Southern Africa,Employment,"Not working, not looking",1,33.4,562
+Malawi,MWI,Southern Africa,Employment,Part time,3,48.9,62
+Mali,MLI,West Africa,Employment,Full time,4,29.01,81
+Mali,MLI,West Africa,Employment,Looking for work,2,41.2,347
+Mali,MLI,West Africa,Employment,"Not working, not looking",1,17.72,721
+Mali,MLI,West Africa,Employment,Part time,3,39.96,49
+Mauritania,MRT,North Africa,Employment,Full time,4,28.44,140
+Mauritania,MRT,North Africa,Employment,Looking for work,2,27.41,483
+Mauritania,MRT,North Africa,Employment,"Not working, not looking",1,32.08,380
+Mauritania,MRT,North Africa,Employment,Part time,3,26.5,194
+Mauritius,MUS,East Africa,Employment,Full time,4,60.95,721
+Mauritius,MUS,East Africa,Employment,Looking for work,2,73.49,65
+Mauritius,MUS,East Africa,Employment,"Not working, not looking",1,29.48,329
+Mauritius,MUS,East Africa,Employment,Part time,3,62.17,70
+Morocco,MAR,North Africa,Employment,Full time,4,48.43,332
+Morocco,MAR,North Africa,Employment,Looking for work,2,68.37,139
+Morocco,MAR,North Africa,Employment,"Not working, not looking",1,33.77,556
+Morocco,MAR,North Africa,Employment,Part time,3,53.18,167
+Mozambique,MOZ,Southern Africa,Employment,Full time,4,51.08,85
+Mozambique,MOZ,Southern Africa,Employment,Looking for work,2,46.46,636
+Mozambique,MOZ,Southern Africa,Employment,"Not working, not looking",1,31.95,254
+Mozambique,MOZ,Southern Africa,Employment,Part time,3,58.04,74
+Namibia,NAM,Southern Africa,Employment,Full time,4,32.44,269
+Namibia,NAM,Southern Africa,Employment,Looking for work,2,41.12,501
+Namibia,NAM,Southern Africa,Employment,"Not working, not looking",1,25.21,318
+Namibia,NAM,Southern Africa,Employment,Part time,3,40.11,100
+Nigeria,NGA,West Africa,Employment,Full time,4,58.5,616
+Nigeria,NGA,West Africa,Employment,Looking for work,2,66.13,332
+Nigeria,NGA,West Africa,Employment,"Not working, not looking",1,47.42,508
+Nigeria,NGA,West Africa,Employment,Part time,3,56.36,138
+Senegal,SEN,West Africa,Employment,Full time,4,48.88,155
+Senegal,SEN,West Africa,Employment,Looking for work,2,62.76,377
+Senegal,SEN,West Africa,Employment,"Not working, not looking",1,38.75,596
+Senegal,SEN,West Africa,Employment,Part time,3,52.58,67
+Seychelles,SYC,East Africa,Employment,Full time,4,18.98,714
+Seychelles,SYC,East Africa,Employment,Looking for work,2,8.27,42
+Seychelles,SYC,East Africa,Employment,"Not working, not looking",1,10.44,328
+Seychelles,SYC,East Africa,Employment,Part time,3,12.5,105
+Sierra Leone,SLE,West Africa,Employment,Full time,4,44.55,336
+Sierra Leone,SLE,West Africa,Employment,Looking for work,2,71.6,409
+Sierra Leone,SLE,West Africa,Employment,"Not working, not looking",1,50.43,342
+Sierra Leone,SLE,West Africa,Employment,Part time,3,66.75,113
+South Africa,ZAF,Southern Africa,Employment,Full time,4,36.18,465
+South Africa,ZAF,Southern Africa,Employment,Looking for work,2,25.38,561
+South Africa,ZAF,Southern Africa,Employment,"Not working, not looking",1,16.18,413
+South Africa,ZAF,Southern Africa,Employment,Part time,3,27.13,158
+São Tomé and Príncipe,STP,West Africa,Employment,Full time,4,69.25,290
+São Tomé and Príncipe,STP,West Africa,Employment,Looking for work,2,73.03,470
+São Tomé and Príncipe,STP,West Africa,Employment,"Not working, not looking",1,58.19,258
+São Tomé and Príncipe,STP,West Africa,Employment,Part time,3,70.54,171
+Tanzania,TZA,East Africa,Employment,Full time,4,9.4,860
+Tanzania,TZA,East Africa,Employment,Looking for work,2,11.96,444
+Tanzania,TZA,East Africa,Employment,"Not working, not looking",1,6.23,565
+Tanzania,TZA,East Africa,Employment,Part time,3,10.62,530
+Togo,TGO,West Africa,Employment,Full time,4,52.14,145
+Togo,TGO,West Africa,Employment,Looking for work,2,64.87,460
+Togo,TGO,West Africa,Employment,"Not working, not looking",1,37.8,537
+Togo,TGO,West Africa,Employment,Part time,3,67.66,55
+Tunisia,TUN,North Africa,Employment,Full time,4,46.24,339
+Tunisia,TUN,North Africa,Employment,Looking for work,2,53.2,215
+Tunisia,TUN,North Africa,Employment,"Not working, not looking",1,21.5,530
+Tunisia,TUN,North Africa,Employment,Part time,3,42.23,115
+Uganda,UGA,East Africa,Employment,Full time,4,44.61,648
+Uganda,UGA,East Africa,Employment,Looking for work,2,50.38,677
+Uganda,UGA,East Africa,Employment,"Not working, not looking",1,27.46,645
+Uganda,UGA,East Africa,Employment,Part time,3,49.0,423
+Zambia,ZMB,Southern Africa,Employment,Full time,4,37.15,149
+Zambia,ZMB,Southern Africa,Employment,Looking for work,2,29.89,519
+Zambia,ZMB,Southern Africa,Employment,"Not working, not looking",1,17.55,412
+Zambia,ZMB,Southern Africa,Employment,Part time,3,33.07,117
+Zimbabwe,ZWE,Southern Africa,Employment,Full time,4,69.97,156
+Zimbabwe,ZWE,Southern Africa,Employment,Looking for work,2,69.39,440
+Zimbabwe,ZWE,Southern Africa,Employment,"Not working, not looking",1,35.33,384
+Zimbabwe,ZWE,Southern Africa,Employment,Part time,3,67.05,220
+All countries,,All countries,Employment,Full time,4,47.91,11348
+All countries,,All countries,Employment,Looking for work,2,53.54,16578
+All countries,,All countries,Employment,"Not working, not looking",1,34.75,17138
+All countries,,All countries,Employment,Part time,3,51.45,5548

@@ -1,0 +1,28 @@
+feature,family,mean_abs_shap,pct_of_total,direction
+country,Country,0.5377,20.5,0.94
+digital_use,Personal profile,0.3543,13.5,0.96
+age,Personal profile,0.3161,12.0,-0.97
+looking_for_work,Personal profile,0.176,6.7,0.96
+female,Personal profile,0.1338,5.1,-0.94
+feels_unsafe,Views on country and institutions,0.1034,3.9,0.92
+trust_institutions,Views on country and institutions,0.0995,3.8,-0.9
+lived_poverty,Economic hardship,0.098,3.7,0.91
+education,Personal profile,0.0951,3.6,0.89
+social_trust,Views on country and institutions,0.0671,2.6,-0.81
+computer,Personal profile,0.0666,2.5,0.88
+farmer,Personal profile,0.0519,2.0,-0.94
+corruption,Views on country and institutions,0.0509,1.9,0.56
+government_performance,Views on country and institutions,0.0466,1.8,0.3
+works_part_time,Personal profile,0.0447,1.7,0.96
+urban,Personal profile,0.0409,1.6,0.88
+student,Personal profile,0.0398,1.5,0.97
+mobile_money,Personal profile,0.0398,1.5,0.85
+free_speech,Views on country and institutions,0.0384,1.5,-0.88
+country_right_direction,Views on country and institutions,0.0382,1.5,-0.92
+democracy_satisfaction,Views on country and institutions,0.0327,1.2,-0.71
+living_conditions,Economic hardship,0.0302,1.2,-0.71
+living_vs_last_year,Economic hardship,0.0292,1.1,-0.2
+works_full_time,Personal profile,0.026,1.0,0.9
+homemaker,Personal profile,0.0246,0.9,-0.95
+bank_account,Personal profile,0.0231,0.9,0.77
+country_economy,Views on country and institutions,0.0187,0.7,0.24

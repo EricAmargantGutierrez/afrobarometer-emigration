@@ -40,7 +40,7 @@ The notebook `01_data_and_model.ipynb` unzips it into `raw/AB_R10_merged_38ctry.
 
 ## Processed data
 
-All the files in `processed/` are created by `notebooks/01_data_and_model.ipynb` (section 5 and 7). Running the notebook again creates exactly the same files.
+The files in `processed/` are created by `notebooks/01_data_and_model.ipynb` (section 5 and 7), except the `shap_*.csv` files, created by `notebooks/02_explainability_shap.ipynb` (section 8), and `tableau_regions.csv`, `tableau_profiles_all.csv` and `tableau_where_why_groups.csv`, created by `tableau/prepare_tableau_data.py`. Running the notebook again creates exactly the same files.
 
 | File | One row is... | Used for |
 |---|---|---|
@@ -49,6 +49,12 @@ All the files in `processed/` are created by `notebooks/01_data_and_model.ipynb`
 | [`tableau_country.csv`](#tableau_countrycsv) | a country (38 rows) | Tableau: map, rankings |
 | [`tableau_profiles.csv`](#tableau_profilescsv) | a country x profile group | Tableau: who considers emigrating in each country |
 | [`tableau_destinations_reasons.csv`](#tableau_destinations_reasonscsv) | a country x destination or reason | Tableau: where and why |
+| [`tableau_regions.csv`](#tableau_regionscsv) | an African region (+ all countries) | Tableau: rate by region |
+| [`tableau_profiles_all.csv`](#tableau_profiles_allcsv) | a country (or all countries) x profile group | Tableau: who considers emigrating, compared with all countries |
+| [`tableau_where_why_groups.csv`](#tableau_where_why_groupscsv) | a group of people x destination or reason | Tableau: who goes where, and why |
+| [`shap_importance.csv`](#shap_importancecsv) | a feature (26 + country) | Tableau and app: what drives the model |
+| [`shap_country_effect.csv`](#shap_country_effectcsv) | a country (38 rows) | Tableau and app: country effect |
+| [`shap_values_test.csv`](#shap_values_testcsv) | a person of the test set (7,597 rows) | Tableau: dependence charts (e.g. the hardship paradox) |
 
 **Percentages and weights.** All the percentages in the `tableau_*` files are **weighted** with the within-country weight, so they represent the adult population of each country. To combine several countries (for example a region), use `weight_all` from `emigration_individual.csv`; do not average the country percentages.
 
@@ -167,3 +173,74 @@ Columns to give to the model: `model_info['features'] + model_info['country_colu
 | `question` | `destination` (Q71B) or `reason` (Q72) |
 | `answer` | destination (Europe, North America, Main country in own region...) or reason (Find work, Economic hardship...) |
 | `pct` | % among the people of the country who considered emigrating (weighted); the answers of one question add up to 100 in each country |
+
+### `tableau_regions.csv`
+
+Created by `tableau/prepare_tableau_data.py`, weighted with `weight_all` (several countries together).
+
+| Column | Description |
+|---|---|
+| `african_region` | West, Central, East, North or Southern Africa, plus a row `All countries` |
+| `pct_considered`, `pct_a_little_bit`, `pct_somewhat`, `pct_a_lot` | as in `tableau_country.csv`, for the whole region |
+| `countries`, `respondents` | number of countries and of people |
+
+### `tableau_profiles_all.csv`
+
+Same as `tableau_profiles.csv` (identical values for each country), plus rows with `country` = `All countries` (weighted with `weight_all`), so one country can be compared with all of them.
+
+| Column | Description |
+|---|---|
+| `country`, `iso3`, `african_region` | country, or `All countries` |
+| `dimension` | Age group, Education, Gender, Area or Employment |
+| `group`, `group_order` | group inside the dimension and its natural order (1 = first) for sorting |
+| `pct_considered`, `respondents` | weighted % who considered emigrating, number of people (hide groups < 50) |
+
+### `tableau_where_why_groups.csv`
+
+Destination and reason of the people who considered emigrating, for groups of people of all countries together (weighted with `weight_all`).
+
+| Column | Description |
+|---|---|
+| `scope` | All countries, African region, Education, Age group, Gender or Area |
+| `group`, `group_order` | the group (e.g. `West Africa`, `Post-secondary`, `18-24`) and its order |
+| `question` | `destination` (Q71B) or `reason` (Q72) |
+| `answer` | detailed answer, as in `tableau_destinations_reasons.csv` |
+| `answer_group` | destination: Africa, Europe, North America, Other outside Africa; reason: Find work, Hardship / poverty, Study, Other (same groups as notebook 01, section 4.4) |
+| `pct` | weighted % of the group; the answers of one question add up to 100 in each group |
+| `respondents` | people of the group who answered the question |
+
+---
+
+### SHAP files
+
+Created by `notebooks/02_explainability_shap.ipynb` from the final LightGBM model and the test set. SHAP values are in **log-odds** (positive = pushes towards "considered emigrating"). The 38 country columns of the model are summed into a single `country` value.
+
+### `shap_importance.csv`
+
+| Column | Description |
+|---|---|
+| `feature` | one of the 26 features, or `country` |
+| `family` | Personal profile, Economic hardship, Views on country and institutions, or Country |
+| `mean_abs_shap` | mean absolute SHAP value over the test set: how much the feature moves the prediction on average |
+| `pct_of_total` | `mean_abs_shap` as % of the sum over all the features (adds up to 100) |
+| `direction` | correlation between the value of the feature and its SHAP value: positive = higher values push up, negative = higher values push down (for `country`, its value is the country's % considered) |
+
+### `shap_country_effect.csv`
+
+| Column | Description |
+|---|---|
+| `country`, `iso3`, `african_region` | country |
+| `mean_country_shap` | mean SHAP value of the country over its test people: the effect of living in this country, for people with the same profile |
+| `pct_considered` | weighted % of adults who considered emigrating (as in `tableau_country.csv`) |
+
+### `shap_values_test.csv`
+
+| Column | Description |
+|---|---|
+| `country`, `iso3`, `african_region` | country of the person |
+| 26 features | values given to the model (missing values filled with the train median) |
+| `shap_<feature>`, `shap_country` | SHAP value of each feature and of the country for this person |
+| `proba` | probability predicted by the model |
+| `considered` | real answer (target) |
+
+The test set is a random sample without weights: use it to show how the model works (for example `lived_poverty` vs `shap_lived_poverty` coloured by `education`), not to compute percentages of the population.

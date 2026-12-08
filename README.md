@@ -24,13 +24,14 @@
 3. Which factors weigh most: personal profile (age, education, connectivity), economic hardship, or views on institutions and corruption?
 4. Where do people want to go, and why?
 
-## Main findings so far
+## Main findings
 
 - **Countries:** West Africa has the highest intention (56%) and East Africa the lowest (33%), but countries differ a lot inside each region.
 - **Profile:** young (58% of 18-24 year olds), educated (57% with post-secondary education), students (68%), people looking for work, urban residents and men.
 - **Factors:** within a country, the personal profile weighs most (digital use, age, education), followed by low trust in institutions, perceived corruption and insecurity. **Hardship paradox:** poverty only increases intention when we compare people with the same education, because the poorest have fewer resources to consider leaving. Between countries, low trust and high corruption go with more intention.
 - **Where and why:** 78% would go outside Africa (Europe 33%, North America 28%), except in Southern Africa, where South Africa is the first destination. 84% give economic reasons, mainly finding work. The more educated aim further (North America) and for opportunities; the less educated more often for a nearby African country and to escape hardship.
 - **Model:** LightGBM with personal features and country, **test ROC-AUC 0.789** (logistic regression 0.778). Personal features alone reach 0.741 and the country alone 0.678.
+- **Explainability (SHAP):** the personal profile makes up 55% of the total |SHAP|, the country 20% (the biggest single factor), views on the country and institutions 19% and economic hardship 6%. Digital use and age are the strongest personal features. Inside the model **more poverty always raises the intention, by the same amount at every education level**: the hardship paradox of the EDA, now separated from the effect of resources. The country effect follows the real country rate (r = 0.95): the same person goes from 0.92 in Liberia to 0.45 in Tanzania.
 
 ## Approach
 
@@ -60,8 +61,8 @@ Each step saves its results in files that the next steps read, so every part can
 | Step | Where | Reads | Produces |
 |---|---|---|---|
 | 1. Cleaning, features, EDA, model | `notebooks/01_data_and_model.ipynb` | `data/raw/AB_R10_merged_38ctry.sav.zip` | the 5 files in `data/processed/` and the 3 files in `models/` |
-| 2. Explainability (SHAP) | `notebooks/02_explainability_shap.ipynb` | `models/lightgbm_model.pkl`, `models/model_info.json`, `data/processed/model_test_set.csv` | SHAP charts and findings |
-| 3. Tableau story | `tableau/` | `data/processed/tableau_*.csv` | Tableau workbook |
+| 2. Explainability (SHAP) | `notebooks/02_explainability_shap.ipynb` | `models/lightgbm_model.pkl`, `models/model_info.json`, `data/processed/model_test_set.csv`, `tableau_country.csv` | SHAP charts and findings, the 3 `shap_*.csv` files in `data/processed/` |
+| 3. Tableau story | `tableau/afrobarometer_emigration_story.twbx` (open with Tableau Public; [contents](tableau/README.md)) | `data/processed/tableau_*.csv`, `shap_*.csv` (`tableau/prepare_tableau_data.py` adds 3 files for groups of countries and people) | Tableau story: 6 story points, 6 dashboards, 14 sheets |
 | 4. Streamlit app | `app/` | `data/processed/emigration_individual.csv`, `models/` | interactive app |
 | 5. Report | `report/` | results of all the steps | final PDF |
 
@@ -90,7 +91,13 @@ afrobarometer-emigration/
 │       ├── model_test_set.csv            test set used to evaluate the model (for SHAP)
 │       ├── tableau_country.csv           one row per country (weighted)
 │       ├── tableau_profiles.csv          % considered by country and profile group (weighted)
-│       └── tableau_destinations_reasons.csv
+│       ├── tableau_destinations_reasons.csv
+│       ├── tableau_regions.csv           one row per African region (weighted, for Tableau)
+│       ├── tableau_profiles_all.csv      profiles of each country and of all countries together
+│       ├── tableau_where_why_groups.csv  destination and reason by region, education, age...
+│       ├── shap_importance.csv           mean |SHAP| of every feature (and the country)
+│       ├── shap_country_effect.csv       mean SHAP value of each country
+│       └── shap_values_test.csv          SHAP values of every person of the test set
 ├── notebooks/
 │   ├── 01_data_and_model.ipynb           loading, cleaning, features, EDA, export, ML model
 │   └── 02_explainability_shap.ipynb      SHAP explanations of the model
@@ -100,8 +107,20 @@ afrobarometer-emigration/
 │   ├── logistic_regression.pkl           baseline model and its scaler
 │   └── model_info.json                   features, country columns, medians, cutoff, versions
 ├── app/                                  Streamlit app
-├── tableau/                              Tableau workbook
-├── report/                               final report (PDF)
+│   ├── Home.py                           home page (run this file)
+│   ├── utils.py                          shared code: cached data, model, prediction with SHAP
+│   └── pages/                            Explore countries, Predict, About the model
+├── tableau/
+│   ├── afrobarometer_emigration_story.twbx  the Tableau story (open with Tableau Public)
+│   ├── README.md                         what the story contains: story points, dashboards, data sources
+│   └── prepare_tableau_data.py           creates the 3 extra Tableau files
+├── report/
+│   ├── report.pdf                        the 3-page report (written in Google Docs, exported to PDF)
+│   ├── make_figures.py                   creates figures/ from data/processed
+│   └── figures/                          the 2 figures of the report (SVG)
+├── presentation/
+│   ├── make_slide_figures.py             creates the chart images of the slides
+│   └── figures/                          the 4 charts used in the slides (PNG)
 └── requirements.txt
 ```
 
@@ -122,11 +141,24 @@ Run the notebooks in order (`01`, then `02`). They read the data from `data/raw/
 2. Open a notebook with its *Open in Colab* button and click *Runtime > Run all*.
 3. When the *Choose files* button appears (section 1.1), upload the zip. The notebook installs what it needs, unzips the file and reads it.
 
-**Streamlit app** (once it is built)
+**Streamlit app**
+
+From the project folder (after `pip install -r requirements.txt`):
 
 ```bash
 streamlit run app/Home.py
 ```
+
+It opens in the browser at http://localhost:8501 and has four pages:
+
+| Page | What it shows |
+|---|---|
+| **Home** | key numbers, map of Africa with the % who considered emigrating, rate by region, main findings |
+| **Explore countries** | for one country: rate, intensity, profile (age, education, employment, gender, area) compared with all countries, destinations and reasons, country effect in the model. *Compare countries*: ranking and scatter of country averages (trust, corruption...) vs intention |
+| **Predict** | describe a person (country, age, gender, education, employment, internet use, poverty, trust...) and get the probability that they considered emigrating, the SHAP explanation (waterfall), the same person in every country, and a table to compare saved profiles |
+| **About the model** | test metrics with an interactive cutoff (ROC curve, confusion matrix), model comparison, SHAP importance, dependence plots, the hardship paradox, the country effect and the limitations |
+
+The app reads the files of `data/processed/` and `models/` (created by the notebooks), so the notebooks do not need to be run first.
 
 ## Project status
 
@@ -135,10 +167,11 @@ streamlit run app/Home.py
 - [x] Exploratory data analysis (4 business questions)
 - [x] Clean datasets for the model, SHAP, the app and Tableau
 - [x] Machine learning model (logistic regression, Random Forest, LightGBM)
-- [ ] Explainability with SHAP
-- [ ] Tableau story
-- [ ] Streamlit app
-- [ ] Report and presentation
+- [x] Explainability with SHAP
+- [x] Tableau story
+- [x] Streamlit app
+- [x] Report (`report/report.pdf`)
+- [x] Presentation (15 slides, Google Slides)
 
 ## Future improvements
 
